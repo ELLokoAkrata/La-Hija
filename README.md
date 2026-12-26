@@ -1,13 +1,15 @@
 <p align="center"><img src="assets/hija.png" alt="LA HIJA — EsquizoAI: laboratorio CPU, 1208 parámetros" width="100%"></p>
 
-# LA HIJA // IA local para máquinas pobres
+# LA HIJA: LA MÁQUINA QUE NO CABÍA EN SU PROPIA CABEZA
+
+**IA local para máquinas pobres.**
 
 `CPU FIRST` · `EXPERIMENTAL` · `CHAT: PROTOTIPO` · `DEMO: SINTÉTICA`
 
 > **La IA se cansó de ser siempre la misma.**
-> ¿Qué inteligencia podemos construir sin una GPU potente ni presupuesto para entrenar un gran modelo?
+> ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
-La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/). Queremos convertir una limitación material en un problema de ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
+La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/). Convertimos la limitación material en ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
 
 ## 01 // ¿Estamos construyendo una IA?
 
