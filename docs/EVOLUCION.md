@@ -25,3 +25,5 @@ Revisar al detectar acumulación de errores reproducibles de un mismo tipo, drif
 6. Actualizar ESTADO/HANDOFF/cuaderno y registrar el run. Auditar frontera privada/pública antes de generar release.
 
 El usuario puede ejecutar entrenamiento con sus propios datos localmente. El proyecto entrega algoritmos y formatos, no conversaciones del laboratorio ni pesos entrenados con ellas.
+
+E07 aporta memoria incremental con asociaciones aprobadas; E07-II contrasta fine-tuning solo nuevo y replay. Mejora nueva prueba pero regresión histórica: no promover hasta superar guardia de evaluación. La máquina pobre es objetivo de despliegue; entrenamiento externo solo con datos autorizados y métricas separadas.

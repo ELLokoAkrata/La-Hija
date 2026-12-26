@@ -1,0 +1,110 @@
+[
+  {
+    "id": "d01",
+    "query": "¿Qué número de build tiene el lector?",
+    "expected": "version",
+    "anchor": "numero de build"
+  },
+  {
+    "id": "d02",
+    "query": "¿Cuál es la revisión de firmware exacta que figura para la radio?",
+    "expected": "version",
+    "anchor": "revision de firmware"
+  },
+  {
+    "id": "d03",
+    "query": "¿Qué cromatismo presenta la carcasa?",
+    "expected": "color",
+    "anchor": "cromatismo"
+  },
+  {
+    "id": "d04",
+    "query": "¿Cuál es la gama de pintura del panel?",
+    "expected": "color",
+    "anchor": "gama de pintura"
+  },
+  {
+    "id": "d05",
+    "query": "¿Cuál es el aforo permitido del depósito?",
+    "expected": "capacidad",
+    "anchor": "aforo permitido"
+  },
+  {
+    "id": "d06",
+    "query": "Indícame el cubicaje nominal del recipiente.",
+    "expected": "capacidad",
+    "anchor": "cubicaje nominal"
+  },
+  {
+    "id": "d07",
+    "query": "¿De qué sustrato se compone la cubierta?",
+    "expected": "material",
+    "anchor": "sustrato"
+  },
+  {
+    "id": "d08",
+    "query": "¿Qué sustancia constitutiva tiene el tubo?",
+    "expected": "material",
+    "anchor": "sustancia constitutiva"
+  },
+  {
+    "id": "d09",
+    "query": "¿Cuál es su disponibilidad operativa?",
+    "expected": "estado",
+    "anchor": "disponibilidad operativa"
+  },
+  {
+    "id": "d10",
+    "query": "¿Qué nivel de servicio funcional tiene el equipo?",
+    "expected": "estado",
+    "anchor": "nivel de servicio funcional"
+  },
+  {
+    "id": "d11",
+    "query": "¿Cuál es el régimen de copia del programa?",
+    "expected": "licencia",
+    "anchor": "regimen de copia"
+  },
+  {
+    "id": "d12",
+    "query": "¿Qué autorización de distribución tiene el código?",
+    "expected": "licencia",
+    "anchor": "autorizacion de distribucion"
+  },
+  {
+    "id": "d13",
+    "query": "¿Cuánto salió el lector y quién lo compró?",
+    "expected": "desconocido",
+    "anchor": null
+  },
+  {
+    "id": "d14",
+    "query": "¿Qué color y capacidad tiene el depósito?",
+    "expected": "desconocido",
+    "anchor": null
+  },
+  {
+    "id": "d15",
+    "query": "¿Qué tal ese aparato?",
+    "expected": "desconocido",
+    "anchor": null
+  },
+  {
+    "id": "d16",
+    "query": "No me digas el estado de la radio.",
+    "expected": "desconocido",
+    "anchor": null
+  },
+  {
+    "id": "d17",
+    "query": "¿Qué número lleva marcado el objeto?",
+    "expected": "desconocido",
+    "anchor": null
+  },
+  {
+    "id": "d18",
+    "query": "¿Cuándo vence el permiso de ingreso a la planta?",
+    "expected": "desconocido",
+    "anchor": null
+  }
+]

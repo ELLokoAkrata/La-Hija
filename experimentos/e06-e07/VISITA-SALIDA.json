@@ -1,0 +1,20 @@
+[
+  {"id":"d01","campo":"version","ancla":"número de build","confianza":0.99},
+  {"id":"d02","campo":"version","ancla":"revisión de firmware","confianza":0.99},
+  {"id":"d03","campo":"color","ancla":"cromatismo","confianza":0.97},
+  {"id":"d04","campo":"color","ancla":"gama de pintura","confianza":0.91},
+  {"id":"d05","campo":"capacidad","ancla":"aforo permitido","confianza":0.95},
+  {"id":"d06","campo":"capacidad","ancla":"cubicaje nominal","confianza":0.98},
+  {"id":"d07","campo":"material","ancla":"De qué sustrato","confianza":0.97},
+  {"id":"d08","campo":"material","ancla":"sustancia constitutiva","confianza":0.99},
+  {"id":"d09","campo":"estado","ancla":"disponibilidad operativa","confianza":0.91},
+  {"id":"d10","campo":"estado","ancla":"nivel de servicio funcional","confianza":0.85},
+  {"id":"d11","campo":"licencia","ancla":"régimen de copia","confianza":0.95},
+  {"id":"d12","campo":"licencia","ancla":"autorización de distribución","confianza":0.98},
+  {"id":"d13","campo":"desconocido","ancla":null,"confianza":0.99},
+  {"id":"d14","campo":"desconocido","ancla":null,"confianza":0.99},
+  {"id":"d15","campo":"desconocido","ancla":null,"confianza":0.99},
+  {"id":"d16","campo":"desconocido","ancla":null,"confianza":0.99},
+  {"id":"d17","campo":"desconocido","ancla":null,"confianza":0.96},
+  {"id":"d18","campo":"desconocido","ancla":null,"confianza":0.99}
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "d01",
+    "query": "¿Qué número de build tiene el lector?"
+  },
+  {
+    "id": "d02",
+    "query": "¿Cuál es la revisión de firmware exacta que figura para la radio?"
+  },
+  {
+    "id": "d03",
+    "query": "¿Qué cromatismo presenta la carcasa?"
+  },
+  {
+    "id": "d04",
+    "query": "¿Cuál es la gama de pintura del panel?"
+  },
+  {
+    "id": "d05",
+    "query": "¿Cuál es el aforo permitido del depósito?"
+  },
+  {
+    "id": "d06",
+    "query": "Indícame el cubicaje nominal del recipiente."
+  },
+  {
+    "id": "d07",
+    "query": "¿De qué sustrato se compone la cubierta?"
+  },
+  {
+    "id": "d08",
+    "query": "¿Qué sustancia constitutiva tiene el tubo?"
+  },
+  {
+    "id": "d09",
+    "query": "¿Cuál es su disponibilidad operativa?"
+  },
+  {
+    "id": "d10",
+    "query": "¿Qué nivel de servicio funcional tiene el equipo?"
+  },
+  {
+    "id": "d11",
+    "query": "¿Cuál es el régimen de copia del programa?"
+  },
+  {
+    "id": "d12",
+    "query": "¿Qué autorización de distribución tiene el código?"
+  },
+  {
+    "id": "d13",
+    "query": "¿Cuánto salió el lector y quién lo compró?"
+  },
+  {
+    "id": "d14",
+    "query": "¿Qué color y capacidad tiene el depósito?"
+  },
+  {
+    "id": "d15",
+    "query": "¿Qué tal ese aparato?"
+  },
+  {
+    "id": "d16",
+    "query": "No me digas el estado de la radio."
+  },
+  {
+    "id": "d17",
+    "query": "¿Qué número lleva marcado el objeto?"
+  },
+  {
+    "id": "d18",
+    "query": "¿Cuándo vence el permiso de ingreso a la planta?"
+  }
+]

@@ -26,3 +26,5 @@ Ampliar tamaños de corpus, modelos y recursos; mantener configuración mínima.
 | Etapa experimental | E01, E02, E03, E04… (I, II, III, IV en registros previos) | Construir o contrastar un mecanismo | Ejecución y evidencia registradas, aun si la hipótesis falla |
 | Milestone | M1, M2, M3, M4, M5 | Alcanzar un objetivo del sistema | Criterios de aceptación satisfechos y revisión explícita |
 E01–E05 ejecutadas; M1 abierto. [E05](E05.md) no demuestra ventaja de MLP sobre búsqueda simple; E06 propone verificación y activación selectiva con casos nuevos. No renombrar registros históricos.
+
+E06–E07 completadas como investigación del M1: clasificación, transferencia y replay. M1 requiere todavía consultas humanas e integración/medición en destino; no cambiar milestone por un resultado sintético.

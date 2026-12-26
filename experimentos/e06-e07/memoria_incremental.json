@@ -1,0 +1,79 @@
+{
+  "version": [
+    "version",
+    "edicion",
+    "release",
+    "revision",
+    "actualizacion",
+    "numero de entrega",
+    "generacion",
+    "numero de build"
+  ],
+  "color": [
+    "color",
+    "tono",
+    "pigmento",
+    "tonalidad",
+    "coloracion",
+    "matiz",
+    "apariencia cromatica",
+    "cromatismo",
+    "gama de pintura"
+  ],
+  "capacidad": [
+    "capacidad",
+    "volumen",
+    "litros",
+    "cantidad que cabe",
+    "cabida",
+    "almacenamiento",
+    "cupo",
+    "aforo permitido",
+    "cubicaje nominal"
+  ],
+  "material": [
+    "material",
+    "fabricado",
+    "composicion",
+    "fabricacion",
+    "materia prima",
+    "aleacion",
+    "hecho",
+    "sustancia constitutiva"
+  ],
+  "estado": [
+    "estado",
+    "funciona",
+    "situacion",
+    "funcionamiento",
+    "operativo",
+    "condicion actual",
+    "averia",
+    "disponibilidad operativa",
+    "nivel de servicio funcional"
+  ],
+  "licencia": [
+    "licencia",
+    "permiso",
+    "licenciamiento",
+    "derechos de uso",
+    "autorizacion",
+    "redistribucion",
+    "uso comercial",
+    "regimen de copia"
+  ],
+  "desconocido": [
+    "precio",
+    "peso",
+    "fecha de compra",
+    "nombre del vendedor",
+    "direccion",
+    "horario",
+    "que sabes",
+    "descripcion completa",
+    "cuanto cuesta",
+    "quien lo hizo",
+    "no me interesa",
+    "version y color"
+  ]
+}

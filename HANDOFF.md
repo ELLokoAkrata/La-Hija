@@ -10,3 +10,5 @@ Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y sel
 25/12/2026: lanzamiento inicial 03542d2 en main. GitHub Actions #1 completó con éxito en runner Linux. No equivale a inferencia real del SLM en CI; M1 abierto.
 
 26/12/2026: E05-R/A reales, 30 consultas y 24 llamadas. Banco sintético, resultados agregados y procedimiento portable; pesos y etiquetas privados excluidos. BM25+etiquetas iguala recuperación anterior; MLP no mejora. E06 propuesta; M1 abierto. Cuaderno público v0.7 y docs/E05.md.
+
+26 dic. 2026: E06–E07 publicables como laboratorios sintéticos. E06-I/II no mejora clasificador; E06-III utilidad morfológica parcial. E07 visita registrada y memoria, E07-II ajuste con replay mejora nueva prueba, pero aumenta errores históricos: mantener sombra. Código y datos reproducibles, checkpoint sintético con hash y lista positiva. No integrar ni publicar datos privados. M1 abierto.

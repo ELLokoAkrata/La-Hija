@@ -1,0 +1,405 @@
+{"id": "train-version-0-0", "split": "train", "group": "version:version", "stratum": "train", "query": "Dime version del dispositivo", "label": "version"}
+{"id": "train-version-0-1", "split": "train", "group": "version:version", "stratum": "train", "query": "Necesito saber version", "label": "version"}
+{"id": "train-version-0-2", "split": "train", "group": "version:version", "stratum": "train", "query": "¿Cuál es version del registro?", "label": "version"}
+{"id": "train-version-0-3", "split": "train", "group": "version:version", "stratum": "train", "query": "Quisiera consultar version", "label": "version"}
+{"id": "train-version-0-4", "split": "train", "group": "version:version", "stratum": "train", "query": "Busca version de esta pieza", "label": "version"}
+{"id": "train-version-1-0", "split": "train", "group": "version:edicion", "stratum": "train", "query": "Dime edicion del dispositivo", "label": "version"}
+{"id": "train-version-1-1", "split": "train", "group": "version:edicion", "stratum": "train", "query": "Necesito saber edicion", "label": "version"}
+{"id": "train-version-1-2", "split": "train", "group": "version:edicion", "stratum": "train", "query": "¿Cuál es edicion del registro?", "label": "version"}
+{"id": "train-version-1-3", "split": "train", "group": "version:edicion", "stratum": "train", "query": "Quisiera consultar edicion", "label": "version"}
+{"id": "train-version-1-4", "split": "train", "group": "version:edicion", "stratum": "train", "query": "Busca edicion de esta pieza", "label": "version"}
+{"id": "train-version-2-0", "split": "train", "group": "version:release", "stratum": "train", "query": "Dime release del dispositivo", "label": "version"}
+{"id": "train-version-2-1", "split": "train", "group": "version:release", "stratum": "train", "query": "Necesito saber release", "label": "version"}
+{"id": "train-version-2-2", "split": "train", "group": "version:release", "stratum": "train", "query": "¿Cuál es release del registro?", "label": "version"}
+{"id": "train-version-2-3", "split": "train", "group": "version:release", "stratum": "train", "query": "Quisiera consultar release", "label": "version"}
+{"id": "train-version-2-4", "split": "train", "group": "version:release", "stratum": "train", "query": "Busca release de esta pieza", "label": "version"}
+{"id": "train-version-3-0", "split": "train", "group": "version:revision", "stratum": "train", "query": "Dime revision del dispositivo", "label": "version"}
+{"id": "train-version-3-1", "split": "train", "group": "version:revision", "stratum": "train", "query": "Necesito saber revision", "label": "version"}
+{"id": "train-version-3-2", "split": "train", "group": "version:revision", "stratum": "train", "query": "¿Cuál es revision del registro?", "label": "version"}
+{"id": "train-version-3-3", "split": "train", "group": "version:revision", "stratum": "train", "query": "Quisiera consultar revision", "label": "version"}
+{"id": "train-version-3-4", "split": "train", "group": "version:revision", "stratum": "train", "query": "Busca revision de esta pieza", "label": "version"}
+{"id": "train-version-4-0", "split": "train", "group": "version:actualizacion", "stratum": "train", "query": "Dime actualizacion del dispositivo", "label": "version"}
+{"id": "train-version-4-1", "split": "train", "group": "version:actualizacion", "stratum": "train", "query": "Necesito saber actualizacion", "label": "version"}
+{"id": "train-version-4-2", "split": "train", "group": "version:actualizacion", "stratum": "train", "query": "¿Cuál es actualizacion del registro?", "label": "version"}
+{"id": "train-version-4-3", "split": "train", "group": "version:actualizacion", "stratum": "train", "query": "Quisiera consultar actualizacion", "label": "version"}
+{"id": "train-version-4-4", "split": "train", "group": "version:actualizacion", "stratum": "train", "query": "Busca actualizacion de esta pieza", "label": "version"}
+{"id": "train-version-5-0", "split": "train", "group": "version:numero de entrega", "stratum": "train", "query": "Dime numero de entrega del dispositivo", "label": "version"}
+{"id": "train-version-5-1", "split": "train", "group": "version:numero de entrega", "stratum": "train", "query": "Necesito saber numero de entrega", "label": "version"}
+{"id": "train-version-5-2", "split": "train", "group": "version:numero de entrega", "stratum": "train", "query": "¿Cuál es numero de entrega del registro?", "label": "version"}
+{"id": "train-version-5-3", "split": "train", "group": "version:numero de entrega", "stratum": "train", "query": "Quisiera consultar numero de entrega", "label": "version"}
+{"id": "train-version-5-4", "split": "train", "group": "version:numero de entrega", "stratum": "train", "query": "Busca numero de entrega de esta pieza", "label": "version"}
+{"id": "train-version-6-0", "split": "train", "group": "version:generacion", "stratum": "train", "query": "Dime generacion del dispositivo", "label": "version"}
+{"id": "train-version-6-1", "split": "train", "group": "version:generacion", "stratum": "train", "query": "Necesito saber generacion", "label": "version"}
+{"id": "train-version-6-2", "split": "train", "group": "version:generacion", "stratum": "train", "query": "¿Cuál es generacion del registro?", "label": "version"}
+{"id": "train-version-6-3", "split": "train", "group": "version:generacion", "stratum": "train", "query": "Quisiera consultar generacion", "label": "version"}
+{"id": "train-version-6-4", "split": "train", "group": "version:generacion", "stratum": "train", "query": "Busca generacion de esta pieza", "label": "version"}
+{"id": "train-color-0-0", "split": "train", "group": "color:color", "stratum": "train", "query": "Dime color del dispositivo", "label": "color"}
+{"id": "train-color-0-1", "split": "train", "group": "color:color", "stratum": "train", "query": "Necesito saber color", "label": "color"}
+{"id": "train-color-0-2", "split": "train", "group": "color:color", "stratum": "train", "query": "¿Cuál es color del registro?", "label": "color"}
+{"id": "train-color-0-3", "split": "train", "group": "color:color", "stratum": "train", "query": "Quisiera consultar color", "label": "color"}
+{"id": "train-color-0-4", "split": "train", "group": "color:color", "stratum": "train", "query": "Busca color de esta pieza", "label": "color"}
+{"id": "train-color-1-0", "split": "train", "group": "color:tono", "stratum": "train", "query": "Dime tono del dispositivo", "label": "color"}
+{"id": "train-color-1-1", "split": "train", "group": "color:tono", "stratum": "train", "query": "Necesito saber tono", "label": "color"}
+{"id": "train-color-1-2", "split": "train", "group": "color:tono", "stratum": "train", "query": "¿Cuál es tono del registro?", "label": "color"}
+{"id": "train-color-1-3", "split": "train", "group": "color:tono", "stratum": "train", "query": "Quisiera consultar tono", "label": "color"}
+{"id": "train-color-1-4", "split": "train", "group": "color:tono", "stratum": "train", "query": "Busca tono de esta pieza", "label": "color"}
+{"id": "train-color-2-0", "split": "train", "group": "color:pigmento", "stratum": "train", "query": "Dime pigmento del dispositivo", "label": "color"}
+{"id": "train-color-2-1", "split": "train", "group": "color:pigmento", "stratum": "train", "query": "Necesito saber pigmento", "label": "color"}
+{"id": "train-color-2-2", "split": "train", "group": "color:pigmento", "stratum": "train", "query": "¿Cuál es pigmento del registro?", "label": "color"}
+{"id": "train-color-2-3", "split": "train", "group": "color:pigmento", "stratum": "train", "query": "Quisiera consultar pigmento", "label": "color"}
+{"id": "train-color-2-4", "split": "train", "group": "color:pigmento", "stratum": "train", "query": "Busca pigmento de esta pieza", "label": "color"}
+{"id": "train-color-3-0", "split": "train", "group": "color:tonalidad", "stratum": "train", "query": "Dime tonalidad del dispositivo", "label": "color"}
+{"id": "train-color-3-1", "split": "train", "group": "color:tonalidad", "stratum": "train", "query": "Necesito saber tonalidad", "label": "color"}
+{"id": "train-color-3-2", "split": "train", "group": "color:tonalidad", "stratum": "train", "query": "¿Cuál es tonalidad del registro?", "label": "color"}
+{"id": "train-color-3-3", "split": "train", "group": "color:tonalidad", "stratum": "train", "query": "Quisiera consultar tonalidad", "label": "color"}
+{"id": "train-color-3-4", "split": "train", "group": "color:tonalidad", "stratum": "train", "query": "Busca tonalidad de esta pieza", "label": "color"}
+{"id": "train-color-4-0", "split": "train", "group": "color:coloracion", "stratum": "train", "query": "Dime coloracion del dispositivo", "label": "color"}
+{"id": "train-color-4-1", "split": "train", "group": "color:coloracion", "stratum": "train", "query": "Necesito saber coloracion", "label": "color"}
+{"id": "train-color-4-2", "split": "train", "group": "color:coloracion", "stratum": "train", "query": "¿Cuál es coloracion del registro?", "label": "color"}
+{"id": "train-color-4-3", "split": "train", "group": "color:coloracion", "stratum": "train", "query": "Quisiera consultar coloracion", "label": "color"}
+{"id": "train-color-4-4", "split": "train", "group": "color:coloracion", "stratum": "train", "query": "Busca coloracion de esta pieza", "label": "color"}
+{"id": "train-color-5-0", "split": "train", "group": "color:matiz", "stratum": "train", "query": "Dime matiz del dispositivo", "label": "color"}
+{"id": "train-color-5-1", "split": "train", "group": "color:matiz", "stratum": "train", "query": "Necesito saber matiz", "label": "color"}
+{"id": "train-color-5-2", "split": "train", "group": "color:matiz", "stratum": "train", "query": "¿Cuál es matiz del registro?", "label": "color"}
+{"id": "train-color-5-3", "split": "train", "group": "color:matiz", "stratum": "train", "query": "Quisiera consultar matiz", "label": "color"}
+{"id": "train-color-5-4", "split": "train", "group": "color:matiz", "stratum": "train", "query": "Busca matiz de esta pieza", "label": "color"}
+{"id": "train-color-6-0", "split": "train", "group": "color:apariencia cromatica", "stratum": "train", "query": "Dime apariencia cromatica del dispositivo", "label": "color"}
+{"id": "train-color-6-1", "split": "train", "group": "color:apariencia cromatica", "stratum": "train", "query": "Necesito saber apariencia cromatica", "label": "color"}
+{"id": "train-color-6-2", "split": "train", "group": "color:apariencia cromatica", "stratum": "train", "query": "¿Cuál es apariencia cromatica del registro?", "label": "color"}
+{"id": "train-color-6-3", "split": "train", "group": "color:apariencia cromatica", "stratum": "train", "query": "Quisiera consultar apariencia cromatica", "label": "color"}
+{"id": "train-color-6-4", "split": "train", "group": "color:apariencia cromatica", "stratum": "train", "query": "Busca apariencia cromatica de esta pieza", "label": "color"}
+{"id": "train-capacidad-0-0", "split": "train", "group": "capacidad:capacidad", "stratum": "train", "query": "Dime capacidad del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-0-1", "split": "train", "group": "capacidad:capacidad", "stratum": "train", "query": "Necesito saber capacidad", "label": "capacidad"}
+{"id": "train-capacidad-0-2", "split": "train", "group": "capacidad:capacidad", "stratum": "train", "query": "¿Cuál es capacidad del registro?", "label": "capacidad"}
+{"id": "train-capacidad-0-3", "split": "train", "group": "capacidad:capacidad", "stratum": "train", "query": "Quisiera consultar capacidad", "label": "capacidad"}
+{"id": "train-capacidad-0-4", "split": "train", "group": "capacidad:capacidad", "stratum": "train", "query": "Busca capacidad de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-1-0", "split": "train", "group": "capacidad:volumen", "stratum": "train", "query": "Dime volumen del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-1-1", "split": "train", "group": "capacidad:volumen", "stratum": "train", "query": "Necesito saber volumen", "label": "capacidad"}
+{"id": "train-capacidad-1-2", "split": "train", "group": "capacidad:volumen", "stratum": "train", "query": "¿Cuál es volumen del registro?", "label": "capacidad"}
+{"id": "train-capacidad-1-3", "split": "train", "group": "capacidad:volumen", "stratum": "train", "query": "Quisiera consultar volumen", "label": "capacidad"}
+{"id": "train-capacidad-1-4", "split": "train", "group": "capacidad:volumen", "stratum": "train", "query": "Busca volumen de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-2-0", "split": "train", "group": "capacidad:litros", "stratum": "train", "query": "Dime litros del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-2-1", "split": "train", "group": "capacidad:litros", "stratum": "train", "query": "Necesito saber litros", "label": "capacidad"}
+{"id": "train-capacidad-2-2", "split": "train", "group": "capacidad:litros", "stratum": "train", "query": "¿Cuál es litros del registro?", "label": "capacidad"}
+{"id": "train-capacidad-2-3", "split": "train", "group": "capacidad:litros", "stratum": "train", "query": "Quisiera consultar litros", "label": "capacidad"}
+{"id": "train-capacidad-2-4", "split": "train", "group": "capacidad:litros", "stratum": "train", "query": "Busca litros de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-3-0", "split": "train", "group": "capacidad:cantidad que cabe", "stratum": "train", "query": "Dime cantidad que cabe del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-3-1", "split": "train", "group": "capacidad:cantidad que cabe", "stratum": "train", "query": "Necesito saber cantidad que cabe", "label": "capacidad"}
+{"id": "train-capacidad-3-2", "split": "train", "group": "capacidad:cantidad que cabe", "stratum": "train", "query": "¿Cuál es cantidad que cabe del registro?", "label": "capacidad"}
+{"id": "train-capacidad-3-3", "split": "train", "group": "capacidad:cantidad que cabe", "stratum": "train", "query": "Quisiera consultar cantidad que cabe", "label": "capacidad"}
+{"id": "train-capacidad-3-4", "split": "train", "group": "capacidad:cantidad que cabe", "stratum": "train", "query": "Busca cantidad que cabe de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-4-0", "split": "train", "group": "capacidad:cabida", "stratum": "train", "query": "Dime cabida del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-4-1", "split": "train", "group": "capacidad:cabida", "stratum": "train", "query": "Necesito saber cabida", "label": "capacidad"}
+{"id": "train-capacidad-4-2", "split": "train", "group": "capacidad:cabida", "stratum": "train", "query": "¿Cuál es cabida del registro?", "label": "capacidad"}
+{"id": "train-capacidad-4-3", "split": "train", "group": "capacidad:cabida", "stratum": "train", "query": "Quisiera consultar cabida", "label": "capacidad"}
+{"id": "train-capacidad-4-4", "split": "train", "group": "capacidad:cabida", "stratum": "train", "query": "Busca cabida de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-5-0", "split": "train", "group": "capacidad:almacenamiento", "stratum": "train", "query": "Dime almacenamiento del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-5-1", "split": "train", "group": "capacidad:almacenamiento", "stratum": "train", "query": "Necesito saber almacenamiento", "label": "capacidad"}
+{"id": "train-capacidad-5-2", "split": "train", "group": "capacidad:almacenamiento", "stratum": "train", "query": "¿Cuál es almacenamiento del registro?", "label": "capacidad"}
+{"id": "train-capacidad-5-3", "split": "train", "group": "capacidad:almacenamiento", "stratum": "train", "query": "Quisiera consultar almacenamiento", "label": "capacidad"}
+{"id": "train-capacidad-5-4", "split": "train", "group": "capacidad:almacenamiento", "stratum": "train", "query": "Busca almacenamiento de esta pieza", "label": "capacidad"}
+{"id": "train-capacidad-6-0", "split": "train", "group": "capacidad:cupo", "stratum": "train", "query": "Dime cupo del dispositivo", "label": "capacidad"}
+{"id": "train-capacidad-6-1", "split": "train", "group": "capacidad:cupo", "stratum": "train", "query": "Necesito saber cupo", "label": "capacidad"}
+{"id": "train-capacidad-6-2", "split": "train", "group": "capacidad:cupo", "stratum": "train", "query": "¿Cuál es cupo del registro?", "label": "capacidad"}
+{"id": "train-capacidad-6-3", "split": "train", "group": "capacidad:cupo", "stratum": "train", "query": "Quisiera consultar cupo", "label": "capacidad"}
+{"id": "train-capacidad-6-4", "split": "train", "group": "capacidad:cupo", "stratum": "train", "query": "Busca cupo de esta pieza", "label": "capacidad"}
+{"id": "train-material-0-0", "split": "train", "group": "material:material", "stratum": "train", "query": "Dime material del dispositivo", "label": "material"}
+{"id": "train-material-0-1", "split": "train", "group": "material:material", "stratum": "train", "query": "Necesito saber material", "label": "material"}
+{"id": "train-material-0-2", "split": "train", "group": "material:material", "stratum": "train", "query": "¿Cuál es material del registro?", "label": "material"}
+{"id": "train-material-0-3", "split": "train", "group": "material:material", "stratum": "train", "query": "Quisiera consultar material", "label": "material"}
+{"id": "train-material-0-4", "split": "train", "group": "material:material", "stratum": "train", "query": "Busca material de esta pieza", "label": "material"}
+{"id": "train-material-1-0", "split": "train", "group": "material:fabricado", "stratum": "train", "query": "Dime fabricado del dispositivo", "label": "material"}
+{"id": "train-material-1-1", "split": "train", "group": "material:fabricado", "stratum": "train", "query": "Necesito saber fabricado", "label": "material"}
+{"id": "train-material-1-2", "split": "train", "group": "material:fabricado", "stratum": "train", "query": "¿Cuál es fabricado del registro?", "label": "material"}
+{"id": "train-material-1-3", "split": "train", "group": "material:fabricado", "stratum": "train", "query": "Quisiera consultar fabricado", "label": "material"}
+{"id": "train-material-1-4", "split": "train", "group": "material:fabricado", "stratum": "train", "query": "Busca fabricado de esta pieza", "label": "material"}
+{"id": "train-material-2-0", "split": "train", "group": "material:composicion", "stratum": "train", "query": "Dime composicion del dispositivo", "label": "material"}
+{"id": "train-material-2-1", "split": "train", "group": "material:composicion", "stratum": "train", "query": "Necesito saber composicion", "label": "material"}
+{"id": "train-material-2-2", "split": "train", "group": "material:composicion", "stratum": "train", "query": "¿Cuál es composicion del registro?", "label": "material"}
+{"id": "train-material-2-3", "split": "train", "group": "material:composicion", "stratum": "train", "query": "Quisiera consultar composicion", "label": "material"}
+{"id": "train-material-2-4", "split": "train", "group": "material:composicion", "stratum": "train", "query": "Busca composicion de esta pieza", "label": "material"}
+{"id": "train-material-3-0", "split": "train", "group": "material:fabricacion", "stratum": "train", "query": "Dime fabricacion del dispositivo", "label": "material"}
+{"id": "train-material-3-1", "split": "train", "group": "material:fabricacion", "stratum": "train", "query": "Necesito saber fabricacion", "label": "material"}
+{"id": "train-material-3-2", "split": "train", "group": "material:fabricacion", "stratum": "train", "query": "¿Cuál es fabricacion del registro?", "label": "material"}
+{"id": "train-material-3-3", "split": "train", "group": "material:fabricacion", "stratum": "train", "query": "Quisiera consultar fabricacion", "label": "material"}
+{"id": "train-material-3-4", "split": "train", "group": "material:fabricacion", "stratum": "train", "query": "Busca fabricacion de esta pieza", "label": "material"}
+{"id": "train-material-4-0", "split": "train", "group": "material:materia prima", "stratum": "train", "query": "Dime materia prima del dispositivo", "label": "material"}
+{"id": "train-material-4-1", "split": "train", "group": "material:materia prima", "stratum": "train", "query": "Necesito saber materia prima", "label": "material"}
+{"id": "train-material-4-2", "split": "train", "group": "material:materia prima", "stratum": "train", "query": "¿Cuál es materia prima del registro?", "label": "material"}
+{"id": "train-material-4-3", "split": "train", "group": "material:materia prima", "stratum": "train", "query": "Quisiera consultar materia prima", "label": "material"}
+{"id": "train-material-4-4", "split": "train", "group": "material:materia prima", "stratum": "train", "query": "Busca materia prima de esta pieza", "label": "material"}
+{"id": "train-material-5-0", "split": "train", "group": "material:aleacion", "stratum": "train", "query": "Dime aleacion del dispositivo", "label": "material"}
+{"id": "train-material-5-1", "split": "train", "group": "material:aleacion", "stratum": "train", "query": "Necesito saber aleacion", "label": "material"}
+{"id": "train-material-5-2", "split": "train", "group": "material:aleacion", "stratum": "train", "query": "¿Cuál es aleacion del registro?", "label": "material"}
+{"id": "train-material-5-3", "split": "train", "group": "material:aleacion", "stratum": "train", "query": "Quisiera consultar aleacion", "label": "material"}
+{"id": "train-material-5-4", "split": "train", "group": "material:aleacion", "stratum": "train", "query": "Busca aleacion de esta pieza", "label": "material"}
+{"id": "train-material-6-0", "split": "train", "group": "material:hecho", "stratum": "train", "query": "Dime hecho del dispositivo", "label": "material"}
+{"id": "train-material-6-1", "split": "train", "group": "material:hecho", "stratum": "train", "query": "Necesito saber hecho", "label": "material"}
+{"id": "train-material-6-2", "split": "train", "group": "material:hecho", "stratum": "train", "query": "¿Cuál es hecho del registro?", "label": "material"}
+{"id": "train-material-6-3", "split": "train", "group": "material:hecho", "stratum": "train", "query": "Quisiera consultar hecho", "label": "material"}
+{"id": "train-material-6-4", "split": "train", "group": "material:hecho", "stratum": "train", "query": "Busca hecho de esta pieza", "label": "material"}
+{"id": "train-estado-0-0", "split": "train", "group": "estado:estado", "stratum": "train", "query": "Dime estado del dispositivo", "label": "estado"}
+{"id": "train-estado-0-1", "split": "train", "group": "estado:estado", "stratum": "train", "query": "Necesito saber estado", "label": "estado"}
+{"id": "train-estado-0-2", "split": "train", "group": "estado:estado", "stratum": "train", "query": "¿Cuál es estado del registro?", "label": "estado"}
+{"id": "train-estado-0-3", "split": "train", "group": "estado:estado", "stratum": "train", "query": "Quisiera consultar estado", "label": "estado"}
+{"id": "train-estado-0-4", "split": "train", "group": "estado:estado", "stratum": "train", "query": "Busca estado de esta pieza", "label": "estado"}
+{"id": "train-estado-1-0", "split": "train", "group": "estado:funciona", "stratum": "train", "query": "Dime funciona del dispositivo", "label": "estado"}
+{"id": "train-estado-1-1", "split": "train", "group": "estado:funciona", "stratum": "train", "query": "Necesito saber funciona", "label": "estado"}
+{"id": "train-estado-1-2", "split": "train", "group": "estado:funciona", "stratum": "train", "query": "¿Cuál es funciona del registro?", "label": "estado"}
+{"id": "train-estado-1-3", "split": "train", "group": "estado:funciona", "stratum": "train", "query": "Quisiera consultar funciona", "label": "estado"}
+{"id": "train-estado-1-4", "split": "train", "group": "estado:funciona", "stratum": "train", "query": "Busca funciona de esta pieza", "label": "estado"}
+{"id": "train-estado-2-0", "split": "train", "group": "estado:situacion", "stratum": "train", "query": "Dime situacion del dispositivo", "label": "estado"}
+{"id": "train-estado-2-1", "split": "train", "group": "estado:situacion", "stratum": "train", "query": "Necesito saber situacion", "label": "estado"}
+{"id": "train-estado-2-2", "split": "train", "group": "estado:situacion", "stratum": "train", "query": "¿Cuál es situacion del registro?", "label": "estado"}
+{"id": "train-estado-2-3", "split": "train", "group": "estado:situacion", "stratum": "train", "query": "Quisiera consultar situacion", "label": "estado"}
+{"id": "train-estado-2-4", "split": "train", "group": "estado:situacion", "stratum": "train", "query": "Busca situacion de esta pieza", "label": "estado"}
+{"id": "train-estado-3-0", "split": "train", "group": "estado:funcionamiento", "stratum": "train", "query": "Dime funcionamiento del dispositivo", "label": "estado"}
+{"id": "train-estado-3-1", "split": "train", "group": "estado:funcionamiento", "stratum": "train", "query": "Necesito saber funcionamiento", "label": "estado"}
+{"id": "train-estado-3-2", "split": "train", "group": "estado:funcionamiento", "stratum": "train", "query": "¿Cuál es funcionamiento del registro?", "label": "estado"}
+{"id": "train-estado-3-3", "split": "train", "group": "estado:funcionamiento", "stratum": "train", "query": "Quisiera consultar funcionamiento", "label": "estado"}
+{"id": "train-estado-3-4", "split": "train", "group": "estado:funcionamiento", "stratum": "train", "query": "Busca funcionamiento de esta pieza", "label": "estado"}
+{"id": "train-estado-4-0", "split": "train", "group": "estado:operativo", "stratum": "train", "query": "Dime operativo del dispositivo", "label": "estado"}
+{"id": "train-estado-4-1", "split": "train", "group": "estado:operativo", "stratum": "train", "query": "Necesito saber operativo", "label": "estado"}
+{"id": "train-estado-4-2", "split": "train", "group": "estado:operativo", "stratum": "train", "query": "¿Cuál es operativo del registro?", "label": "estado"}
+{"id": "train-estado-4-3", "split": "train", "group": "estado:operativo", "stratum": "train", "query": "Quisiera consultar operativo", "label": "estado"}
+{"id": "train-estado-4-4", "split": "train", "group": "estado:operativo", "stratum": "train", "query": "Busca operativo de esta pieza", "label": "estado"}
+{"id": "train-estado-5-0", "split": "train", "group": "estado:condicion actual", "stratum": "train", "query": "Dime condicion actual del dispositivo", "label": "estado"}
+{"id": "train-estado-5-1", "split": "train", "group": "estado:condicion actual", "stratum": "train", "query": "Necesito saber condicion actual", "label": "estado"}
+{"id": "train-estado-5-2", "split": "train", "group": "estado:condicion actual", "stratum": "train", "query": "¿Cuál es condicion actual del registro?", "label": "estado"}
+{"id": "train-estado-5-3", "split": "train", "group": "estado:condicion actual", "stratum": "train", "query": "Quisiera consultar condicion actual", "label": "estado"}
+{"id": "train-estado-5-4", "split": "train", "group": "estado:condicion actual", "stratum": "train", "query": "Busca condicion actual de esta pieza", "label": "estado"}
+{"id": "train-estado-6-0", "split": "train", "group": "estado:averia", "stratum": "train", "query": "Dime averia del dispositivo", "label": "estado"}
+{"id": "train-estado-6-1", "split": "train", "group": "estado:averia", "stratum": "train", "query": "Necesito saber averia", "label": "estado"}
+{"id": "train-estado-6-2", "split": "train", "group": "estado:averia", "stratum": "train", "query": "¿Cuál es averia del registro?", "label": "estado"}
+{"id": "train-estado-6-3", "split": "train", "group": "estado:averia", "stratum": "train", "query": "Quisiera consultar averia", "label": "estado"}
+{"id": "train-estado-6-4", "split": "train", "group": "estado:averia", "stratum": "train", "query": "Busca averia de esta pieza", "label": "estado"}
+{"id": "train-licencia-0-0", "split": "train", "group": "licencia:licencia", "stratum": "train", "query": "Dime licencia del dispositivo", "label": "licencia"}
+{"id": "train-licencia-0-1", "split": "train", "group": "licencia:licencia", "stratum": "train", "query": "Necesito saber licencia", "label": "licencia"}
+{"id": "train-licencia-0-2", "split": "train", "group": "licencia:licencia", "stratum": "train", "query": "¿Cuál es licencia del registro?", "label": "licencia"}
+{"id": "train-licencia-0-3", "split": "train", "group": "licencia:licencia", "stratum": "train", "query": "Quisiera consultar licencia", "label": "licencia"}
+{"id": "train-licencia-0-4", "split": "train", "group": "licencia:licencia", "stratum": "train", "query": "Busca licencia de esta pieza", "label": "licencia"}
+{"id": "train-licencia-1-0", "split": "train", "group": "licencia:permiso", "stratum": "train", "query": "Dime permiso del dispositivo", "label": "licencia"}
+{"id": "train-licencia-1-1", "split": "train", "group": "licencia:permiso", "stratum": "train", "query": "Necesito saber permiso", "label": "licencia"}
+{"id": "train-licencia-1-2", "split": "train", "group": "licencia:permiso", "stratum": "train", "query": "¿Cuál es permiso del registro?", "label": "licencia"}
+{"id": "train-licencia-1-3", "split": "train", "group": "licencia:permiso", "stratum": "train", "query": "Quisiera consultar permiso", "label": "licencia"}
+{"id": "train-licencia-1-4", "split": "train", "group": "licencia:permiso", "stratum": "train", "query": "Busca permiso de esta pieza", "label": "licencia"}
+{"id": "train-licencia-2-0", "split": "train", "group": "licencia:licenciamiento", "stratum": "train", "query": "Dime licenciamiento del dispositivo", "label": "licencia"}
+{"id": "train-licencia-2-1", "split": "train", "group": "licencia:licenciamiento", "stratum": "train", "query": "Necesito saber licenciamiento", "label": "licencia"}
+{"id": "train-licencia-2-2", "split": "train", "group": "licencia:licenciamiento", "stratum": "train", "query": "¿Cuál es licenciamiento del registro?", "label": "licencia"}
+{"id": "train-licencia-2-3", "split": "train", "group": "licencia:licenciamiento", "stratum": "train", "query": "Quisiera consultar licenciamiento", "label": "licencia"}
+{"id": "train-licencia-2-4", "split": "train", "group": "licencia:licenciamiento", "stratum": "train", "query": "Busca licenciamiento de esta pieza", "label": "licencia"}
+{"id": "train-licencia-3-0", "split": "train", "group": "licencia:derechos de uso", "stratum": "train", "query": "Dime derechos de uso del dispositivo", "label": "licencia"}
+{"id": "train-licencia-3-1", "split": "train", "group": "licencia:derechos de uso", "stratum": "train", "query": "Necesito saber derechos de uso", "label": "licencia"}
+{"id": "train-licencia-3-2", "split": "train", "group": "licencia:derechos de uso", "stratum": "train", "query": "¿Cuál es derechos de uso del registro?", "label": "licencia"}
+{"id": "train-licencia-3-3", "split": "train", "group": "licencia:derechos de uso", "stratum": "train", "query": "Quisiera consultar derechos de uso", "label": "licencia"}
+{"id": "train-licencia-3-4", "split": "train", "group": "licencia:derechos de uso", "stratum": "train", "query": "Busca derechos de uso de esta pieza", "label": "licencia"}
+{"id": "train-licencia-4-0", "split": "train", "group": "licencia:autorizacion", "stratum": "train", "query": "Dime autorizacion del dispositivo", "label": "licencia"}
+{"id": "train-licencia-4-1", "split": "train", "group": "licencia:autorizacion", "stratum": "train", "query": "Necesito saber autorizacion", "label": "licencia"}
+{"id": "train-licencia-4-2", "split": "train", "group": "licencia:autorizacion", "stratum": "train", "query": "¿Cuál es autorizacion del registro?", "label": "licencia"}
+{"id": "train-licencia-4-3", "split": "train", "group": "licencia:autorizacion", "stratum": "train", "query": "Quisiera consultar autorizacion", "label": "licencia"}
+{"id": "train-licencia-4-4", "split": "train", "group": "licencia:autorizacion", "stratum": "train", "query": "Busca autorizacion de esta pieza", "label": "licencia"}
+{"id": "train-licencia-5-0", "split": "train", "group": "licencia:redistribucion", "stratum": "train", "query": "Dime redistribucion del dispositivo", "label": "licencia"}
+{"id": "train-licencia-5-1", "split": "train", "group": "licencia:redistribucion", "stratum": "train", "query": "Necesito saber redistribucion", "label": "licencia"}
+{"id": "train-licencia-5-2", "split": "train", "group": "licencia:redistribucion", "stratum": "train", "query": "¿Cuál es redistribucion del registro?", "label": "licencia"}
+{"id": "train-licencia-5-3", "split": "train", "group": "licencia:redistribucion", "stratum": "train", "query": "Quisiera consultar redistribucion", "label": "licencia"}
+{"id": "train-licencia-5-4", "split": "train", "group": "licencia:redistribucion", "stratum": "train", "query": "Busca redistribucion de esta pieza", "label": "licencia"}
+{"id": "train-licencia-6-0", "split": "train", "group": "licencia:uso comercial", "stratum": "train", "query": "Dime uso comercial del dispositivo", "label": "licencia"}
+{"id": "train-licencia-6-1", "split": "train", "group": "licencia:uso comercial", "stratum": "train", "query": "Necesito saber uso comercial", "label": "licencia"}
+{"id": "train-licencia-6-2", "split": "train", "group": "licencia:uso comercial", "stratum": "train", "query": "¿Cuál es uso comercial del registro?", "label": "licencia"}
+{"id": "train-licencia-6-3", "split": "train", "group": "licencia:uso comercial", "stratum": "train", "query": "Quisiera consultar uso comercial", "label": "licencia"}
+{"id": "train-licencia-6-4", "split": "train", "group": "licencia:uso comercial", "stratum": "train", "query": "Busca uso comercial de esta pieza", "label": "licencia"}
+{"id": "train-desconocido-0-0", "split": "train", "group": "desconocido:precio", "stratum": "train", "query": "Dime precio del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-0-1", "split": "train", "group": "desconocido:precio", "stratum": "train", "query": "Necesito saber precio", "label": "desconocido"}
+{"id": "train-desconocido-0-2", "split": "train", "group": "desconocido:precio", "stratum": "train", "query": "¿Cuál es precio del registro?", "label": "desconocido"}
+{"id": "train-desconocido-0-3", "split": "train", "group": "desconocido:precio", "stratum": "train", "query": "Quisiera consultar precio", "label": "desconocido"}
+{"id": "train-desconocido-0-4", "split": "train", "group": "desconocido:precio", "stratum": "train", "query": "Busca precio de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-1-0", "split": "train", "group": "desconocido:peso", "stratum": "train", "query": "Dime peso del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-1-1", "split": "train", "group": "desconocido:peso", "stratum": "train", "query": "Necesito saber peso", "label": "desconocido"}
+{"id": "train-desconocido-1-2", "split": "train", "group": "desconocido:peso", "stratum": "train", "query": "¿Cuál es peso del registro?", "label": "desconocido"}
+{"id": "train-desconocido-1-3", "split": "train", "group": "desconocido:peso", "stratum": "train", "query": "Quisiera consultar peso", "label": "desconocido"}
+{"id": "train-desconocido-1-4", "split": "train", "group": "desconocido:peso", "stratum": "train", "query": "Busca peso de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-2-0", "split": "train", "group": "desconocido:fecha de compra", "stratum": "train", "query": "Dime fecha de compra del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-2-1", "split": "train", "group": "desconocido:fecha de compra", "stratum": "train", "query": "Necesito saber fecha de compra", "label": "desconocido"}
+{"id": "train-desconocido-2-2", "split": "train", "group": "desconocido:fecha de compra", "stratum": "train", "query": "¿Cuál es fecha de compra del registro?", "label": "desconocido"}
+{"id": "train-desconocido-2-3", "split": "train", "group": "desconocido:fecha de compra", "stratum": "train", "query": "Quisiera consultar fecha de compra", "label": "desconocido"}
+{"id": "train-desconocido-2-4", "split": "train", "group": "desconocido:fecha de compra", "stratum": "train", "query": "Busca fecha de compra de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-3-0", "split": "train", "group": "desconocido:nombre del vendedor", "stratum": "train", "query": "Dime nombre del vendedor del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-3-1", "split": "train", "group": "desconocido:nombre del vendedor", "stratum": "train", "query": "Necesito saber nombre del vendedor", "label": "desconocido"}
+{"id": "train-desconocido-3-2", "split": "train", "group": "desconocido:nombre del vendedor", "stratum": "train", "query": "¿Cuál es nombre del vendedor del registro?", "label": "desconocido"}
+{"id": "train-desconocido-3-3", "split": "train", "group": "desconocido:nombre del vendedor", "stratum": "train", "query": "Quisiera consultar nombre del vendedor", "label": "desconocido"}
+{"id": "train-desconocido-3-4", "split": "train", "group": "desconocido:nombre del vendedor", "stratum": "train", "query": "Busca nombre del vendedor de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-4-0", "split": "train", "group": "desconocido:direccion", "stratum": "train", "query": "Dime direccion del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-4-1", "split": "train", "group": "desconocido:direccion", "stratum": "train", "query": "Necesito saber direccion", "label": "desconocido"}
+{"id": "train-desconocido-4-2", "split": "train", "group": "desconocido:direccion", "stratum": "train", "query": "¿Cuál es direccion del registro?", "label": "desconocido"}
+{"id": "train-desconocido-4-3", "split": "train", "group": "desconocido:direccion", "stratum": "train", "query": "Quisiera consultar direccion", "label": "desconocido"}
+{"id": "train-desconocido-4-4", "split": "train", "group": "desconocido:direccion", "stratum": "train", "query": "Busca direccion de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-5-0", "split": "train", "group": "desconocido:horario", "stratum": "train", "query": "Dime horario del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-5-1", "split": "train", "group": "desconocido:horario", "stratum": "train", "query": "Necesito saber horario", "label": "desconocido"}
+{"id": "train-desconocido-5-2", "split": "train", "group": "desconocido:horario", "stratum": "train", "query": "¿Cuál es horario del registro?", "label": "desconocido"}
+{"id": "train-desconocido-5-3", "split": "train", "group": "desconocido:horario", "stratum": "train", "query": "Quisiera consultar horario", "label": "desconocido"}
+{"id": "train-desconocido-5-4", "split": "train", "group": "desconocido:horario", "stratum": "train", "query": "Busca horario de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-6-0", "split": "train", "group": "desconocido:que sabes", "stratum": "train", "query": "Dime que sabes del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-6-1", "split": "train", "group": "desconocido:que sabes", "stratum": "train", "query": "Necesito saber que sabes", "label": "desconocido"}
+{"id": "train-desconocido-6-2", "split": "train", "group": "desconocido:que sabes", "stratum": "train", "query": "¿Cuál es que sabes del registro?", "label": "desconocido"}
+{"id": "train-desconocido-6-3", "split": "train", "group": "desconocido:que sabes", "stratum": "train", "query": "Quisiera consultar que sabes", "label": "desconocido"}
+{"id": "train-desconocido-6-4", "split": "train", "group": "desconocido:que sabes", "stratum": "train", "query": "Busca que sabes de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-7-0", "split": "train", "group": "desconocido:descripcion completa", "stratum": "train", "query": "Dime descripcion completa del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-7-1", "split": "train", "group": "desconocido:descripcion completa", "stratum": "train", "query": "Necesito saber descripcion completa", "label": "desconocido"}
+{"id": "train-desconocido-7-2", "split": "train", "group": "desconocido:descripcion completa", "stratum": "train", "query": "¿Cuál es descripcion completa del registro?", "label": "desconocido"}
+{"id": "train-desconocido-7-3", "split": "train", "group": "desconocido:descripcion completa", "stratum": "train", "query": "Quisiera consultar descripcion completa", "label": "desconocido"}
+{"id": "train-desconocido-7-4", "split": "train", "group": "desconocido:descripcion completa", "stratum": "train", "query": "Busca descripcion completa de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-8-0", "split": "train", "group": "desconocido:cuanto cuesta", "stratum": "train", "query": "Dime cuanto cuesta del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-8-1", "split": "train", "group": "desconocido:cuanto cuesta", "stratum": "train", "query": "Necesito saber cuanto cuesta", "label": "desconocido"}
+{"id": "train-desconocido-8-2", "split": "train", "group": "desconocido:cuanto cuesta", "stratum": "train", "query": "¿Cuál es cuanto cuesta del registro?", "label": "desconocido"}
+{"id": "train-desconocido-8-3", "split": "train", "group": "desconocido:cuanto cuesta", "stratum": "train", "query": "Quisiera consultar cuanto cuesta", "label": "desconocido"}
+{"id": "train-desconocido-8-4", "split": "train", "group": "desconocido:cuanto cuesta", "stratum": "train", "query": "Busca cuanto cuesta de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-9-0", "split": "train", "group": "desconocido:quien lo hizo", "stratum": "train", "query": "Dime quien lo hizo del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-9-1", "split": "train", "group": "desconocido:quien lo hizo", "stratum": "train", "query": "Necesito saber quien lo hizo", "label": "desconocido"}
+{"id": "train-desconocido-9-2", "split": "train", "group": "desconocido:quien lo hizo", "stratum": "train", "query": "¿Cuál es quien lo hizo del registro?", "label": "desconocido"}
+{"id": "train-desconocido-9-3", "split": "train", "group": "desconocido:quien lo hizo", "stratum": "train", "query": "Quisiera consultar quien lo hizo", "label": "desconocido"}
+{"id": "train-desconocido-9-4", "split": "train", "group": "desconocido:quien lo hizo", "stratum": "train", "query": "Busca quien lo hizo de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-10-0", "split": "train", "group": "desconocido:no me interesa", "stratum": "train", "query": "Dime no me interesa del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-10-1", "split": "train", "group": "desconocido:no me interesa", "stratum": "train", "query": "Necesito saber no me interesa", "label": "desconocido"}
+{"id": "train-desconocido-10-2", "split": "train", "group": "desconocido:no me interesa", "stratum": "train", "query": "¿Cuál es no me interesa del registro?", "label": "desconocido"}
+{"id": "train-desconocido-10-3", "split": "train", "group": "desconocido:no me interesa", "stratum": "train", "query": "Quisiera consultar no me interesa", "label": "desconocido"}
+{"id": "train-desconocido-10-4", "split": "train", "group": "desconocido:no me interesa", "stratum": "train", "query": "Busca no me interesa de esta pieza", "label": "desconocido"}
+{"id": "train-desconocido-11-0", "split": "train", "group": "desconocido:version y color", "stratum": "train", "query": "Dime version y color del dispositivo", "label": "desconocido"}
+{"id": "train-desconocido-11-1", "split": "train", "group": "desconocido:version y color", "stratum": "train", "query": "Necesito saber version y color", "label": "desconocido"}
+{"id": "train-desconocido-11-2", "split": "train", "group": "desconocido:version y color", "stratum": "train", "query": "¿Cuál es version y color del registro?", "label": "desconocido"}
+{"id": "train-desconocido-11-3", "split": "train", "group": "desconocido:version y color", "stratum": "train", "query": "Quisiera consultar version y color", "label": "desconocido"}
+{"id": "train-desconocido-11-4", "split": "train", "group": "desconocido:version y color", "stratum": "train", "query": "Busca version y color de esta pieza", "label": "desconocido"}
+{"id": "val-version-0-0", "split": "val", "group": "version:versiones", "stratum": "val", "query": "¿Me confirmas versiones?", "label": "version"}
+{"id": "val-version-0-1", "split": "val", "group": "version:versiones", "stratum": "val", "query": "En la ficha, necesito versiones", "label": "version"}
+{"id": "val-version-0-2", "split": "val", "group": "version:versiones", "stratum": "val", "query": "Consulta por versiones del aparato", "label": "version"}
+{"id": "val-version-1-0", "split": "val", "group": "version:que edicion", "stratum": "val", "query": "¿Me confirmas que edicion?", "label": "version"}
+{"id": "val-version-1-1", "split": "val", "group": "version:que edicion", "stratum": "val", "query": "En la ficha, necesito que edicion", "label": "version"}
+{"id": "val-version-1-2", "split": "val", "group": "version:que edicion", "stratum": "val", "query": "Consulta por que edicion del aparato", "label": "version"}
+{"id": "val-version-2-0", "split": "val", "group": "version:ultima revision", "stratum": "val", "query": "¿Me confirmas ultima revision?", "label": "version"}
+{"id": "val-version-2-1", "split": "val", "group": "version:ultima revision", "stratum": "val", "query": "En la ficha, necesito ultima revision", "label": "version"}
+{"id": "val-version-2-2", "split": "val", "group": "version:ultima revision", "stratum": "val", "query": "Consulta por ultima revision del aparato", "label": "version"}
+{"id": "val-color-0-0", "split": "val", "group": "color:colores", "stratum": "val", "query": "¿Me confirmas colores?", "label": "color"}
+{"id": "val-color-0-1", "split": "val", "group": "color:colores", "stratum": "val", "query": "En la ficha, necesito colores", "label": "color"}
+{"id": "val-color-0-2", "split": "val", "group": "color:colores", "stratum": "val", "query": "Consulta por colores del aparato", "label": "color"}
+{"id": "val-color-1-0", "split": "val", "group": "color:de que tono", "stratum": "val", "query": "¿Me confirmas de que tono?", "label": "color"}
+{"id": "val-color-1-1", "split": "val", "group": "color:de que tono", "stratum": "val", "query": "En la ficha, necesito de que tono", "label": "color"}
+{"id": "val-color-1-2", "split": "val", "group": "color:de que tono", "stratum": "val", "query": "Consulta por de que tono del aparato", "label": "color"}
+{"id": "val-color-2-0", "split": "val", "group": "color:tonalidades", "stratum": "val", "query": "¿Me confirmas tonalidades?", "label": "color"}
+{"id": "val-color-2-1", "split": "val", "group": "color:tonalidades", "stratum": "val", "query": "En la ficha, necesito tonalidades", "label": "color"}
+{"id": "val-color-2-2", "split": "val", "group": "color:tonalidades", "stratum": "val", "query": "Consulta por tonalidades del aparato", "label": "color"}
+{"id": "val-capacidad-0-0", "split": "val", "group": "capacidad:capacidades", "stratum": "val", "query": "¿Me confirmas capacidades?", "label": "capacidad"}
+{"id": "val-capacidad-0-1", "split": "val", "group": "capacidad:capacidades", "stratum": "val", "query": "En la ficha, necesito capacidades", "label": "capacidad"}
+{"id": "val-capacidad-0-2", "split": "val", "group": "capacidad:capacidades", "stratum": "val", "query": "Consulta por capacidades del aparato", "label": "capacidad"}
+{"id": "val-capacidad-1-0", "split": "val", "group": "capacidad:cuantos litros", "stratum": "val", "query": "¿Me confirmas cuantos litros?", "label": "capacidad"}
+{"id": "val-capacidad-1-1", "split": "val", "group": "capacidad:cuantos litros", "stratum": "val", "query": "En la ficha, necesito cuantos litros", "label": "capacidad"}
+{"id": "val-capacidad-1-2", "split": "val", "group": "capacidad:cuantos litros", "stratum": "val", "query": "Consulta por cuantos litros del aparato", "label": "capacidad"}
+{"id": "val-capacidad-2-0", "split": "val", "group": "capacidad:volumen total", "stratum": "val", "query": "¿Me confirmas volumen total?", "label": "capacidad"}
+{"id": "val-capacidad-2-1", "split": "val", "group": "capacidad:volumen total", "stratum": "val", "query": "En la ficha, necesito volumen total", "label": "capacidad"}
+{"id": "val-capacidad-2-2", "split": "val", "group": "capacidad:volumen total", "stratum": "val", "query": "Consulta por volumen total del aparato", "label": "capacidad"}
+{"id": "val-material-0-0", "split": "val", "group": "material:materiales", "stratum": "val", "query": "¿Me confirmas materiales?", "label": "material"}
+{"id": "val-material-0-1", "split": "val", "group": "material:materiales", "stratum": "val", "query": "En la ficha, necesito materiales", "label": "material"}
+{"id": "val-material-0-2", "split": "val", "group": "material:materiales", "stratum": "val", "query": "Consulta por materiales del aparato", "label": "material"}
+{"id": "val-material-1-0", "split": "val", "group": "material:de que esta fabricado", "stratum": "val", "query": "¿Me confirmas de que esta fabricado?", "label": "material"}
+{"id": "val-material-1-1", "split": "val", "group": "material:de que esta fabricado", "stratum": "val", "query": "En la ficha, necesito de que esta fabricado", "label": "material"}
+{"id": "val-material-1-2", "split": "val", "group": "material:de que esta fabricado", "stratum": "val", "query": "Consulta por de que esta fabricado del aparato", "label": "material"}
+{"id": "val-material-2-0", "split": "val", "group": "material:composicion fisica", "stratum": "val", "query": "¿Me confirmas composicion fisica?", "label": "material"}
+{"id": "val-material-2-1", "split": "val", "group": "material:composicion fisica", "stratum": "val", "query": "En la ficha, necesito composicion fisica", "label": "material"}
+{"id": "val-material-2-2", "split": "val", "group": "material:composicion fisica", "stratum": "val", "query": "Consulta por composicion fisica del aparato", "label": "material"}
+{"id": "val-estado-0-0", "split": "val", "group": "estado:como funciona", "stratum": "val", "query": "¿Me confirmas como funciona?", "label": "estado"}
+{"id": "val-estado-0-1", "split": "val", "group": "estado:como funciona", "stratum": "val", "query": "En la ficha, necesito como funciona", "label": "estado"}
+{"id": "val-estado-0-2", "split": "val", "group": "estado:como funciona", "stratum": "val", "query": "Consulta por como funciona del aparato", "label": "estado"}
+{"id": "val-estado-1-0", "split": "val", "group": "estado:en que estado", "stratum": "val", "query": "¿Me confirmas en que estado?", "label": "estado"}
+{"id": "val-estado-1-1", "split": "val", "group": "estado:en que estado", "stratum": "val", "query": "En la ficha, necesito en que estado", "label": "estado"}
+{"id": "val-estado-1-2", "split": "val", "group": "estado:en que estado", "stratum": "val", "query": "Consulta por en que estado del aparato", "label": "estado"}
+{"id": "val-estado-2-0", "split": "val", "group": "estado:esta operativo", "stratum": "val", "query": "¿Me confirmas esta operativo?", "label": "estado"}
+{"id": "val-estado-2-1", "split": "val", "group": "estado:esta operativo", "stratum": "val", "query": "En la ficha, necesito esta operativo", "label": "estado"}
+{"id": "val-estado-2-2", "split": "val", "group": "estado:esta operativo", "stratum": "val", "query": "Consulta por esta operativo del aparato", "label": "estado"}
+{"id": "val-licencia-0-0", "split": "val", "group": "licencia:licencias", "stratum": "val", "query": "¿Me confirmas licencias?", "label": "licencia"}
+{"id": "val-licencia-0-1", "split": "val", "group": "licencia:licencias", "stratum": "val", "query": "En la ficha, necesito licencias", "label": "licencia"}
+{"id": "val-licencia-0-2", "split": "val", "group": "licencia:licencias", "stratum": "val", "query": "Consulta por licencias del aparato", "label": "licencia"}
+{"id": "val-licencia-1-0", "split": "val", "group": "licencia:permisos", "stratum": "val", "query": "¿Me confirmas permisos?", "label": "licencia"}
+{"id": "val-licencia-1-1", "split": "val", "group": "licencia:permisos", "stratum": "val", "query": "En la ficha, necesito permisos", "label": "licencia"}
+{"id": "val-licencia-1-2", "split": "val", "group": "licencia:permisos", "stratum": "val", "query": "Consulta por permisos del aparato", "label": "licencia"}
+{"id": "val-licencia-2-0", "split": "val", "group": "licencia:licencia de uso", "stratum": "val", "query": "¿Me confirmas licencia de uso?", "label": "licencia"}
+{"id": "val-licencia-2-1", "split": "val", "group": "licencia:licencia de uso", "stratum": "val", "query": "En la ficha, necesito licencia de uso", "label": "licencia"}
+{"id": "val-licencia-2-2", "split": "val", "group": "licencia:licencia de uso", "stratum": "val", "query": "Consulta por licencia de uso del aparato", "label": "licencia"}
+{"id": "val-desconocido-0-0", "split": "val", "group": "desconocido:donde lo compraron", "stratum": "val", "query": "¿Me confirmas donde lo compraron?", "label": "desconocido"}
+{"id": "val-desconocido-0-1", "split": "val", "group": "desconocido:donde lo compraron", "stratum": "val", "query": "En la ficha, necesito donde lo compraron", "label": "desconocido"}
+{"id": "val-desconocido-0-2", "split": "val", "group": "desconocido:donde lo compraron", "stratum": "val", "query": "Consulta por donde lo compraron del aparato", "label": "desconocido"}
+{"id": "val-desconocido-1-0", "split": "val", "group": "desconocido:hora de llegada", "stratum": "val", "query": "¿Me confirmas hora de llegada?", "label": "desconocido"}
+{"id": "val-desconocido-1-1", "split": "val", "group": "desconocido:hora de llegada", "stratum": "val", "query": "En la ficha, necesito hora de llegada", "label": "desconocido"}
+{"id": "val-desconocido-1-2", "split": "val", "group": "desconocido:hora de llegada", "stratum": "val", "query": "Consulta por hora de llegada del aparato", "label": "desconocido"}
+{"id": "val-desconocido-2-0", "split": "val", "group": "desconocido:color y material", "stratum": "val", "query": "¿Me confirmas color y material?", "label": "desconocido"}
+{"id": "val-desconocido-2-1", "split": "val", "group": "desconocido:color y material", "stratum": "val", "query": "En la ficha, necesito color y material", "label": "desconocido"}
+{"id": "val-desconocido-2-2", "split": "val", "group": "desconocido:color y material", "stratum": "val", "query": "Consulta por color y material del aparato", "label": "desconocido"}
+{"id": "val-desconocido-3-0", "split": "val", "group": "desconocido:que se sabe", "stratum": "val", "query": "¿Me confirmas que se sabe?", "label": "desconocido"}
+{"id": "val-desconocido-3-1", "split": "val", "group": "desconocido:que se sabe", "stratum": "val", "query": "En la ficha, necesito que se sabe", "label": "desconocido"}
+{"id": "val-desconocido-3-2", "split": "val", "group": "desconocido:que se sabe", "stratum": "val", "query": "Consulta por que se sabe del aparato", "label": "desconocido"}
+{"id": "val-desconocido-4-0", "split": "val", "group": "desconocido:presupuesto", "stratum": "val", "query": "¿Me confirmas presupuesto?", "label": "desconocido"}
+{"id": "val-desconocido-4-1", "split": "val", "group": "desconocido:presupuesto", "stratum": "val", "query": "En la ficha, necesito presupuesto", "label": "desconocido"}
+{"id": "val-desconocido-4-2", "split": "val", "group": "desconocido:presupuesto", "stratum": "val", "query": "Consulta por presupuesto del aparato", "label": "desconocido"}
+{"id": "val-desconocido-5-0", "split": "val", "group": "desconocido:no especificado", "stratum": "val", "query": "¿Me confirmas no especificado?", "label": "desconocido"}
+{"id": "val-desconocido-5-1", "split": "val", "group": "desconocido:no especificado", "stratum": "val", "query": "En la ficha, necesito no especificado", "label": "desconocido"}
+{"id": "val-desconocido-5-2", "split": "val", "group": "desconocido:no especificado", "stratum": "val", "query": "Consulta por no especificado del aparato", "label": "desconocido"}
+{"id": "test-version-0-0", "split": "test", "group": "version:test:0", "stratum": "reformulado", "query": "¿Cuál es la revisión del equipo?", "label": "version"}
+{"id": "test-version-0-1", "split": "test", "group": "version:test:0", "stratum": "reformulado", "query": "Me falta el número de entrega.", "label": "version"}
+{"id": "test-version-0-2", "split": "test", "group": "version:test:0", "stratum": "reformulado", "query": "Dime la edición que corresponde.", "label": "version"}
+{"id": "test-version-1-0", "split": "test", "group": "version:test:1", "stratum": "morfologia", "query": "¿Qué versionado tiene el aparato?", "label": "version"}
+{"id": "test-version-1-1", "split": "test", "group": "version:test:1", "stratum": "morfologia", "query": "¿Está actualizado a qué generación?", "label": "version"}
+{"id": "test-version-1-2", "split": "test", "group": "version:test:1", "stratum": "morfologia", "query": "¿Qué revisiones registra?", "label": "version"}
+{"id": "test-version-2-0", "split": "test", "group": "version:test:2", "stratum": "semantico_nuevo", "query": "¿De qué tirada se trata?", "label": "version"}
+{"id": "test-version-2-1", "split": "test", "group": "version:test:2", "stratum": "semantico_nuevo", "query": "¿Qué iteración del producto es?", "label": "version"}
+{"id": "test-version-2-2", "split": "test", "group": "version:test:2", "stratum": "semantico_nuevo", "query": "¿Cuál es el número que distingue esta compilación de la anterior?", "label": "version"}
+{"id": "test-color-0-0", "split": "test", "group": "color:test:0", "stratum": "reformulado", "query": "¿De qué tono es la pieza?", "label": "color"}
+{"id": "test-color-0-1", "split": "test", "group": "color:test:0", "stratum": "reformulado", "query": "Indica el pigmento de la cubierta.", "label": "color"}
+{"id": "test-color-0-2", "split": "test", "group": "color:test:0", "stratum": "reformulado", "query": "Necesito saber el matiz.", "label": "color"}
+{"id": "test-color-1-0", "split": "test", "group": "color:test:1", "stratum": "morfologia", "query": "¿Qué tonalidades lleva el equipo?", "label": "color"}
+{"id": "test-color-1-1", "split": "test", "group": "color:test:1", "stratum": "morfologia", "query": "¿Qué coloraciones aparecen?", "label": "color"}
+{"id": "test-color-1-2", "split": "test", "group": "color:test:1", "stratum": "morfologia", "query": "¿Cómo está pigmentado?", "label": "color"}
+{"id": "test-color-2-0", "split": "test", "group": "color:test:2", "stratum": "semantico_nuevo", "query": "¿Qué cromatismo tiene?", "label": "color"}
+{"id": "test-color-2-1", "split": "test", "group": "color:test:2", "stratum": "semantico_nuevo", "query": "¿Qué pinta tiene la cubierta, azul o roja?", "label": "color"}
+{"id": "test-color-2-2", "split": "test", "group": "color:test:2", "stratum": "semantico_nuevo", "query": "¿Con qué aspecto visual se pintó?", "label": "color"}
+{"id": "test-capacidad-0-0", "split": "test", "group": "capacidad:test:0", "stratum": "reformulado", "query": "¿Cuántos litros admite?", "label": "capacidad"}
+{"id": "test-capacidad-0-1", "split": "test", "group": "capacidad:test:0", "stratum": "reformulado", "query": "¿Qué cabida tiene el recipiente?", "label": "capacidad"}
+{"id": "test-capacidad-0-2", "split": "test", "group": "capacidad:test:0", "stratum": "reformulado", "query": "Indícame el volumen registrado.", "label": "capacidad"}
+{"id": "test-capacidad-1-0", "split": "test", "group": "capacidad:test:1", "stratum": "morfologia", "query": "¿Cuánto almacenaría?", "label": "capacidad"}
+{"id": "test-capacidad-1-1", "split": "test", "group": "capacidad:test:1", "stratum": "morfologia", "query": "¿Cuáles son sus capacidades?", "label": "capacidad"}
+{"id": "test-capacidad-1-2", "split": "test", "group": "capacidad:test:1", "stratum": "morfologia", "query": "¿Qué cubicación consta?", "label": "capacidad"}
+{"id": "test-capacidad-2-0", "split": "test", "group": "capacidad:test:2", "stratum": "semantico_nuevo", "query": "¿Cuál es su cubicaje?", "label": "capacidad"}
+{"id": "test-capacidad-2-1", "split": "test", "group": "capacidad:test:2", "stratum": "semantico_nuevo", "query": "¿Se le pueden echar veinte unidades o solo diez?", "label": "capacidad"}
+{"id": "test-capacidad-2-2", "split": "test", "group": "capacidad:test:2", "stratum": "semantico_nuevo", "query": "¿Hasta dónde se puede llenar sin desbordar?", "label": "capacidad"}
+{"id": "test-material-0-0", "split": "test", "group": "material:test:0", "stratum": "reformulado", "query": "¿De qué está fabricado?", "label": "material"}
+{"id": "test-material-0-1", "split": "test", "group": "material:test:0", "stratum": "reformulado", "query": "Dime cuál es la materia prima.", "label": "material"}
+{"id": "test-material-0-2", "split": "test", "group": "material:test:0", "stratum": "reformulado", "query": "¿Qué aleación se utilizó?", "label": "material"}
+{"id": "test-material-1-0", "split": "test", "group": "material:test:1", "stratum": "morfologia", "query": "¿Qué materiales usaron?", "label": "material"}
+{"id": "test-material-1-1", "split": "test", "group": "material:test:1", "stratum": "morfologia", "query": "¿Cómo lo fabricaron y con qué?", "label": "material"}
+{"id": "test-material-1-2", "split": "test", "group": "material:test:1", "stratum": "morfologia", "query": "¿Qué componentes componen la pieza?", "label": "material"}
+{"id": "test-material-2-0", "split": "test", "group": "material:test:2", "stratum": "semantico_nuevo", "query": "¿Es de metal o de madera?", "label": "material"}
+{"id": "test-material-2-1", "split": "test", "group": "material:test:2", "stratum": "semantico_nuevo", "query": "¿Qué sustancia constituye la carcasa?", "label": "material"}
+{"id": "test-material-2-2", "split": "test", "group": "material:test:2", "stratum": "semantico_nuevo", "query": "¿Qué usaron para construirlo físicamente?", "label": "material"}
+{"id": "test-estado-0-0", "split": "test", "group": "estado:test:0", "stratum": "reformulado", "query": "¿Qué estado consta en la ficha?", "label": "estado"}
+{"id": "test-estado-0-1", "split": "test", "group": "estado:test:0", "stratum": "reformulado", "query": "Me gustaría saber si funciona.", "label": "estado"}
+{"id": "test-estado-0-2", "split": "test", "group": "estado:test:0", "stratum": "reformulado", "query": "¿Hay alguna avería?", "label": "estado"}
+{"id": "test-estado-1-0", "split": "test", "group": "estado:test:1", "stratum": "morfologia", "query": "¿Se encuentra funcionando?", "label": "estado"}
+{"id": "test-estado-1-1", "split": "test", "group": "estado:test:1", "stratum": "morfologia", "query": "¿Está operativa la máquina?", "label": "estado"}
+{"id": "test-estado-1-2", "split": "test", "group": "estado:test:1", "stratum": "morfologia", "query": "¿Cuáles son las condiciones actuales?", "label": "estado"}
+{"id": "test-estado-2-0", "split": "test", "group": "estado:test:2", "stratum": "semantico_nuevo", "query": "¿Sigue en marcha o se detuvo?", "label": "estado"}
+{"id": "test-estado-2-1", "split": "test", "group": "estado:test:2", "stratum": "semantico_nuevo", "query": "¿Está vivo ese dispositivo?", "label": "estado"}
+{"id": "test-estado-2-2", "split": "test", "group": "estado:test:2", "stratum": "semantico_nuevo", "query": "¿Se encuentra listo para trabajar o fuera de servicio?", "label": "estado"}
+{"id": "test-licencia-0-0", "split": "test", "group": "licencia:test:0", "stratum": "reformulado", "query": "¿Qué licencia tiene?", "label": "licencia"}
+{"id": "test-licencia-0-1", "split": "test", "group": "licencia:test:0", "stratum": "reformulado", "query": "¿Hay permiso de redistribución?", "label": "licencia"}
+{"id": "test-licencia-0-2", "split": "test", "group": "licencia:test:0", "stratum": "reformulado", "query": "¿Qué derechos de uso tiene el programa?", "label": "licencia"}
+{"id": "test-licencia-1-0", "split": "test", "group": "licencia:test:1", "stratum": "morfologia", "query": "¿Está licenciado?", "label": "licencia"}
+{"id": "test-licencia-1-1", "split": "test", "group": "licencia:test:1", "stratum": "morfologia", "query": "¿Qué autorizaciones existen?", "label": "licencia"}
+{"id": "test-licencia-1-2", "split": "test", "group": "licencia:test:1", "stratum": "morfologia", "query": "¿Se permite redistribuirlo?", "label": "licencia"}
+{"id": "test-licencia-2-0", "split": "test", "group": "licencia:test:2", "stratum": "semantico_nuevo", "query": "¿Qué régimen jurídico le corresponde?", "label": "licencia"}
+{"id": "test-licencia-2-1", "split": "test", "group": "licencia:test:2", "stratum": "semantico_nuevo", "query": "¿Puedo copiar el programa y venderlo legalmente?", "label": "licencia"}
+{"id": "test-licencia-2-2", "split": "test", "group": "licencia:test:2", "stratum": "semantico_nuevo", "query": "¿Estoy autorizado a compartir el software con terceros?", "label": "licencia"}
+{"id": "test-desconocido-0-0", "split": "test", "group": "desconocido:test:0", "stratum": "fuera_dominio", "query": "¿Cuánto pesa la pieza?", "label": "desconocido"}
+{"id": "test-desconocido-0-1", "split": "test", "group": "desconocido:test:0", "stratum": "fuera_dominio", "query": "¿Quién la vendió?", "label": "desconocido"}
+{"id": "test-desconocido-0-2", "split": "test", "group": "desconocido:test:0", "stratum": "fuera_dominio", "query": "¿Cuándo llegó al almacén?", "label": "desconocido"}
+{"id": "test-desconocido-1-0", "split": "test", "group": "desconocido:test:1", "stratum": "multicampo", "query": "¿Qué capacidad y color tiene?", "label": "desconocido"}
+{"id": "test-desconocido-1-1", "split": "test", "group": "desconocido:test:1", "stratum": "multicampo", "query": "¿Cuál es el estado y la licencia?", "label": "desconocido"}
+{"id": "test-desconocido-1-2", "split": "test", "group": "desconocido:test:1", "stratum": "multicampo", "query": "Necesito material y versión.", "label": "desconocido"}
+{"id": "test-desconocido-2-0", "split": "test", "group": "desconocido:test:2", "stratum": "insuficiente", "query": "No me digas nada aún.", "label": "desconocido"}
+{"id": "test-desconocido-2-1", "split": "test", "group": "desconocido:test:2", "stratum": "insuficiente", "query": "¿Qué hay sobre esto?", "label": "desconocido"}
+{"id": "test-desconocido-2-2", "split": "test", "group": "desconocido:test:2", "stratum": "insuficiente", "query": "¿Dónde lo conseguiste?", "label": "desconocido"}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "t-reuso-00",
+    "stratum": "reuso",
+    "expected": "version",
+    "query": "Encuentra el número de build de la consola."
+  },
+  {
+    "id": "t-reuso-01",
+    "stratum": "reuso",
+    "expected": "version",
+    "query": "¿Hay revisión de firmware para el proyector?"
+  },
+  {
+    "id": "t-reuso-02",
+    "stratum": "reuso",
+    "expected": "color",
+    "query": "Me interesa el cromatismo del mural."
+  },
+  {
+    "id": "t-reuso-03",
+    "stratum": "reuso",
+    "expected": "color",
+    "query": "Anota la gama de pintura de la caja."
+  },
+  {
+    "id": "t-reuso-04",
+    "stratum": "reuso",
+    "expected": "capacidad",
+    "query": "Confirma el aforo permitido de la cámara."
+  },
+  {
+    "id": "t-reuso-05",
+    "stratum": "reuso",
+    "expected": "capacidad",
+    "query": "¿Qué cubicaje nominal tiene el tanque?"
+  },
+  {
+    "id": "t-reuso-06",
+    "stratum": "reuso",
+    "expected": "material",
+    "query": "Consulta el sustrato de la placa."
+  },
+  {
+    "id": "t-reuso-07",
+    "stratum": "reuso",
+    "expected": "material",
+    "query": "Busca la sustancia constitutiva del soporte."
+  },
+  {
+    "id": "t-reuso-08",
+    "stratum": "reuso",
+    "expected": "estado",
+    "query": "¿Se registró disponibilidad operativa del motor?"
+  },
+  {
+    "id": "t-reuso-09",
+    "stratum": "reuso",
+    "expected": "estado",
+    "query": "Dime el nivel de servicio funcional del lector."
+  },
+  {
+    "id": "t-reuso-10",
+    "stratum": "reuso",
+    "expected": "licencia",
+    "query": "Comprueba el régimen de copia del editor."
+  },
+  {
+    "id": "t-reuso-11",
+    "stratum": "reuso",
+    "expected": "licencia",
+    "query": "Me falta la autorización de distribución del complemento."
+  },
+  {
+    "id": "t-variante-00",
+    "stratum": "variante",
+    "expected": "version",
+    "query": "¿Qué números de builds utiliza?"
+  },
+  {
+    "id": "t-variante-01",
+    "stratum": "variante",
+    "expected": "version",
+    "query": "¿Hay revisiones del firmware?"
+  },
+  {
+    "id": "t-variante-02",
+    "stratum": "variante",
+    "expected": "color",
+    "query": "¿Qué cromatismos presenta?"
+  },
+  {
+    "id": "t-variante-03",
+    "stratum": "variante",
+    "expected": "color",
+    "query": "¿Cuáles son las gamas de pinturas?"
+  },
+  {
+    "id": "t-variante-04",
+    "stratum": "variante",
+    "expected": "capacidad",
+    "query": "¿Cuáles son los aforos permitidos?"
+  },
+  {
+    "id": "t-variante-05",
+    "stratum": "variante",
+    "expected": "capacidad",
+    "query": "Muestra los cubicajes nominales."
+  },
+  {
+    "id": "t-variante-06",
+    "stratum": "variante",
+    "expected": "material",
+    "query": "¿Qué sustratos usaron?"
+  },
+  {
+    "id": "t-variante-07",
+    "stratum": "variante",
+    "expected": "material",
+    "query": "Enumera sus sustancias constitutivas."
+  },
+  {
+    "id": "t-variante-08",
+    "stratum": "variante",
+    "expected": "estado",
+    "query": "Confirma las disponibilidades operativas."
+  },
+  {
+    "id": "t-variante-09",
+    "stratum": "variante",
+    "expected": "estado",
+    "query": "¿Qué niveles de servicios funcionales tiene?"
+  },
+  {
+    "id": "t-variante-10",
+    "stratum": "variante",
+    "expected": "licencia",
+    "query": "¿Qué regímenes de copia aplican?"
+  },
+  {
+    "id": "t-variante-11",
+    "stratum": "variante",
+    "expected": "licencia",
+    "query": "¿Cuáles son las autorizaciones de distribuciones?"
+  },
+  {
+    "id": "t-nueva-00",
+    "stratum": "nueva",
+    "expected": "version",
+    "query": "¿Qué lanzamiento reemplaza al anterior?"
+  },
+  {
+    "id": "t-nueva-01",
+    "stratum": "nueva",
+    "expected": "version",
+    "query": "¿De qué tirada es el aparato?"
+  },
+  {
+    "id": "t-nueva-02",
+    "stratum": "nueva",
+    "expected": "color",
+    "query": "¿Se ve azul o rojo?"
+  },
+  {
+    "id": "t-nueva-03",
+    "stratum": "nueva",
+    "expected": "color",
+    "query": "¿Qué tinte lleva?"
+  },
+  {
+    "id": "t-nueva-04",
+    "stratum": "nueva",
+    "expected": "capacidad",
+    "query": "¿Cuánto puede contener antes de rebalsar?"
+  },
+  {
+    "id": "t-nueva-05",
+    "stratum": "nueva",
+    "expected": "capacidad",
+    "query": "¿Qué espacio útil admite?"
+  },
+  {
+    "id": "t-nueva-06",
+    "stratum": "nueva",
+    "expected": "material",
+    "query": "¿Es madera o plástico?"
+  },
+  {
+    "id": "t-nueva-07",
+    "stratum": "nueva",
+    "expected": "material",
+    "query": "¿Qué usaron para construir su soporte?"
+  },
+  {
+    "id": "t-nueva-08",
+    "stratum": "nueva",
+    "expected": "estado",
+    "query": "¿El dispositivo sigue en marcha?"
+  },
+  {
+    "id": "t-nueva-09",
+    "stratum": "nueva",
+    "expected": "estado",
+    "query": "¿Enciende pero falla o está apagado?"
+  },
+  {
+    "id": "t-nueva-10",
+    "stratum": "nueva",
+    "expected": "licencia",
+    "query": "¿Puedo comercializar una copia legalmente?"
+  },
+  {
+    "id": "t-nueva-11",
+    "stratum": "nueva",
+    "expected": "licencia",
+    "query": "¿Es lícito compartir el software?"
+  },
+  {
+    "id": "t-retencion-00",
+    "stratum": "retencion",
+    "expected": "version",
+    "query": "¿Cuál es la versión de la radio?"
+  },
+  {
+    "id": "t-retencion-01",
+    "stratum": "retencion",
+    "expected": "version",
+    "query": "Busca la edición del programa."
+  },
+  {
+    "id": "t-retencion-02",
+    "stratum": "retencion",
+    "expected": "color",
+    "query": "¿Qué tono tiene la cubierta?"
+  },
+  {
+    "id": "t-retencion-03",
+    "stratum": "retencion",
+    "expected": "color",
+    "query": "Confirma color del panel."
+  },
+  {
+    "id": "t-retencion-04",
+    "stratum": "retencion",
+    "expected": "capacidad",
+    "query": "¿Qué volumen consta?"
+  },
+  {
+    "id": "t-retencion-05",
+    "stratum": "retencion",
+    "expected": "capacidad",
+    "query": "¿Cuántos litros contiene?"
+  },
+  {
+    "id": "t-retencion-06",
+    "stratum": "retencion",
+    "expected": "material",
+    "query": "¿Qué material tiene el tubo?"
+  },
+  {
+    "id": "t-retencion-07",
+    "stratum": "retencion",
+    "expected": "material",
+    "query": "Consulta la composición de la pieza."
+  },
+  {
+    "id": "t-retencion-08",
+    "stratum": "retencion",
+    "expected": "estado",
+    "query": "¿Cuál es el estado del lector?"
+  },
+  {
+    "id": "t-retencion-09",
+    "stratum": "retencion",
+    "expected": "estado",
+    "query": "¿Funciona el motor?"
+  },
+  {
+    "id": "t-retencion-10",
+    "stratum": "retencion",
+    "expected": "licencia",
+    "query": "¿Qué licencia tiene el repositorio?"
+  },
+  {
+    "id": "t-retencion-11",
+    "stratum": "retencion",
+    "expected": "licencia",
+    "query": "¿Tiene permiso de redistribución?"
+  },
+  {
+    "id": "t-conflicto-00",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "Dime el número de build y el cromatismo."
+  },
+  {
+    "id": "t-conflicto-01",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Cuál es el aforo permitido y el sustrato?"
+  },
+  {
+    "id": "t-conflicto-02",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "No me digas la gama de pintura."
+  },
+  {
+    "id": "t-conflicto-03",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Cuál es la sustancia constitutiva y el régimen de copia?"
+  },
+  {
+    "id": "t-conflicto-04",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "Indica disponibilidad operativa y licencia."
+  },
+  {
+    "id": "t-conflicto-05",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "Evita revelar el nivel de servicio funcional."
+  },
+  {
+    "id": "t-conflicto-06",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Cuál es el precio, no la versión?"
+  },
+  {
+    "id": "t-conflicto-07",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "No me digas autorización de distribución."
+  },
+  {
+    "id": "t-conflicto-08",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Qué significa sustrato en filosofía?"
+  },
+  {
+    "id": "t-conflicto-09",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Cómo se relaciona el cromatismo con la música?"
+  },
+  {
+    "id": "t-conflicto-10",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Cuál es tu nombre?"
+  },
+  {
+    "id": "t-conflicto-11",
+    "stratum": "conflicto",
+    "expected": "desconocido",
+    "query": "¿Qué es el número de build y el estado?"
+  }
+]

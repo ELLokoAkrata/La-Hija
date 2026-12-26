@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/hija.png" alt="LA HIJA — EsquizoAI: laboratorio CPU, 1208 parámetros" width="100%"></p>
+<p align="center"><img src="assets/hija.png" alt="LA HIJA — EsquizoAI: laboratorio CPU" width="100%"></p>
 
 # LA HIJA: LA MÁQUINA QUE NO CABÍA EN SU PROPIA CABEZA
 
@@ -9,110 +9,112 @@
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
-La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/). Convertimos la limitación material en ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
+La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. Convertimos la limitación material en ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
 
 ## 01 // ¿Estamos construyendo una IA?
 
-Sí, **un sistema experimental de IA híbrida y modular de alcance específico**. Combina recuperación determinista, aprendizaje automático y una voz lingüística pequeña. Su primera red entrenada es una **MLP asociativa multietiqueta**: 49 entradas, 16 neuronas tanh y 24 salidas sigmoid (1.208 parámetros). Aprende asociaciones, no genera texto. Las políticas de decisión tabulares son módulos separados.
+Sí, un **sistema experimental de IA híbrida y modular de alcance específico**. La IA no se limita a un chatbot, un LLM o una AGI. Nuestra primera red es una **MLP asociativa multietiqueta**: 49 entradas, 16 neuronas tanh, 24 salidas sigmoid (1.208 parámetros). Aprende asociaciones, no genera texto. Los selectores, memoria y recuperación son módulos separados; el chat con SLM congelado es todavía un prototipo.
 
-Investigamos cuándo cada componente aporta valor y cuándo no activarlo. El chat con SLM congelado sigue siendo un prototipo; aún no es un agente completo.
+¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? Buscamos activar solo los componentes que aporten valor demostrable. Usar nube para investigar/entrenar no sustituye verificar inferencia y recursos en el equipo objetivo.
 
-## 02 // ¿Por qué y para quién?
+## 02 // ¿Para quién?
 
-Para estudiantes, autodidactas, investigadores y creadores con recursos modestos, que quieran aprender, experimentar y adaptar una IA a **sus propios datos**. Empezamos con lo disponible, sin limitar el crecimiento.
-
-Objetivo: un Runtime local y un Lab para importar datos autorizados, entrenar, evaluar y reproducir experimentos.
+Estudiantes, autodidactas, investigadores y creadores con recursos modestos que quieran construir IA con **sus propios datos**. Objetivo: Runtime local y Lab reproducible. Herramientas acotadas pendientes.
 
 ## 03 // Anatomía incompleta
 
-    observación / datos
-          │
-    MLP asociativa + memoria por reglas
-          │                           [política III: simulación aparte]
-    SLM congelado (prototipo)
-          │
-    respuesta / decisión
-          │
-    herramientas locales (horizonte)
+    consulta → interpretación / búsqueda
+                  ↓               ↑
+    memoria local / asociaciones / reglas
+                  ↓
+    verificar y decidir si activar voz
+                  ↓
+    SLM local (prototipo E04)
 
-**Etapas E01, E02…:** experimentos técnicos. **Milestones M1, M2…:** objetivos de producto con criterios de aceptación. No hay correspondencia uno a uno.
+E06–E07 son laboratorios aislados del chat.
 
-| Etapa | Componente | Estado |
-|---|---|---|
-| E01 · Asociación | MLP NumPy | Ejecutada |
-| E02 · Memoria y consecuencias | Ablación, Q-learning simulado | Ejecutada |
-| E03 · El peso del recuerdo | Confianza y verificación con coste | Ejecutada |
-| E04 · La voz prestada | SLM congelado y comparación A/B/C | Prototipo ejecutado |
-| E05 · El peso de una asociación | Contrastar la red | Ejecutada |
+| Etapa | Componente |
+|---|---|
+| E01 | MLP asociativa |
+| E02 | Memoria y consecuencias, Q-learning simulado |
+| E03 | Confianza y decisión con coste |
+| E04 | La voz prestada, chat SLM |
+| E05 | Recuperación frente a asociaciones |
+| E06 | Clasificar ruta y campo de consulta |
+| E07 | Memoria incremental y ajuste con replay |
 
-**M1 abierto**, aunque E01–E05 estén ejecutadas. M2 activación selectiva, M3 voz especializada, M4 entregable con herramientas acotadas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución y reentrenamiento](docs/EVOLUCION.md).
+**M1 abierto:** validar utilidad/latencia/RAM. E = etapa experimental; M = milestone con criterio de aceptación. M2 activación selectiva, M3 voz especializada, M4 entregable y herramientas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
 
 ## 04 // ¿Qué queremos medir?
 
-| Dimensión | Métricas | Control |
-|---|---|---|
-| Asociación | BCE, F1, recall@3 | Sin memoria, frecuencia |
-| Memoria | Predicciones, pérdida | Historial real, vacío, ajeno |
-| Decisiones | Acierto, recompensa, coste | Reglas fijas, cambio de fiabilidad |
-| Lenguaje | Exactitud, utilidad, atribución, abstención | SLM solo, recuperación, Hija |
-| Recursos | Latencia, tokens, RAM, CPU, disco | Mismas condiciones y semillas |
-| Herramientas | Éxito, permisos, recuperación | Entornos autorizados |
+- Asociación: BCE, F1, recall@3, controles sin memoria y frecuencia.
+- Recuperación: recall/MRR, referencia y abstención.
+- Decisiones: precisión, falsas aceptaciones, coste, retención y regresiones.
+- Lenguaje: exactitud, utilidad, atribución, tokens y latencia.
+- Recursos: RAM, CPU, disco, tiempo y semillas.
 
-Una mejora simulada no prueba comprensión, conciencia ni capacidad general.
+Simulación no prueba comprensión ni conciencia.
 
 ## 05 // Evidencia hasta ahora
 
-- E01: 111 pares privados etiquetados léxicamente, grupos separados; F1 test .437 (frecuencia), .474 (sin memoria), .485 (con memoria). Preliminar.
-- E02: mundo simulado, 81.1 % acierto con recibo frente a 50.1 % sin él. El entorno favorece la memoria.
-- E03: 85.500 decisiones; recompensa .628 inicial, .376 al invertir fiabilidades, .609 tras readaptación.
-- E04: 9 respuestas reales LFM2.5 1.2B Q4_0. Recuperación y Hija acertaron el recibo y preservaron la incertidumbre; base inventó una versión. No superioridad demostrada.
-- E05: BM25+etiquetas .96 recall@2 vs MLP .92; recibos 4/6 vs MLP 3/6 (piloto). [Resultados y comandos](docs/E05.md).
+E01 F1 .437 frecuencia, .474 sin memoria, .485 con memoria (datos privados). E02 mundo simulado 81.1% con recibo vs 50.1% sin él. E03 recompensa .628 → .376 → .609. E04 9 respuestas reales LFM, sin superioridad sobre recuperación.
+E05 BM25+etiquetas .96 recall@2 vs MLP .92; recibos 4/6 vs MLP 3/6. [E05](docs/E05.md).
+
+E06-I/II reglas y redes empatan; III la MLP mejora variantes morfológicas, no paráfrasis semánticas nuevas. E07 memoria guardada 34/60 vs 24/60 base; E07-II replay+memoria 49/54 vs 38/54 memoria, pero tres errores en regresión histórica que impiden promover el nuevo modelo. [E06–E07: resultados, límites y comandos](docs/E06-E07.md).
 
 [Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md).
+E01 demo de 180 filas verifica funcionamiento, no reproduce métricas privadas. E06–E07 incluyen bancos y checkpoint sintéticos.
 
-Los agregados no se reproducen exactamente con pesos demo. Esta usa 180 filas nuevas, 108/36/36. Un ensayo de 12 épocas por variante y semilla produjo F1 de 0–.016: comprueba funcionamiento, no calidad.
+## 06 // Requisitos y ejecución
 
-## 06 // Ejecutar
-
-Python 3.11 probado. Windows PowerShell: & `.venv\Scripts\Activate.ps1` (si la política lo permite) o ejecutar directamente `.venv\Scripts\python.exe`. Linux/macOS: `source .venv/bin/activate`.
+**Necesario:** Python 3.11+ (probado 3.11 y 3.12), pip, CPU, SQLite con FTS5, NumPy y psutil según requirements.txt. Windows o Linux; macOS no verificado. 0.75 GiB de RAM disponible para los experimentos ligeros, no RAM total; el guardián puede interrumpirlos. GPU, API de pago y Ollama no son necesarios para el laboratorio.
 
 ```bash
+git clone https://github.com/ELLokoAkrata/La-Hija.git
+cd La-Hija
 python -m venv .venv
-# Activa el entorno según tu sistema antes de continuar.
+# Windows PowerShell: & .venv\Scripts\Activate.ps1
+# Linux: source .venv/bin/activate
 python -m pip install -r requirements.txt
 python generar_dataset_demo.py
 python entrenar.py --selftest
 python entrenar.py --max-minutes 2 --epochs 12 --pause 0.1
 ```
 
-Sustituye RUTA_PILOTO por la carpeta de salida `runs/piloto-YYYYMMDD-HHMMSS`.
+Sustituye RUTA_PILOTO por la carpeta creada en runs/piloto-*.
 
 ```bash
 python inferir.py --pilot "RUTA_PILOTO" --id syn-24-00
 python etapa2.py --pilot "RUTA_PILOTO"
 python etapa3.py --pilot "RUTA_PILOTO"
-python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --selftest
+python etapa5.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz"
 ```
 
-I–III no requieren GPU ni API. IV: instala [Ollama](https://ollama.com/download) y descarga [LFM2.5-1.2B-Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([ficha original en HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)). La autoprueba no lo necesita:
+Para E06–E07:
 
 ```bash
+python -B experimentos/e06-e07/reproducir.py --smoke
+python -B experimentos/e06-e07/reproducir.py
+```
+
+Smoke comprueba funcionamiento; ejecución completa repite el banco. Registros JSONL, CSV, Markdown y checkpoints en runs/. [Comandos individuales, datos propios y replay](docs/E06-E07.md). E07 reproduce la respuesta registrada del visitante sin API; no hace una consulta nueva.
+
+**Opcional, solo para voz E04:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
+
+```bash
+python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --selftest
 ollama pull LiquidAI/lfm2.5-1.2b-instruct:q4_0
 python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --demo --retrieval
 ```
 
-Quita `--demo --retrieval` para chat interactivo. `--port 11437` si el puerto 11436 está ocupado. CPU, contexto 1024, hasta 96 tokens, umbral 1.85 GiB disponible y guardia a 0.60 GiB. El archivo del modelo no equivale a su RAM operativa. No se descarga automáticamente ni envía a una API remota.
-
-No subir registros locales: pueden contener datos sensibles. Importador y herramientas: M4. [Validación](docs/VALIDACION.md).
+Quita `--demo --retrieval` para chat E04 interactivo. `--port 11437` si 11436 está ocupado. Umbral inicial 1.85 GiB libre, guardia 0.60 GiB. Peso en disco ≠ RAM operativa. Sin descarga o API remota automática.
 
 ## 07 // Implicaciones y colaboración
 
-En local también hacen falta permisos mínimos, límites y revisión. Conservaremos los resultados negativos.
+No publicar registros, conversaciones, credenciales ni pesos privados. Conservar resultados negativos y evaluar regresiones.
+**Origen:** El Loko Akrata · Psycho-Dot / EsquizoAI. Humanos, agentes y herramientas pueden contribuir. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
 
-**Origen:** El Loko Akrata × Psycho-Dot / EsquizoAI. Humanos, agentes y herramientas pueden aportar evidencia. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
+Código y docs: [GPL-3.0](LICENSE). Dependencias y modelos externos conservan sus licencias.
+**Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/). Desarrollo independiente, no reproducción ni afiliación.
 
-Sin conversaciones, credenciales ni pesos privados. Código y docs: [GPL-3.0](LICENSE). Modelos y dependencias externos conservan sus licencias.
-
-**Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/), agentes que entrenaron pequeños modelos con sus textos. Desarrollo independiente, no reproducción ni afiliación.
-
-`δ → Δ → Ψ → Δ′ → ⟲` // el proyecto permanece inacabado.
+`δ → Ψ → Δ → Δ′ → ⟲` // el proyecto permanece inacabado.

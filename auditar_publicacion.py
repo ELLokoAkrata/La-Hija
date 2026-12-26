@@ -1,5 +1,6 @@
 """Auditoría local del índice Git; lista positiva, no certificación de privacidad."""
 from pathlib import Path
+import hashlib
 import re
 import subprocess
 import sys
@@ -40,6 +41,24 @@ inferir.py
 probar_documentacion.py
 requirements-docs.txt
 requirements.txt
+experimentos/e06-e07/etapa6.py
+experimentos/e06-e07/etapa6ii.py
+experimentos/e06-e07/etapa6iii.py
+experimentos/e06-e07/etapa7.py
+experimentos/e06-e07/etapa7ii.py
+experimentos/e06-e07/preparar.py
+experimentos/e06-e07/VISITA-ENTRADA.json
+experimentos/e06-e07/VISITA-SALIDA.json
+experimentos/e06-e07/VISITA-REGISTRO.md
+experimentos/e06-e07/descubrimiento.json
+experimentos/e06-e07/test_reservado.json
+experimentos/e06-e07/mlp-s21.npz
+experimentos/e06-e07/corpus_e06iii.jsonl
+experimentos/e06-e07/memoria_incremental.json
+experimentos/e06-e07/validacion_propuestas.json
+experimentos/e06-e07/reproducir.py
+experimentos/e06-e07/REPRODUCIR.bat
+docs/E06-E07.md
 """.split())
 BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
 PATTERNS = {
@@ -52,6 +71,8 @@ PATTERNS = {
 def git(*args):
     return subprocess.check_output(["git", "-C", str(ROOT), *args])
 def inspect(path, blob):
+    if path == "experimentos/e06-e07/mlp-s21.npz":
+        return [] if hashlib.sha256(blob).hexdigest() == "ade1adb12655ad8d756536911c7eff761b083193970618602e18bde22b556e37" else ["peso sintético no revisado"]
     if path in BINARY:
         sig = b"%PDF-" if path.endswith(".pdf") else b"\x89PNG\r\n\x1a\n"
         return [] if blob.startswith(sig) else ["firma binaria inesperada"]

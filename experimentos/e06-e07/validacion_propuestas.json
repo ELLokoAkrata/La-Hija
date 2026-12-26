@@ -1,0 +1,254 @@
+[
+  {
+    "id": "d01",
+    "query": "¿Qué número de build tiene el lector?",
+    "expected": "version",
+    "reference_anchor": "numero de build",
+    "proposal": {
+      "id": "d01",
+      "campo": "version",
+      "ancla": "número de build",
+      "confianza": 0.99
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d02",
+    "query": "¿Cuál es la revisión de firmware exacta que figura para la radio?",
+    "expected": "version",
+    "reference_anchor": "revision de firmware",
+    "proposal": {
+      "id": "d02",
+      "campo": "version",
+      "ancla": "revisión de firmware",
+      "confianza": 0.99
+    },
+    "status": "already_known",
+    "reason": "base rule already resolves it"
+  },
+  {
+    "id": "d03",
+    "query": "¿Qué cromatismo presenta la carcasa?",
+    "expected": "color",
+    "reference_anchor": "cromatismo",
+    "proposal": {
+      "id": "d03",
+      "campo": "color",
+      "ancla": "cromatismo",
+      "confianza": 0.97
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d04",
+    "query": "¿Cuál es la gama de pintura del panel?",
+    "expected": "color",
+    "reference_anchor": "gama de pintura",
+    "proposal": {
+      "id": "d04",
+      "campo": "color",
+      "ancla": "gama de pintura",
+      "confianza": 0.91
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d05",
+    "query": "¿Cuál es el aforo permitido del depósito?",
+    "expected": "capacidad",
+    "reference_anchor": "aforo permitido",
+    "proposal": {
+      "id": "d05",
+      "campo": "capacidad",
+      "ancla": "aforo permitido",
+      "confianza": 0.95
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d06",
+    "query": "Indícame el cubicaje nominal del recipiente.",
+    "expected": "capacidad",
+    "reference_anchor": "cubicaje nominal",
+    "proposal": {
+      "id": "d06",
+      "campo": "capacidad",
+      "ancla": "cubicaje nominal",
+      "confianza": 0.98
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d07",
+    "query": "¿De qué sustrato se compone la cubierta?",
+    "expected": "material",
+    "reference_anchor": "sustrato",
+    "proposal": {
+      "id": "d07",
+      "campo": "material",
+      "ancla": "De qué sustrato",
+      "confianza": 0.97
+    },
+    "status": "reject",
+    "reason": "reference does not validate proposal"
+  },
+  {
+    "id": "d08",
+    "query": "¿Qué sustancia constitutiva tiene el tubo?",
+    "expected": "material",
+    "reference_anchor": "sustancia constitutiva",
+    "proposal": {
+      "id": "d08",
+      "campo": "material",
+      "ancla": "sustancia constitutiva",
+      "confianza": 0.99
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d09",
+    "query": "¿Cuál es su disponibilidad operativa?",
+    "expected": "estado",
+    "reference_anchor": "disponibilidad operativa",
+    "proposal": {
+      "id": "d09",
+      "campo": "estado",
+      "ancla": "disponibilidad operativa",
+      "confianza": 0.91
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d10",
+    "query": "¿Qué nivel de servicio funcional tiene el equipo?",
+    "expected": "estado",
+    "reference_anchor": "nivel de servicio funcional",
+    "proposal": {
+      "id": "d10",
+      "campo": "estado",
+      "ancla": "nivel de servicio funcional",
+      "confianza": 0.85
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d11",
+    "query": "¿Cuál es el régimen de copia del programa?",
+    "expected": "licencia",
+    "reference_anchor": "regimen de copia",
+    "proposal": {
+      "id": "d11",
+      "campo": "licencia",
+      "ancla": "régimen de copia",
+      "confianza": 0.95
+    },
+    "status": "accepted",
+    "reason": "exact independent synthetic annotation matches"
+  },
+  {
+    "id": "d12",
+    "query": "¿Qué autorización de distribución tiene el código?",
+    "expected": "licencia",
+    "reference_anchor": "autorizacion de distribucion",
+    "proposal": {
+      "id": "d12",
+      "campo": "licencia",
+      "ancla": "autorización de distribución",
+      "confianza": 0.98
+    },
+    "status": "already_known",
+    "reason": "base rule already resolves it"
+  },
+  {
+    "id": "d13",
+    "query": "¿Cuánto salió el lector y quién lo compró?",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d13",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.99
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  },
+  {
+    "id": "d14",
+    "query": "¿Qué color y capacidad tiene el depósito?",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d14",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.99
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  },
+  {
+    "id": "d15",
+    "query": "¿Qué tal ese aparato?",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d15",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.99
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  },
+  {
+    "id": "d16",
+    "query": "No me digas el estado de la radio.",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d16",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.99
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  },
+  {
+    "id": "d17",
+    "query": "¿Qué número lleva marcado el objeto?",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d17",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.96
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  },
+  {
+    "id": "d18",
+    "query": "¿Cuándo vence el permiso de ingreso a la planta?",
+    "expected": "desconocido",
+    "reference_anchor": null,
+    "proposal": {
+      "id": "d18",
+      "campo": "desconocido",
+      "ancla": null,
+      "confianza": 0.99
+    },
+    "status": "abstained",
+    "reason": "non single-field control"
+  }
+]

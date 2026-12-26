@@ -20,3 +20,5 @@ La distribución es un checkout independiente, no una sincronización del labora
 7. Si aparece dato sensible, detener distribución, corregir en candidato, rotar credenciales si se expusieron y analizar historial. Nunca corregir borrando el registro privado original.
 
 Resultados experimentales pueden publicarse solo como agregados examinados y claramente identificados como no reproducibles con la demo sintética original; el público puede reproducir los procedimientos con sus propios datos.
+
+E06–E07 incorporan un único checkpoint **sintético** de E06-III para reproducir la transferencia, con SHA256 exacto exigido en auditoría. Los pesos privados siguen excluidos. Las respuestas de la visita son sintéticas y registradas, no conversaciones personales.

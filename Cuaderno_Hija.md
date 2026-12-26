@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.7
+## Cuaderno público de investigación · v0.8
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -144,6 +144,39 @@ Código y banco sintético distribuibles. Datos y pesos originales excluidos; co
 | C: MLP | 3 | 10.330 | 1163 / 117 |
 | D: coocurrencia | 3 | 11.084 | 1162 / 129 |
 Evaluación descriptiva no ciega; dos preguntas sin documento pertinente. RAM disponible mínima .876 GiB, 228 s total. Pesos intactos. No se reentrenó. En un caso sintético con dos tamaños contradictorios, A inventó «1,000 neuronas», B conservó ambos valores, C/D solo uno. Las asociaciones modificaron la respuesta pero no demostraron mejora; preservar las anomalías no equivale a validarlas.
-## E06 (propuesta)
+## E06 (punto de partida)
 Referencia candidata SQLite/BM25 + etiquetas; ruta exacta para datos estructurados; verificación de respaldo, conflicto, abstención y activación selectiva. Probar selectores simples y aprendidos con casos independientes, medir porcentaje resuelto sin voz. M2 perfiles de recursos. M3 conserva la hipótesis de un SLM propio o adaptación ligera. Antecedentes System One para evaluar, no componentes incorporados. M1 abierto. Ver docs/E05.md.
 
+---PAGE---
+# 08 · E06: Saber cuándo callar
+Queremos decidir cuándo activar una voz pequeña. E06-I comparó reglas, lineal y MLP estructuradas con FTS5: 288 casos, 48 test, 600 épocas en nube. Regla y mejor MLP 47/48. Dos intentos Lenovo parciales por RAM. E06-II, texto, 360 casos, 72 test, 600 épocas; regla literal 36/72, enriquecida y redes 66/72. Seis paráfrasis sin campo reconocido.
+## E06-III: La palabra que faltaba
+405 preguntas sintéticas, 270/72/63, 768 rasgos de palabras/caracteres (hash y TF-IDF train). 720 épocas, tres semillas por arquitectura.
+| Método | Aciertos / 63 | Propuestas erróneas |
+|---|---:|---:|
+| Léxico E06-II | 20 | 0 |
+| Léxico ampliado train | 28 | 0 |
+| Vecino coseno | 41 | 6 |
+| MLP s21 | 37 | 2 |
+MLP s21: 14/18 variantes morfológicas vs léxico train 1/18; 0/18 paráfrasis semánticas nuevas. Capacidad de interpretar no demostrada de forma general; una predicción no autoriza hechos. Nube .446 s, RSS 40.46 MiB, 98.4 KB checkpoint. Datos y código sintéticos distribuibles.
+**N-grama:** fragmento de palabras/caracteres. **TF-IDF:** ponderación de rasgos por frecuencia local y corpus. **Coseno:** similitud de vectores. **Cobertura:** proporción de consultas con propuesta.
+---PAGE---
+# 09 · E07: Aprender de la visita
+¿Por qué movilizar una IA generalista enorme para problemas específicos? ¿Cómo llevarse algo de otro modelo sin perder el mundo propio?
+Un agente visitante independiente recibió 18 consultas sintéticas, sin etiquetas ni test. Propuso 12 interpretaciones, se abstuvo en seis; nueva memoria: nueve anclas aceptadas por anotación previa, dos conocidas, una rechazada.
+| Método | Aciertos / 60 | Propuestas erróneas |
+|---|---:|---:|
+| Base con guardia | 24 | 2 |
+| Memoria sin guardia | 29 | 6 |
+| Memoria con guardia | 34 | 1 |
+| MLP congelada | 24 | 6 |
+Retención 12/12; reuso 2/12 → 11/12; variantes y paráfrasis nuevas 0/12. El test no llamó al visitante. Desconocidos 44 → 36, proxy no llamadas ahorradas medidas. Pesos intactos. Nube .110 s, RSS 29.07 MiB, memoria 1358 bytes. Respuesta en replay sintético sin API.
+## E07-II: Recordar frente a reaprender
+480 épocas; ajuste de copia MLP solo nuevos ejemplos o replay. Nuevo test 54; histórico 63 como regresión.
+| Sistema | Aciertos / 54 | Propuestas erróneas |
+|---|---:|---:|
+| Memoria | 38 | 1 |
+| Congelada + memoria | 40 | 2 |
+| Solo nuevo + memoria | 47 | 1 |
+| Replay + memoria | 49 | 1 |
+Replay+memoria: 18/18 retención, 9/9 variantes, 2/6 paráfrasis nuevas, 3 semillas. Regresión histórica: 45/63 y tres errores vs congelada+memoria 42/63 y 0. No promover automáticamente. Nube .645 s, RSS 38.66 MiB. **Replay:** reutilizar ejemplos anteriores. **Fine-tuning:** ajustar pesos. M1 abierto. Ver docs/E06-E07.md.

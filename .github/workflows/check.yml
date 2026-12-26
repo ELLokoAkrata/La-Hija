@@ -31,3 +31,4 @@ jobs:
           python -B hija_chat.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest
           python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest
           python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz"
+      - run: python -B experimentos/e06-e07/reproducir.py --smoke
