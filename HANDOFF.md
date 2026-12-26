@@ -6,3 +6,5 @@ Smoke test sintético real: cadena de etapas I–III y una inferencia completada
 Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y selección de recibos por reglas. Los agregados se publican como evidencia preliminar, no superioridad. M1 abierto y roadmap M1–M5, protocolo de evolución y frontera privada/pública definidos; no publicación.
 
 25/12/2026: primer release de E01–E04 autorizado con GPL-3.0. Referencia EIM-1 contextual, sin afiliación. Candidato auditado: solo código, documentación y recursos propios/sintéticos. M1 abierto; E05 propuesta, no ejecutada.
+
+25/12/2026: lanzamiento inicial 03542d2 en main. GitHub Actions #1 completó con éxito en runner Linux. No equivale a inferencia real del SLM en CI; M1 abierto.
