@@ -7,7 +7,7 @@
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué inteligencia podemos construir sin una GPU potente ni presupuesto para entrenar un gran modelo?
 
-La Hija nace de **El Loko Akrata y Psycho-Dot**, en EsquizoAI. Queremos convertir una limitación material en un problema de ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
+La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/). Queremos convertir una limitación material en un problema de ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
 
 ## 01 // ¿Estamos construyendo una IA?
 
@@ -17,9 +17,9 @@ Hay un prototipo de chat con SLM congelado; todavía no es un agente completo.
 
 ## 02 // ¿Por qué y para quién?
 
-Para estudiantes, autodidactas, investigadores y creadores con recursos modestos, que quieran aprender, experimentar y adaptar una IA a **sus propios datos**. No competimos con la frontera; empezamos con lo disponible, sin imponer un límite al crecimiento.
+Para estudiantes, autodidactas, investigadores y creadores con recursos modestos, que quieran aprender, experimentar y adaptar una IA a **sus propios datos**. Empezamos con lo disponible, sin limitar el crecimiento.
 
-Queremos entregar un Runtime local y un Lab para importar datos autorizados, entrenar, evaluar y reproducir experimentos. Son objetivos, no funciones completas disponibles hoy.
+Objetivo: un Runtime local y un Lab para importar datos autorizados, entrenar, evaluar y reproducir experimentos.
 
 ## 03 // Anatomía incompleta
 
@@ -91,7 +91,7 @@ python etapa3.py --pilot "RUTA_PILOTO"
 python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --selftest
 ```
 
-I–III no requieren GPU ni API. IV requiere Ollama instalado y el modelo local; la autoprueba no carga voz. La descarga del modelo es optativa y explícita:
+I–III no requieren GPU ni API. IV: instala [Ollama](https://ollama.com/download) y descarga [LFM2.5-1.2B-Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([ficha original en HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)). La autoprueba no lo necesita:
 
 ```bash
 ollama pull LiquidAI/lfm2.5-1.2b-instruct:q4_0
@@ -100,7 +100,7 @@ python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --demo --retr
 
 Quita `--demo --retrieval` para chat interactivo. `--port 11437` si el puerto 11436 está ocupado. CPU, contexto 1024, hasta 96 tokens, umbral 1.85 GiB disponible y guardia a 0.60 GiB. El archivo del modelo no equivale a su RAM operativa. No se descarga automáticamente ni envía a una API remota.
 
-Los registros locales incluyen JSON/Markdown con prompts y respuestas; **pueden contener datos sensibles**. No subirlos. El importador de datos propios y la agencia con herramientas son objetivos de M4. Detalles técnicos y reproducción en [VALIDACION.md](docs/VALIDACION.md).
+Los registros locales incluyen JSON/Markdown con prompts y respuestas; **pueden contener datos sensibles**. No subirlos. Importador y herramientas: M4. [Detalles](docs/VALIDACION.md).
 
 ## 07 // Implicaciones y colaboración
 
@@ -110,6 +110,6 @@ En local también hacen falta permisos mínimos, límites y revisión. Conservar
 
 No incluye conversaciones originales, credenciales, pesos privados ni rutas personales. Código y documentación propios: [GPL-3.0](LICENSE). Modelos y dependencias externos conservan sus licencias.
 
-**Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/), agentes que entrenaron pequeños modelos con sus textos. La Hija es un desarrollo independiente: no reproduce ese sistema ni está afiliado a OpenAI.
+**Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/), agentes que entrenaron pequeños modelos con sus textos. Desarrollo independiente, no reproducción ni afiliación.
 
 `δ → Δ → Ψ → Δ′ → ⟲` // el proyecto permanece inacabado.
