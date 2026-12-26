@@ -4,24 +4,26 @@
 
 **IA local para máquinas pobres.**
 
-`CPU FIRST` · `EXPERIMENTAL` · `CHAT: PROTOTIPO` · `DEMO: SINTÉTICA`
+`CPU FIRST` · `LAB REPRODUCIBLE` · `M1 ABIERTO` · `RUNTIME EN DESARROLLO`
 
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
 La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. Convertimos la limitación material en ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
 
-## 01 // ¿Estamos construyendo una IA?
+## 01 // Estado actual: laboratorio, no producto terminado
 
-Sí, un **sistema experimental de IA híbrida y modular de alcance específico**. La IA no se limita a un chatbot, un LLM o una AGI. Nuestra primera red es una **MLP asociativa multietiqueta**: 49 entradas, 16 neuronas tanh, 24 salidas sigmoid (1.208 parámetros). Aprende asociaciones, no genera texto. Los selectores, memoria y recuperación son módulos separados; el chat con SLM congelado es todavía un prototipo.
+**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Hoy se pueden ejecutar E01–E07 como experimentos separados con datos sintéticos y un prototipo de chat E04 con SLM opcional. No hay chat integrado con E06–E07, importador ni herramientas autónomas.
 
-¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? Buscamos activar solo los componentes que aporten valor demostrable. Usar nube para investigar/entrenar no sustituye verificar inferencia y recursos en el equipo objetivo.
+Estamos construyendo un sistema experimental de IA híbrida. La IA no se limita a un chatbot, un LLM o una AGI. Primera MLP asociativa: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
+
+¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? Buscamos activar solo los componentes que aporten valor demostrable. La nube no sustituye verificar recursos en destino.
 
 ## 02 // ¿Para quién?
 
-Estudiantes, autodidactas, investigadores y creadores con recursos modestos que quieran construir IA con **sus propios datos**. Objetivo: Runtime local y Lab reproducible. Herramientas acotadas pendientes.
+Estudiantes, autodidactas, investigadores y creadores con recursos modestos que quieran construir IA con **sus propios datos**.
 
-## 03 // Anatomía incompleta
+## 03 // Arquitectura objetivo (aún no integrada)
 
     consulta → interpretación / búsqueda
                   ↓               ↑
@@ -31,7 +33,7 @@ Estudiantes, autodidactas, investigadores y creadores con recursos modestos que 
                   ↓
     SLM local (prototipo E04)
 
-E06–E07 son laboratorios aislados del chat.
+La integración mostrada es el próximo trabajo, no una funcionalidad disponible.
 
 | Etapa | Componente |
 |---|---|
