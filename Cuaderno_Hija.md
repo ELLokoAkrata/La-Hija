@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.6
+## Cuaderno público de investigación · v0.7
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -107,7 +107,7 @@ Reproducir implica especificar corpus, código, versiones, semillas, comandos, c
 | M3 · Voz especializada | Adaptación ligera o SLM diminuto frente a modelo congelado; prueba reservada y coste medido. |
 | M4 · Entregable | Runtime y Lab: importar datos propios, entrenar, conversar y recuperar versiones localmente. |
 | M5 · Escala | Crecimiento de datos y capacidad sin abandonar perfil modesto. |
-E01–E04 son experimentos ejecutados; M1 sigue abierto. E05 aislará el aporte asociativo. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
+E01–E05 ejecutadas; M1 abierto, E06 propuesta. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
 ## Cuándo modificar el sistema
 | Hallazgo | Actuación preferente |
 |---|---|
@@ -117,4 +117,33 @@ E01–E04 son experimentos ejecutados; M1 sigue abierto. E05 aislará el aporte 
 Registrar versiones de dataset, código, pesos, configuración, semillas, ambiente y resultados. Comparar candidato con referencia, evaluar regresiones, aprobar antes de activar y permitir rollback. No aprender automáticamente de cada conversación ni tratar todo log como entrenamiento.
 ## Frontera privada/pública
 Laboratorio privado: datos, registros, pesos y cuaderno completo. Distribución pública: código portable, corpus sintético independiente, pruebas, documentos y métricas agregadas revisadas. Lista positiva de archivos, auditoría del índice Git, inspección manual y ZIP del árbol aprobado. Nunca sincronizar toda la carpeta. Ver docs/ROADMAP.md, docs/EVOLUCION.md y docs/FRONTERA.md.
+
+---PAGE---
+# 06 · E05: recuperar sin la voz
+**¿Cuánto trabajo podemos resolver sin activar el modelo de lenguaje, y cuándo una voz pequeña realmente hace falta?**
+Banco sintético: 26 documentos, 30 consultas, 25 con referencia y cinco sin respuesta. Top-2 y cinco repeticiones calientes. Pesos congelados; controles de frecuencia y coocurrencia solo train.
+| Método | Recall@2 | MRR | Mediana ms |
+|---|---|---|---|
+| ID exacto | .20 | .20 | .017 |
+| Solapamiento anterior | .96 | .90 | 22.327 |
+| SQLite FTS5/BM25 | .88 | .88 | .909 |
+| BM25 + etiquetas | .96 | .94 | .899 |
+| + frecuencia | .96 | .94 | .898 |
+| + coocurrencia | .96 | .94 | .908 |
+| + MLP | .92 | .92 | .990 |
+Índice 32 KiB, 4.52 s totales, RAM disponible mínima 1.535 GiB, RSS Python máximo 40.1 MiB. Sin voz. BM25+etiquetas igualó recall con menor latencia en este banco; la MLP no mejoró. Seis motores generales devolvieron candidatos para las cinco preguntas sin respuesta; falta una verificación de respaldo.
+**SQLite:** base local. **FTS5:** índice de texto completo. **BM25:** ranking de coincidencias, frecuencia y longitud. **Recall@2:** fracción de referencias recuperadas. **MRR:** promedio del inverso del rango de la primera correcta. **RSS:** memoria residente del proceso.
+Código y banco sintético distribuibles. Datos y pesos originales excluidos; con demo se reproduce el procedimiento, no las cifras exactas.
+---PAGE---
+# 07 · E05: la voz y las pistas
+24 llamadas reales (6 casos × 4 configuraciones). LFM2.5 1.2B Q4_0, CPU 2 hilos, contexto 1024, hasta 96 tokens, B/C/D los mismos recibos.
+| Modo | Válidas / 6 | Media s | Tokens entrada / salida |
+|---|---|---|---|
+| A: voz | 2 | 5.296 | 496 / 112 |
+| B: recibos | 4 | 10.149 | 1114 / 118 |
+| C: MLP | 3 | 10.330 | 1163 / 117 |
+| D: coocurrencia | 3 | 11.084 | 1162 / 129 |
+Evaluación descriptiva no ciega; dos preguntas sin documento pertinente. RAM disponible mínima .876 GiB, 228 s total. Pesos intactos. No se reentrenó. En un caso sintético con dos tamaños contradictorios, A inventó «1,000 neuronas», B conservó ambos valores, C/D solo uno. Las asociaciones modificaron la respuesta pero no demostraron mejora; preservar las anomalías no equivale a validarlas.
+## E06 (propuesta)
+Referencia candidata SQLite/BM25 + etiquetas; ruta exacta para datos estructurados; verificación de respaldo, conflicto, abstención y activación selectiva. Probar selectores simples y aprendidos con casos independientes, medir porcentaje resuelto sin voz. M2 perfiles de recursos. M3 conserva la hipótesis de un SLM propio o adaptación ligera. Antecedentes System One para evaluar, no componentes incorporados. M1 abierto. Ver docs/E05.md.
 

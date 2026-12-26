@@ -19,7 +19,7 @@ jobs:
       - run: python -B entrenar.py --selftest
       - run: python -B etapa3.py --selftest
       - run: python -B entrenar.py --max-minutes 2 --epochs 12 --pause 0.1
-      - name: Smoke de etapas E01–E04 con datos sintéticos
+      - name: Smoke de etapas E01–E05 con datos sintéticos
         shell: bash
         run: |
           set -eu
@@ -29,3 +29,5 @@ jobs:
           python -B etapa2.py --pilot "$pilot"
           python -B etapa3.py --pilot "$pilot"
           python -B hija_chat.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest
+          python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest
+          python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz"

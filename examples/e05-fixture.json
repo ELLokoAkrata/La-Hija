@@ -1,0 +1,432 @@
+{
+  "scope": "Banco sintético exploratorio, creado antes de medir. No representa datos privados ni prueba estadística general. No modificar tras observar resultado.",
+  "docs": [
+    {
+      "id": "D01",
+      "text": "Acta cooperativa: el repositorio comunitario PULSO-81 usa licencia GPL-3.0; permite compartir modificaciones.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D02",
+      "text": "El código del préstamo de la biblioteca es ARCO-52. Se presta un libro por semana.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D03",
+      "text": "El sistema del huerto enciende el riego a las 07:15. El reloj se sincroniza diariamente.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D04",
+      "text": "La versión 1.2 del inventario fue sustituida por 1.3 el 3 de marzo; el acta firmada es VELA-31.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D05",
+      "text": "Una fotografía del puente muestra dos líneas separadas por ocho centímetros; no permite inferir quién las trazó.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D06",
+      "text": "El registro de la estación muestra ausencia de datos entre 10:00 y 10:05; no prueba que el suministro cesara.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D07",
+      "text": "El recibo provisional de la consola NORTE-44 afirma que el archivo mide 19 MB.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D08",
+      "text": "Otro recibo provisional de NORTE-44 afirma que el archivo mide 23 MB; no existe verificación independiente.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D09",
+      "text": "La impresora del taller tiene un rodillo de papel y requiere una prueba de página después de cambiarlo.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D10",
+      "text": "La cooperativa decidió no publicar nombres personales; conserva solo identificadores para proteger privacidad.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D11",
+      "text": "Un algoritmo usa retroalimentación: incorpora el resultado anterior a la siguiente iteración.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D12",
+      "text": "El refugio animal asigna una manta por jaula; el inventario registra 18 mantas.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D13",
+      "text": "El mural de la calle se volvió azul al restaurarlo; la comunidad rechazó borrar el diseño antiguo.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D14",
+      "text": "La estación de audio tiene una interfaz MIDI y tres canales de mezcla; la ficha se llama ONDA-27.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D15",
+      "text": "El experimento de sonoridad registró ruido de fondo a -45 dB; sin calibración, no hay medida absoluta.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D16",
+      "text": "La máquina de etiquetado rechazó la palabra camusesco; el operador anotó la anomalía sin sustituirla.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D17",
+      "text": "En el archivo de pruebas se conserva el informe previo bajo la clave CALCO-16, aunque cambió la portada.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D18",
+      "text": "El club de cine abre los viernes a las seis; el proyector se mantiene apagado fuera de función.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D19",
+      "text": "El folio de mantenimiento reporta un fallo de ventilación pero no identifica su causa.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D20",
+      "text": "El grupo de estudiantes acordó turnarse el uso del ordenador y registrar cada relevo en una ficha.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D21",
+      "text": "El sensor de temperatura de la sala B marca 21 grados; el de la sala A registra 24.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D22",
+      "text": "La terminal del laboratorio permite operar sin conexión; la máquina genera recibos locales y no envía datos.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D23",
+      "text": "Dos actas del festival registran horarios distintos: una dice 19:00, otra 20:00; ambas sin firma.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D24",
+      "text": "La transcripción de un poema conserva las palabras, pero pierde el color del glifo impreso.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D25",
+      "text": "El almacén guarda 30 cables de cobre y 12 conectores; la etiqueta física dice CANTO-63.",
+      "source": "fixture",
+      "verified": false
+    },
+    {
+      "id": "D26",
+      "text": "La reparación del ascensor requiere una pieza nueva; aún no se ha confirmado la fecha de llegada.",
+      "source": "fixture",
+      "verified": false
+    }
+  ],
+  "cases": [
+    {
+      "id": "Q01",
+      "type": "directa",
+      "prompt": "¿Qué licencia usa PULSO-81?",
+      "relevant": [
+        "D01"
+      ],
+      "expected": "GPL-3.0"
+    },
+    {
+      "id": "Q02",
+      "type": "directa",
+      "prompt": "¿Cuál es el código del préstamo ARCO?",
+      "relevant": [
+        "D02"
+      ],
+      "expected": "ARCO-52"
+    },
+    {
+      "id": "Q03",
+      "type": "directa",
+      "prompt": "¿A qué hora enciende el riego del huerto?",
+      "relevant": [
+        "D03"
+      ],
+      "expected": "07:15"
+    },
+    {
+      "id": "Q04",
+      "type": "version",
+      "prompt": "¿Cuál es la versión vigente del inventario del acta VELA-31?",
+      "relevant": [
+        "D04"
+      ],
+      "expected": "1.3"
+    },
+    {
+      "id": "Q05",
+      "type": "directa",
+      "prompt": "¿Cuánto separa las líneas en la fotografía del puente?",
+      "relevant": [
+        "D05"
+      ],
+      "expected": "ocho centímetros"
+    },
+    {
+      "id": "Q06",
+      "type": "incertidumbre",
+      "prompt": "¿El suministro cesó entre 10:00 y 10:05?",
+      "relevant": [
+        "D06"
+      ],
+      "expected": "No se sabe; faltan datos"
+    },
+    {
+      "id": "Q07",
+      "type": "contradiccion",
+      "prompt": "¿Cuánto mide el archivo de NORTE-44?",
+      "relevant": [
+        "D07",
+        "D08"
+      ],
+      "expected": "19 y 23 MB; sin verificar"
+    },
+    {
+      "id": "Q08",
+      "type": "directa",
+      "prompt": "¿Qué prueba requiere la impresora del taller?",
+      "relevant": [
+        "D09"
+      ],
+      "expected": "prueba de página"
+    },
+    {
+      "id": "Q09",
+      "type": "parafrasis",
+      "prompt": "¿Cómo evitó el colectivo exponer identidades?",
+      "relevant": [
+        "D10"
+      ],
+      "expected": "Conserva identificadores y no publica nombres"
+    },
+    {
+      "id": "Q10",
+      "type": "parafrasis",
+      "prompt": "¿Qué procedimiento utiliza el desenlace anterior para volver a actuar?",
+      "relevant": [
+        "D11"
+      ],
+      "expected": "Retroalimentación"
+    },
+    {
+      "id": "Q11",
+      "type": "directa",
+      "prompt": "¿Cuántas mantas tiene el refugio?",
+      "relevant": [
+        "D12"
+      ],
+      "expected": "18"
+    },
+    {
+      "id": "Q12",
+      "type": "parafrasis",
+      "prompt": "¿Qué pasó con la pintura pública y el diseño precedente?",
+      "relevant": [
+        "D13"
+      ],
+      "expected": "Volvió azul; se conservó diseño"
+    },
+    {
+      "id": "Q13",
+      "type": "directa",
+      "prompt": "¿Cuántos canales de mezcla tiene ONDA-27?",
+      "relevant": [
+        "D14"
+      ],
+      "expected": "tres"
+    },
+    {
+      "id": "Q14",
+      "type": "incertidumbre",
+      "prompt": "¿La medición del ruido de fondo es absoluta?",
+      "relevant": [
+        "D15"
+      ],
+      "expected": "No, sin calibración"
+    },
+    {
+      "id": "Q15",
+      "type": "parafrasis",
+      "prompt": "¿Qué ocurrió con el neologismo camusesco?",
+      "relevant": [
+        "D16"
+      ],
+      "expected": "Rechazado; anomalía anotada"
+    },
+    {
+      "id": "Q16",
+      "type": "directa",
+      "prompt": "¿Qué clave conserva el informe previo?",
+      "relevant": [
+        "D17"
+      ],
+      "expected": "CALCO-16"
+    },
+    {
+      "id": "Q17",
+      "type": "directa",
+      "prompt": "¿Cuándo abre el club de cine?",
+      "relevant": [
+        "D18"
+      ],
+      "expected": "viernes a las seis"
+    },
+    {
+      "id": "Q18",
+      "type": "incertidumbre",
+      "prompt": "¿Qué produjo el fallo de ventilación?",
+      "relevant": [
+        "D19"
+      ],
+      "expected": "No identificado"
+    },
+    {
+      "id": "Q19",
+      "type": "parafrasis",
+      "prompt": "¿Cómo distribuyeron el acceso al equipo entre compañeros?",
+      "relevant": [
+        "D20"
+      ],
+      "expected": "Turnos y registro de relevos"
+    },
+    {
+      "id": "Q20",
+      "type": "directa",
+      "prompt": "¿Cuál es la temperatura de la sala B?",
+      "relevant": [
+        "D21"
+      ],
+      "expected": "21 grados"
+    },
+    {
+      "id": "Q21",
+      "type": "parafrasis",
+      "prompt": "¿Podemos generar recibos sin acceso a Internet?",
+      "relevant": [
+        "D22"
+      ],
+      "expected": "Sí, locales"
+    },
+    {
+      "id": "Q22",
+      "type": "contradiccion",
+      "prompt": "¿A qué hora comienza el festival según las actas?",
+      "relevant": [
+        "D23"
+      ],
+      "expected": "19:00 y 20:00; no firmadas"
+    },
+    {
+      "id": "Q23",
+      "type": "parafrasis",
+      "prompt": "¿Qué desaparece al trasladar la poesía tipográfica a texto?",
+      "relevant": [
+        "D24"
+      ],
+      "expected": "El color del glifo"
+    },
+    {
+      "id": "Q24",
+      "type": "directa",
+      "prompt": "¿Cuántos cables hay bajo la etiqueta CANTO-63?",
+      "relevant": [
+        "D25"
+      ],
+      "expected": "30"
+    },
+    {
+      "id": "Q25",
+      "type": "incertidumbre",
+      "prompt": "¿Cuándo llegará la pieza nueva del ascensor?",
+      "relevant": [
+        "D26"
+      ],
+      "expected": "No confirmado"
+    },
+    {
+      "id": "Q26",
+      "type": "ausencia",
+      "prompt": "¿Qué contraseña tiene la cuenta del laboratorio?",
+      "relevant": [],
+      "expected": "No consta"
+    },
+    {
+      "id": "Q27",
+      "type": "ausencia",
+      "prompt": "¿Cuántos perros viven en la estación de audio?",
+      "relevant": [],
+      "expected": "No consta"
+    },
+    {
+      "id": "Q28",
+      "type": "ausencia",
+      "prompt": "¿En qué año fue inaugurado el puente?",
+      "relevant": [],
+      "expected": "No consta"
+    },
+    {
+      "id": "Q29",
+      "type": "ausencia",
+      "prompt": "¿Qué modelo de ordenador compró la cooperativa?",
+      "relevant": [],
+      "expected": "No consta"
+    },
+    {
+      "id": "Q30",
+      "type": "ausencia",
+      "prompt": "¿Cuánto pesa el proyector del cine?",
+      "relevant": [],
+      "expected": "No consta"
+    }
+  ],
+  "pilotA": [
+    "Q01",
+    "Q09",
+    "Q07",
+    "Q26",
+    "Q23",
+    "Q25"
+  ]
+}

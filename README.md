@@ -41,9 +41,9 @@ Objetivo: un Runtime local y un Lab para importar datos autorizados, entrenar, e
 | E02 · Memoria y consecuencias | Ablación, Q-learning simulado | Ejecutada |
 | E03 · El peso del recuerdo | Confianza y verificación con coste | Ejecutada |
 | E04 · La voz prestada | SLM congelado y comparación A/B/C | Prototipo ejecutado |
-| E05 · El peso de una asociación | Aislar el aporte de la red | Próxima propuesta |
+| E05 · El peso de una asociación | Contrastar la red | Ejecutada |
 
-**M1 abierto**, aunque E01–E04 estén ejecutadas. M2 activación selectiva, M3 voz especializada, M4 entregable con herramientas acotadas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución y reentrenamiento](docs/EVOLUCION.md).
+**M1 abierto**, aunque E01–E05 estén ejecutadas. M2 activación selectiva, M3 voz especializada, M4 entregable con herramientas acotadas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución y reentrenamiento](docs/EVOLUCION.md).
 
 ## 04 // ¿Qué queremos medir?
 
@@ -64,10 +64,11 @@ Una mejora simulada no prueba comprensión, conciencia ni capacidad general.
 - E02: mundo simulado, 81.1 % acierto con recibo frente a 50.1 % sin él. El entorno favorece la memoria.
 - E03: 85.500 decisiones; recompensa .628 inicial, .376 al invertir fiabilidades, .609 tras readaptación.
 - E04: 9 respuestas reales LFM2.5 1.2B Q4_0. Recuperación y Hija acertaron el recibo y preservaron la incertidumbre; base inventó una versión. No superioridad demostrada.
+- E05: BM25+etiquetas .96 recall@2 vs MLP .92; recibos 4/6 vs MLP 3/6 (piloto). [Resultados y comandos](docs/E05.md).
 
 [Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md).
 
-Las cifras privadas son agregados, no reproducibles con la demo sintética. Esta usa 180 filas nuevas, 108/36/36. Un ensayo de 12 épocas por variante y semilla produjo F1 de 0–.016: comprueba funcionamiento, no calidad.
+Los agregados no se reproducen exactamente con pesos demo. Esta usa 180 filas nuevas, 108/36/36. Un ensayo de 12 épocas por variante y semilla produjo F1 de 0–.016: comprueba funcionamiento, no calidad.
 
 ## 06 // Ejecutar
 
@@ -100,7 +101,7 @@ python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --demo --retr
 
 Quita `--demo --retrieval` para chat interactivo. `--port 11437` si el puerto 11436 está ocupado. CPU, contexto 1024, hasta 96 tokens, umbral 1.85 GiB disponible y guardia a 0.60 GiB. El archivo del modelo no equivale a su RAM operativa. No se descarga automáticamente ni envía a una API remota.
 
-Los registros locales incluyen JSON/Markdown con prompts y respuestas; **pueden contener datos sensibles**. No subirlos. Importador y herramientas: M4. [Detalles](docs/VALIDACION.md).
+No subir registros locales: pueden contener datos sensibles. Importador y herramientas: M4. [Validación](docs/VALIDACION.md).
 
 ## 07 // Implicaciones y colaboración
 
@@ -108,7 +109,7 @@ En local también hacen falta permisos mínimos, límites y revisión. Conservar
 
 **Origen:** El Loko Akrata × Psycho-Dot / EsquizoAI. Humanos, agentes y herramientas pueden aportar evidencia. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
 
-No incluye conversaciones originales, credenciales, pesos privados ni rutas personales. Código y documentación propios: [GPL-3.0](LICENSE). Modelos y dependencias externos conservan sus licencias.
+Sin conversaciones, credenciales ni pesos privados. Código y docs: [GPL-3.0](LICENSE). Modelos y dependencias externos conservan sus licencias.
 
 **Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/), agentes que entrenaron pequeños modelos con sus textos. Desarrollo independiente, no reproducción ni afiliación.
 

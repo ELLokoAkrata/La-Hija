@@ -8,3 +8,5 @@ Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y sel
 25/12/2026: primer release de E01–E04 autorizado con GPL-3.0. Referencia EIM-1 contextual, sin afiliación. Candidato auditado: solo código, documentación y recursos propios/sintéticos. M1 abierto; E05 propuesta, no ejecutada.
 
 25/12/2026: lanzamiento inicial 03542d2 en main. GitHub Actions #1 completó con éxito en runner Linux. No equivale a inferencia real del SLM en CI; M1 abierto.
+
+26/12/2026: E05-R/A reales, 30 consultas y 24 llamadas. Banco sintético, resultados agregados y procedimiento portable; pesos y etiquetas privados excluidos. BM25+etiquetas iguala recuperación anterior; MLP no mejora. E06 propuesta; M1 abierto. Cuaderno público v0.7 y docs/E05.md.

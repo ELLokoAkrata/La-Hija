@@ -13,3 +13,7 @@
 - Guardián y tiempos no se retroajustan para aparentar datos del ensayo original. La voz sigue congelada; la política de III sigue sintética. Los límites no garantizan funcionamiento en cualquier hardware. La licencia del código y restricciones del modelo se revisan antes de redistribuir.
 
 **Segunda revisión:** una nueva extracción del candidato con Git vacío pasó auditoría del índice (31 archivos), comprobador documental sin avisos, seis pruebas del comprobador, E01 (seis checkpoints, 72 épocas), inferencia, E02/E03 y E04 autoprueba ampliada. Se revisaron visualmente las siete páginas del PDF, texto y metadatos (sin marcadores privados buscados, archivos adjuntos ni JavaScript de apertura); banner PNG sin metadatos. No se comprobó una instalación de dependencias desde Internet ni se ejecutó CI remoto. La publicación requiere decisión de licencia y aprobación humana.
+
+E05-R/A: resultados y límites en [E05.md](E05.md), fixture sintético y código parametrizado. Con demo no se garantizan métricas originales. CI añade autoprueba y recuperación con checkpoint sintético; no voz.
+
+Revisión E05 en Linux (NumPy 2.3.5, SQLite 3.55.0): 180 filas demo y checkpoint aleatorio de autoprueba, no entrenado; selftest y 30×7 recuperaciones completadas, hashes intactos. Mock del servidor para 24 invocaciones y paridad de contexto B/C/D verificado; no inferencia LFM ni nueva medición de calidad.

@@ -26,6 +26,9 @@ docs/EVOLUCION.md
 docs/FRONTERA.md
 docs/ROADMAP.md
 docs/VALIDACION.md
+docs/E05.md
+examples/e05-fixture.json
+etapa5.py
 documentacion_manifest.json
 entrenar.py
 etapa2.py
