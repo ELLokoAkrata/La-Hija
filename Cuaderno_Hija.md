@@ -1,0 +1,120 @@
+# LA HIJA
+## Cuaderno público de investigación · v0.6
+**EsquizoAI / El Loko Akrata × Psycho-Dot**
+IA local para máquinas pobres
+
+> La inteligencia artificial no se reduce a un chatbot, un LLM ni una AGI.
+
+### ¿Estamos construyendo una IA?
+Sí: un sistema experimental de inteligencia artificial especializado. El primer componente es una red neuronal asociativa entrenada con ejemplos. Otro aprende acciones mediante recompensas. Hay un prototipo de chat con un modelo de lenguaje pequeño congelado; aún no es un agente autónomo.
+La cuestión que nos interesa es cuánto podemos construir y verificar en una máquina modesta, sin una GPU dedicada y sin que cada experimento dependa de una API de pago. No pretendemos competir con un modelo de frontera. Queremos estudiar cómo se construye un comportamiento a partir de datos, memoria, decisiones y consecuencias.
+### ¿Para quién?
+Estudiantes, personas autodidactas, creadores e investigadores con recursos computacionales limitados. Quienes quieran ver los cálculos, modificar las condiciones y repetir el resultado. El proyecto nace de El Loko Akrata y Psycho-Dot; otras personas, agentes y herramientas pueden participar mediante aportes verificables.
+> δ → Δ → Ψ → Δ′ → reentrada. Una transformación altera las condiciones de la siguiente.
+### Condiciones de honestidad
+Una simulación puede medir una hipótesis, pero no es una demostración de comprensión ni conciencia. Separaremos el código ejecutado, las inferencias y los objetivos pendientes. La distribución de ejemplo emplea un corpus sintético nuevo; no contiene conversaciones ni pesos privados.
+---PAGE---
+# 01 · Qué estamos construyendo
+## Arquitectura modular
+| Módulo | Estado |
+|---|---|
+| Asociación: conceptos | Implementado y entrenado. |
+| Memoria: contexto anterior | Contrastado con ablación. |
+| Decisión: confianza y coste | Entrenada en entorno simulado. |
+| Lenguaje: modelo congelado | Etapa IV: prototipo local ejecutado. |
+| Acción: herramientas acotadas | Horizonte de largo plazo. |
+La red asociativa tiene 49 entradas (24 conceptos presentes, 24 de historial y un indicador de linaje), 16 neuronas ocultas con tanh y 24 salidas sigmoid. Cuenta con 1.208 parámetros: 49 × 16 + 16 + 16 × 24 + 24.
+Cada salida estima la presencia de un concepto. Un valor alto no significa que el concepto sea verdadero, ni que la máquina comprenda su significado. La red aprende asociaciones estadísticas y no genera texto.
+La política de decisión se estudia aparte. A partir de observaciones elige una acción y actualiza una tabla de valores según la recompensa. En la tercera etapa puede confiar en una pista, ignorarla o consultar evidencia pagando un coste. Todavía no existe integración funcional entre todas estas partes.
+## Qué mediremos
+- Predicciones: pérdida BCE, F1 y recall@3, respecto a referencias simples.
+- Memoria: cambio de predicciones con historial real, vacío y ajeno.
+- Acción: recompensa, acierto, coste de verificar, robustez al cambio de condiciones.
+- Recursos: tiempo, memoria disponible, CPU y espacio de almacenamiento.
+- Lenguaje y herramientas: calidad y seguridad de acciones reproducibles con el mismo modelo de referencia.
+---PAGE---
+# 02 · Etapas I y II
+## Asociaciones y consecuencias
+Los primeros ensayos usaron 111 pares de conversaciones del laboratorio, convertidos en etiquetas léxicas. Partición por trayectoria: 82 entrenamiento, 14 validación y 15 prueba. Datos, registros y pesos de ese corpus no se publican; los siguientes valores son resultados exploratorios agregados, no reproducibles con la demo.
+| Variante | F1 prueba | BCE |
+|---|---|---|
+| Frecuencia | .437 | .688 |
+| Sin memoria | .474 | .657 |
+| Con memoria | .485 | .660 |
+La mejora en F1 con memoria es pequeña y BCE no mejora. El tamaño del conjunto y el etiquetado superficial impiden afirmar generalización semántica. El corpus público es sintético y distinto.
+Etapa II: con seis casos de validación con historial no vacío, F1 .556 con historial real, .464 vacío y .526 ajeno. BCE real .682 frente a .680 vacío. La memoria modifica la predicción; no siempre mejora todas las métricas.
+En otro mundo simulado, una condición mantenía el estado previo con probabilidad .85. La política Q tabular recibió o no un recibo de su última acción.
+| Condición | Acierto | Recompensa de diez pasos |
+|---|---|---|
+| Recibo real | 81.1 % | +6.21 |
+| Sin recibo | 50.1 % | +0.01 |
+| Recibo aleatorio | 46.1 % | -0.77 |
+El generador favorece la persistencia, y una regla fija puede aproximar el acierto esperado. Este resultado no prueba que exista un agente general; muestra una consecuencia medible del contexto.
+---PAGE---
+# 03 · Etapa III: El peso del recuerdo
+## Diseño y resultados
+24 contextos × 3 acciones, 72 valores estimados. Un recuerdo y una pista alternativa sugieren un estado oculto. El sistema puede confiar, ignorar o verificar mediante un sensor con 96 % de precisión. La verificación cuesta .15 o .80; un acierto aporta +1, un error -1, menos el coste.
+Tres semillas: 18.000 decisiones de entrenamiento, 9.000 de readaptación y 58.500 evaluaciones sobre casos independientes del entrenamiento, emparejados entre políticas. Se invierte la fiabilidad de dos fuentes para medir cómo responde una política congelada.
+| Política | Recomp. inicial | Recomp. cambio |
+|---|---|---|
+| Aprendida | .628 | .376 |
+| Siempre confiar | .143 | .105 |
+| Siempre ignorar | .436 | .446 |
+| Siempre verificar | .448 | .462 |
+| Regla fija | .544 | .555 |
+| Oráculo contextual | .643 | .654 |
+| Readaptada | — | .609 |
+El acierto aprendido cayó de 88.1 % a 76.6 % y volvió a 89.4 % tras nueva experiencia. Verificar más ayudó a recuperar utilidad, pero costó más. El oráculo contextual conoce las probabilidades del generador, no el estado oculto en cada caso.
+La ejecución original duró 1.734 s en CPU y conservó intactos los pesos de la red asociativa. El mundo es sintético y la tabla no está todavía conectada a la red de conceptos. Ignorar una pista no implica borrar una memoria persistente.
+---PAGE---
+# 04 · La voz prestada y herramientas
+## Etapa IV (prototipo, M1 abierto)
+Conectar un modelo de lenguaje pequeño y congelado a una capa de decisiones. Comparar el mismo modelo, contexto y entradas con y sin La Hija. Medir utilidad, coherencia, errores, adhesión a evidencia, latencia, RAM y costes. Si los resultados no mejoran, documentarlo en vez de atribuir capacidad solo a un estilo de respuesta.
+La voz no es necesariamente la hija: el núcleo asociativo y el selector por reglas aportan contexto; LFM2.5 1.2B Q4_0 lo expresa en texto. La pregunta es si ese aporte cambia de manera verificable lo que el sistema hace.
+Primera demo real: nueve llamadas, tres casos y tres modos. El modelo congelado con recuperación y con Hija recuperó un dato y conservó incertidumbre ante conflicto; el base inventó una versión. Todavía no hay superioridad sobre recuperación. Ningún peso cambió. La MLP tardó 1.3–17.4 ms; Hija 8.0–11.3 s por respuesta. Guardián: inicio 1.85 GiB, detención bajo 0.60 GiB; el peso del archivo no equivale a RAM de inferencia.
+## Herramientas y agencia (horizonte M4)
+Un asistente local capaz de conversar y operar pequeñas herramientas: crear archivos, leer información y ejecutar comandos acotados en un espacio de trabajo autorizado. No delegar al modelo un acceso irrestricto. Diseñar permisos granulares, validadores de parámetros, límites de tiempo y memoria, confirmación de acciones sensibles, registros y recuperación.
+### Implicaciones
+Las computadoras modestas son una condición técnica y social, no una razón para fingir que la capacidad es ilimitada. El acceso local puede facilitar experimentación y control de datos, pero la privacidad y seguridad requieren diseño explícito. El proyecto estudia esos compromisos, no garantiza por sí solo autonomía ni una alternativa completa a los sistemas de frontera.
+### Colaboración
+Los humanos aportan objetivos, revisión y decisiones. Los agentes y herramientas pueden aportar código, análisis y ejecución. La atribución describe el trabajo real, los modelos identificables y sus limitaciones. Una contribución debe poder ser contrastada por otro participante, humano o agente.
+---PAGE---
+# Diccionario operativo
+### MLP, pesos y parámetro
+Una red multicapa transforma entradas mediante matrices de pesos y funciones de activación. Cada número ajustable es un parámetro; nuestra red base tiene 1.208.
+### BCE, F1 y recall@3
+BCE penaliza la divergencia entre probabilidad estimada y etiqueta binaria. F1 combina precisión y exhaustividad: 2TP/(2TP+FP+FN). Recall@3 mide qué fracción de etiquetas objetivo aparece entre las tres salidas más altas.
+### Epoch, checkpoint y conjunto de prueba
+Una época recorre el conjunto de entrenamiento. Un checkpoint almacena pesos. El conjunto de prueba se reserva para evaluación independiente; no se usa para ajustar parámetros sin definir otro conjunto de prueba.
+### Ablación y baseline
+Ablación retira o altera una parte para medir su contribución. Baseline es una estrategia de referencia, como frecuencia histórica o regla fija.
+### Bandido contextual, recompensa, epsilon
+Política que elige una acción a partir de un contexto y aprende con recompensa inmediata. Epsilon controla la exploración aleatoria, no la certeza de una respuesta. Verificar puede mejorar acierto y empeorar recompensa neta por su coste.
+### Cambio de distribución y readaptación
+Los datos o reglas del entorno cambian. Una asociación previamente útil puede dejar de serlo. Readaptar consiste en modificar las estimaciones con experiencia nueva; no equivale a una corrección manual del resultado.
+### LLM/SLM congelado
+Modelo de lenguaje grande o pequeño cuyos pesos no se modifican. Cambiar memoria o instrucciones altera su entrada, no sus pesos. Un sistema puede aprender decisiones en otro módulo sin entrenar la voz.
+### Información reproducible
+Reproducir implica especificar corpus, código, versiones, semillas, comandos, condiciones y resultados. El repositorio incluye una demostración sintética reproducible, y los agregados privados se distinguen de las mediciones que cualquier lector puede volver a ejecutar.
+
+---PAGE---
+# 05 · Roadmap y ciclo de evolución
+## Milestones
+| Hito | Condición de avance |
+|---|---|
+| M1 · Validación híbrida (abierto) | Comparación controlada de consultas nuevas; utilidad, exactitud, abstención, RAM y latencia. |
+| M2 · Activación selectiva | Consultas directas sin SLM cuando proceda; ahorro sin degradación inaceptable. |
+| M3 · Voz especializada | Adaptación ligera o SLM diminuto frente a modelo congelado; prueba reservada y coste medido. |
+| M4 · Entregable | Runtime y Lab: importar datos propios, entrenar, conversar y recuperar versiones localmente. |
+| M5 · Escala | Crecimiento de datos y capacidad sin abandonar perfil modesto. |
+E01–E04 son experimentos ejecutados; M1 sigue abierto. E05 aislará el aporte asociativo. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
+## Cuándo modificar el sistema
+| Hallazgo | Actuación preferente |
+|---|---|
+| Datos cambian | Actualizar registros o índice, sin entrenar. |
+| Asociaciones fallan sistemáticamente | Evaluar reentrenar red propia con ejemplos revisados. |
+| Voz falla de manera repetida | Revisar contexto; considerar fine-tuning con evaluación. |
+Registrar versiones de dataset, código, pesos, configuración, semillas, ambiente y resultados. Comparar candidato con referencia, evaluar regresiones, aprobar antes de activar y permitir rollback. No aprender automáticamente de cada conversación ni tratar todo log como entrenamiento.
+## Frontera privada/pública
+Laboratorio privado: datos, registros, pesos y cuaderno completo. Distribución pública: código portable, corpus sintético independiente, pruebas, documentos y métricas agregadas revisadas. Lista positiva de archivos, auditoría del índice Git, inspección manual y ZIP del árbol aprobado. Nunca sincronizar toda la carpeta. Ver docs/ROADMAP.md, docs/EVOLUCION.md y docs/FRONTERA.md.
+

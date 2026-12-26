@@ -1,0 +1,28 @@
+# Local generated/private
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+dataset.jsonl
+dataset_manifest.json
+sources.json
+*.npz
+*.sqlite*
+*.log
+.env
+.env.*
+logs/
+raw/
+private/
+archivo/
+.DS_Store
+tmp/
+# Pesos externos y adaptadores locales
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+.ollama/
+data-private/

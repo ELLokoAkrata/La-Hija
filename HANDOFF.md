@@ -1,0 +1,8 @@
+# Handoff público · volumen 01
+Adaptación inicial: copia independiente de algoritmos de etapas I–III. Corpus de ejemplo generado desde cero, rutas parametrizadas, no datos ni pesos originales incluidos. Las mediciones privadas se describen solo de manera agregada. README, PDF y revisión antes de publicación.
+
+Smoke test sintético real: cadena de etapas I–III y una inferencia completadas. Dataset 180 (108/36/36); 12 épocas por variante/semilla, seis checkpoints; F1 casi nulo en ensayo corto, no se afirma calidad. Artefactos en tmp/smoke-20261225 (ignorados). Cuaderno público de 6 páginas visualmente revisado; el original privado permanece intacto.
+
+Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y selección de recibos por reglas. Los agregados se publican como evidencia preliminar, no superioridad. M1 abierto y roadmap M1–M5, protocolo de evolución y frontera privada/pública definidos; no publicación.
+
+25/12/2026: primer release de E01–E04 autorizado con GPL-3.0. Referencia EIM-1 contextual, sin afiliación. Candidato auditado: solo código, documentación y recursos propios/sintéticos. M1 abierto; E05 propuesta, no ejecutada.

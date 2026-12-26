@@ -1,0 +1,31 @@
+name: Comprobaciones de La Hija
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r requirements.txt
+      - run: python -B auditar_publicacion.py --selftest
+      - run: python -B auditar_publicacion.py
+      - run: python -B comprobar_documentacion.py
+      - run: python -B probar_documentacion.py
+      - run: python -B generar_dataset_demo.py
+      - run: python -B entrenar.py --selftest
+      - run: python -B etapa3.py --selftest
+      - run: python -B entrenar.py --max-minutes 2 --epochs 12 --pause 0.1
+      - name: Smoke de etapas E01–E04 con datos sintéticos
+        shell: bash
+        run: |
+          set -eu
+          pilot=$(find runs -maxdepth 1 -type d -name 'piloto-*' | head -n 1)
+          test -n "$pilot"
+          python -B inferir.py --pilot "$pilot" --id syn-24-00
+          python -B etapa2.py --pilot "$pilot"
+          python -B etapa3.py --pilot "$pilot"
+          python -B hija_chat.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest

@@ -1,0 +1,22 @@
+# Protocolo de distribución // dos espacios
+La distribución es un checkout independiente, no una sincronización del laboratorio. El laboratorio privado contiene datos de usuario, fuentes, trazas, prompts de sesión, checkpoints, configuración de máquina, experimentos y cuaderno acumulativo. El candidato público contiene código portable, interfaces, pruebas, generador independiente de datos sintéticos, assets propios y documentos revisados. Nunca copiar la carpeta privada completa ni usar sus pesos como demo.
+
+| Objeto | Privado | Público permitido |
+|---|---|---|
+| Datos | Textos/recibos originales, etiquetas y particiones | Esquema y datos sintéticos nuevos; agregado revisado |
+| Pesos | Checkpoints/adaptadores de datos propios | Algoritmo de entrenamiento; pesos sintéticos solo mediante revisión explícita |
+| Logs | JSON, Markdown, comandos y rutas de la máquina | Ejemplo sintético o resultado agregado sin identificadores; no logs originales |
+| Código | Adaptaciones/puentes específicos | Código genérico con rutas y opciones parametrizadas |
+| Documentación | Cuaderno técnico completo, handoff operativo | Cuaderno público independiente, roadmap y controles reproducibles |
+| Secretos | Mantener fuera de repos y registros | Nunca |
+
+## Flujo de promoción
+1. Desarrollar cambios genéricos en el candidato público; el laboratorio consume el código con datos privados externos. Las adaptaciones y evidencia de la máquina quedan privadas.
+2. Generar/actualizar una lista positiva de archivos distribuibles; incluir solo archivos revisados explícitamente. No ejecutar git add . sin revisar. El gitignore es defensa secundaria, no autorización.
+3. Ejecutar pruebas con corpus sintético y comprobación de documentación; la prueba real con corpus privado no sustituye la prueba pública.
+4. Auditar el índice Git: python -B auditar_publicacion.py. Detecta rutas no autorizadas, archivos ausentes, enlaces/nodos especiales, archivos no permitidos y patrones comunes de secretos/rutas privadas. El script no demuestra ausencia total de información sensible: revisar también diffs, texto, metadatos y contenidos de binarios.
+5. Crear un ZIP solo a partir del árbol staged aprobado (git write-tree / git archive). Inspeccionar inventario y hashes; no empaquetar el directorio de trabajo ni sincronizar por espejo. 
+6. Aprobar con usuario nombre/visibilidad/licencia/revisión antes de primer push. Para siguientes releases hacer diff contra el último publicado, volver a probar, auditar y pedir autorización de publicación donde corresponda. CI verifica pruebas y lista positiva, no despliega automáticamente.
+7. Si aparece dato sensible, detener distribución, corregir en candidato, rotar credenciales si se expusieron y analizar historial. Nunca corregir borrando el registro privado original.
+
+Resultados experimentales pueden publicarse solo como agregados examinados y claramente identificados como no reproducibles con la demo sintética original; el público puede reproducir los procedimientos con sus propios datos.

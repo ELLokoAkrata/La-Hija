@@ -1,0 +1,98 @@
+"""Auditoría local del índice Git; lista positiva, no certificación de privacidad."""
+from pathlib import Path
+import re
+import subprocess
+import sys
+ROOT = Path(__file__).resolve().parent
+ALLOW = frozenset("""
+.gitattributes
+.gitignore
+.github/workflows/check.yml
+AGENTS.md
+CONTRIBUTING.md
+Cuaderno_Hija.md
+Cuaderno_Hija.pdf
+ESTADO.md
+HANDOFF.md
+LICENSE
+README.md
+assets/generar_banner.py
+assets/hija.png
+assets/hija.svg
+auditar_publicacion.py
+comprobar_documentacion.py
+cuaderno_render.json
+docs/EVOLUCION.md
+docs/FRONTERA.md
+docs/ROADMAP.md
+docs/VALIDACION.md
+documentacion_manifest.json
+entrenar.py
+etapa2.py
+etapa3.py
+generar_cuaderno.py
+generar_dataset_demo.py
+hija_chat.py
+inferir.py
+probar_documentacion.py
+requirements-docs.txt
+requirements.txt
+""".split())
+BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
+PATTERNS = {
+    "ruta de usuario Windows": re.compile(r"[A-Za-z]:[/\\]+Users[/\\]+[^/\\\s]+", re.I),
+    "ruta personal Unix": re.compile(r"/(?:home|Users)/[A-Za-z0-9_.-]+/", re.I),
+    "clave privada": re.compile(r"-{5}BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-{5}"),
+    "token de proveedor": re.compile(r"\b(?:sk-[A-Za-z0-9_-]{20,}|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,}|AKIA[A-Z0-9]{16})\b"),
+    "credencial literal": re.compile(r"(?im)^\s*[a-z_]*(?:api_key|secret|password|access_token)\s*[:=]\s*[\x22\x27]?[A-Za-z0-9_/.+=-]{20,}[\x22\x27]?\s*$"),
+}
+def git(*args):
+    return subprocess.check_output(["git", "-C", str(ROOT), *args])
+def inspect(path, blob):
+    if path in BINARY:
+        sig = b"%PDF-" if path.endswith(".pdf") else b"\x89PNG\r\n\x1a\n"
+        return [] if blob.startswith(sig) else ["firma binaria inesperada"]
+    try:
+        text = blob.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        return ["archivo no textual"]
+    return [name for name, pattern in PATTERNS.items() if pattern.search(text)]
+def audit():
+    entries = {}
+    for line in git("ls-files", "--stage", "-z").split(b"\0"):
+        if not line:
+            continue
+        info, path = line.split(b"\t", 1)
+        mode, _, stage = info.decode("ascii").split()
+        path = path.decode("utf-8")
+        if stage != "0" or mode not in {"100644", "100755"}:
+            print("RECHAZADO: nodo especial o conflicto", path)
+            return 2
+        entries[path] = mode
+    problems = []
+    for p in sorted(entries.keys() - ALLOW):
+        problems.append((p, "fuera de la lista positiva"))
+    for p in sorted(ALLOW - entries.keys()):
+        problems.append((p, "archivo esperado ausente"))
+    for p in sorted(entries.keys() & ALLOW):
+        for issue in inspect(p, git("show", ":" + p)):
+            problems.append((p, issue))
+    for p, issue in problems:
+        print("RECHAZADO:", p, "-", issue)
+    if problems:
+        return 2
+    print(f"OK: {len(entries)} archivos del índice permitidos; patrones examinados.")
+    print("PENDIENTE: revisión humana de contenido, binarios, metadatos e historial.")
+    return 0
+def selftest():
+    assert not inspect("README.md", b"Documento de ejemplo sin secretos")
+    assert inspect("README.md", ("C:/"+ "Users/ejemplo/dato.txt").encode())
+    assert inspect("README.md", ("sk-"+"x"*25).encode())
+    assert inspect("Cuaderno_Hija.pdf",b"no es PDF")
+    assert "dataset.jsonl" not in ALLOW and "runs/log.txt" not in ALLOW
+    print("AUTOPRUEBA: 5 controles OK (fixtures sintéticos).")
+if __name__ == "__main__":
+    if "--selftest" in sys.argv:
+        selftest()
+    else:
+        raise SystemExit(audit())
