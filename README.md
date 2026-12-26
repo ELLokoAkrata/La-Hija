@@ -4,7 +4,7 @@
 
 **IA local para máquinas pobres.**
 
-`CPU FIRST` · `LAB REPRODUCIBLE` · `M1 ABIERTO` · `RUNTIME EN DESARROLLO`
+`EDGE AI / LOCAL-FIRST` · `LAB REPRODUCIBLE` · `M1 ABIERTO`
 
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
@@ -17,7 +17,7 @@ La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y
 
 Estamos construyendo un sistema experimental de IA híbrida. La IA no se limita a un chatbot, un LLM o una AGI. Primera MLP asociativa: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
 
-¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? Buscamos activar solo los componentes que aporten valor demostrable. La nube no sustituye verificar recursos en destino.
+¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? **Objetivo Edge AI local-first:** núcleo sin Internet; nube opcional. Cooperación LAN/Wi-Fi (mesh) aún futura. Activar solo componentes que aporten valor.
 
 ## 02 // ¿Para quién?
 
