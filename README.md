@@ -11,9 +11,9 @@ La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y
 
 ## 01 // ¿Estamos construyendo una IA?
 
-Sí, **un sistema experimental de inteligencia artificial de alcance específico**. Su núcleo inicial es una **red neuronal asociativa**, un **perceptrón multicapa (MLP)** de clasificación multietiqueta: 49 entradas, 16 neuronas tanh y 24 salidas sigmoid (1.208 parámetros). Aprende asociaciones entre conceptos, no genera texto. Las políticas tabulares de decisión son módulos separados; La Hija es el sistema completo.
+Sí, **un sistema experimental de IA híbrida y modular de alcance específico**. Combina recuperación determinista, aprendizaje automático y una voz lingüística pequeña. Su primera red entrenada es una **MLP asociativa multietiqueta**: 49 entradas, 16 neuronas tanh y 24 salidas sigmoid (1.208 parámetros). Aprende asociaciones, no genera texto. Las políticas de decisión tabulares son módulos separados.
 
-Hay un prototipo de chat con SLM congelado; todavía no es un agente completo.
+Investigamos cuándo cada componente aporta valor y cuándo no activarlo. El chat con SLM congelado sigue siendo un prototipo; aún no es un agente completo.
 
 ## 02 // ¿Por qué y para quién?
 
