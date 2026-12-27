@@ -27,3 +27,5 @@ Revisar al detectar acumulación de errores reproducibles de un mismo tipo, drif
 El usuario puede ejecutar entrenamiento con sus propios datos localmente. El proyecto entrega algoritmos y formatos, no conversaciones del laboratorio ni pesos entrenados con ellas.
 
 E07 aporta memoria incremental con asociaciones aprobadas; E07-II contrasta fine-tuning solo nuevo y replay. Mejora nueva prueba pero regresión histórica: no promover hasta superar guardia de evaluación. La máquina pobre es objetivo de despliegue; entrenamiento externo solo con datos autorizados y métricas separadas.
+
+E13: cambiar el formato mejoró la validez de la salida, no su calidad. Una puntuación NLI alta no autoriza certificar. Contrastar fuentes, límites del modelo y revisión humana; no reentrenar automáticamente por una discrepancia.

@@ -30,3 +30,5 @@ E01–E05 ejecutadas; M1 abierto. [E05](E05.md) no demuestra ventaja de MLP sobr
 E06–E07 completadas como investigación del M1: clasificación, transferencia y replay. M1 requiere todavía consultas humanas e integración/medición en destino; no cambiar milestone por un resultado sintético.
 
 E08–E10 permanecen privados; E10 investigación de recibos pausada. E11-A estudia relaciones y reentrada; el port público solo demuestra el procedimiento con un corpus sintético. No cierra M1 ni acredita superioridad de la red. [E11](E11.md).
+
+E12–E13: formato válido no garantiza acierto. MiniLM solo candidato de triage. E14 propuesta: combinar reglas, recuperación y segunda opinión con abstención; medir calidad, falsas aceptaciones, coste, consultas resueltas sin modelo y regresiones. [E12–E13](E12-E13.md).

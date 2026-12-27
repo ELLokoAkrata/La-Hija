@@ -1,0 +1,6 @@
+[
+  {"id":"demo-01","premises":["El recibo registra un importe de 20 euros."],"hypothesis":"El recibo registra un importe de 20 euros."},
+  {"id":"demo-02","premises":["El recibo no está pagado."],"hypothesis":"El recibo está pagado."},
+  {"id":"demo-03","premises":["La radio está en la mesa."],"hypothesis":"La radio cuesta 60 euros."},
+  {"id":"demo-04","premises":["La sala está abierta.","La sala está cerrada."],"hypothesis":"La sala está abierta."}
+]

@@ -65,6 +65,11 @@ experimentos/e11/corpus.json
 experimentos/e11/test_demo.py
 examples/e11-demo.html
 examples/e11-demo.json
+docs/E12-E13.md
+experimentos/e13/minilm.py
+experimentos/e13/requirements.txt
+experimentos/e13/demo.json
+experimentos/e13/test_minilm.py
 """.split())
 BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
 PATTERNS = {

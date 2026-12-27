@@ -27,3 +27,8 @@ tmp/
 .ollama/
 data-private/
 !experimentos/e06-e07/mlp-s21.npz
+
+# Modelos NLI externos y resultados locales
+models/
+*.onnx
+resultado-demo.json
