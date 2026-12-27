@@ -66,6 +66,9 @@ experimentos/e11/test_demo.py
 examples/e11-demo.html
 examples/e11-demo.json
 docs/E12-E13.md
+docs/E014.md
+experimentos/e014/La_Hija_E014_Colab.ipynb
+experimentos/e014/test_notebook.py
 experimentos/e13/minilm.py
 experimentos/e13/requirements.txt
 experimentos/e13/demo.json

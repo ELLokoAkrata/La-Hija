@@ -13,15 +13,15 @@ La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
-**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Experimentos ejecutables E01–E07, demo E11-A y prueba opcional E13. E04 es chat SLM aislado. E08–E10 privados; E10 pausado.
+**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** E01–E07, demo E11-A, prueba NLI E13 y laboratorio LoRA E014. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
 
-Estamos construyendo un sistema experimental de IA híbrida. La IA no se limita a un chatbot, un LLM o una AGI. Primera MLP asociativa: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
+Sistema experimental de IA híbrida, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
 
-¿Por qué movilizar un modelo enorme para un problema delimitado? **Edge AI local-first:** núcleo sin Internet; nube opcional. Cooperación LAN/Wi-Fi futura. Activar solo componentes útiles.
+**Edge AI local-first:** sin Internet en el núcleo, nube opcional y futura cooperación LAN/Wi-Fi. Activar solo componentes útiles.
 
 ## 02 // ¿Para quién?
 
-Estudiantes, autodidactas, investigadores y creadores con recursos modestos que quieran construir IA con **sus propios datos**.
+Estudiantes, autodidactas, investigadores y creadores con máquinas modestas y **sus propios datos**.
 
 ## 03 // Arquitectura objetivo (aún no integrada)
 
@@ -38,14 +38,15 @@ Estudiantes, autodidactas, investigadores y creadores con recursos modestos que 
 | E01 | MLP asociativa |
 | E02 | Memoria y consecuencias, Q-learning simulado |
 | E03 | Confianza y decisión con coste |
-| E04 | La voz prestada, chat SLM |
+| E04 | Voz prestada, chat SLM |
 | E05 | Recuperación frente a asociaciones |
 | E06 | Clasificar ruta y campo de consulta |
 | E07 | Memoria incremental y ajuste con replay |
 | E11-A | Explorador de relaciones; demo sintética |
 | E12–E13 | Diagnóstico semántico; MiniLM opcional aislado |
+| E014-A/B | Voz 350M adaptada con LoRA; Colab didáctico |
 
-**M1 abierto:** utilidad/latencia/RAM. E = experimento; M = milestone con criterio de aceptación. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
+**M1 abierto:** utilidad/latencia/RAM. E = experimento; M = hito con criterio de aceptación. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
 
 ## 04 // ¿Qué queremos medir?
 
@@ -64,7 +65,7 @@ E01 F1 .437 frecuencia vs .485 con memoria (privado). E04 LFM: no superior a rec
 E06 reglas y redes empatan salvo mejora morfológica parcial. E07 memoria ayuda; replay presenta regresiones, no se promueve. [E06–E07](docs/E06-E07.md).
 
 [Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md).
-E01–E07 incluyen controles sintéticos, no reproducen métricas privadas.
+E01–E07: controles sintéticos, no métricas privadas.
 
 ## E11-A // La máquina vuelve a sus datos
 
@@ -77,17 +78,23 @@ python -B experimentos/e11/demo.py
 ## E12–E13 // Interpretar no es certificar
 LFM: 6/20 aciertos, ocho falsos respaldos tras reparar formato. MiniLM NLI: 5/10 frente a 3/10 de regla literal en lectura humana; dos falsos respaldos. No se integra al runtime. [Resultados y guía](docs/E12-E13.md).
 
-Prueba opcional para personas o agentes (CPU, 2 GiB libres, sin Ollama):
+Prueba opcional (CPU, 2 GiB libres, sin Ollama):
 ```bash
 python -m pip install -r experimentos/e13/requirements.txt
 python -B experimentos/e13/minilm.py --download
 python -B experimentos/e13/minilm.py --input experimentos/e13/demo.json
 ```
-Descarga verificada; luego offline. Admite INT8, pares de textos y JSON.
+Descarga verificada; luego offline. Admite INT8 y pares JSON.
+
+## E014 // Adaptar una voz de 350M
+
+A/B: LFM2.5-350M preentrenado + LoRA; B PPL test 9,20 vs A 13,30, con regresión parcial de retención (21,63 → 23,29). B GGUF Q4_K_M ~219 MiB, 33–38 tok/s observados en Lenovo, identidad dependiente del prompt y escritura repetitiva. No integrar aún.
+
+[Colab didáctico: entrena con tus datos](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) · [Resultados, exportación y límites](docs/E014.md). Corpus sintético público; sin pesos privados. GPU para este entrenamiento opcional; CPU para ejecutar.
 
 ## 06 // Requisitos y ejecución
 
-**Necesario:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy y psutil. Windows/Linux; macOS no verificado. RAM disponible mínima 0.75 GiB (no RAM total). Sin GPU, API de pago ni Ollama para el laboratorio.
+**Núcleo:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy, psutil. Windows/Linux; macOS no verificado. 0.75 GiB RAM disponible (no total). Sin API de pago, GPU u Ollama.
 
 ```bash
 git clone https://github.com/ELLokoAkrata/La-Hija.git
@@ -101,7 +108,7 @@ python entrenar.py --selftest
 python entrenar.py --max-minutes 2 --epochs 12 --pause 0.1
 ```
 
-Sustituye RUTA_PILOTO por la carpeta creada en runs/piloto-*.
+RUTA_PILOTO = carpeta en runs/piloto-*.
 
 ```bash
 python inferir.py --pilot "RUTA_PILOTO" --id syn-24-00
@@ -119,7 +126,7 @@ python -B experimentos/e06-e07/reproducir.py
 
 [Comandos y replay sin API](docs/E06-E07.md).
 
-**Opcional, solo para voz E04:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
+**Voz E04 opcional:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
 
 ```bash
 python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --selftest
@@ -131,10 +138,10 @@ Quita `--demo --retrieval` para chat; puerto alternativo `--port 11437`. Guardia
 
 ## 07 // Implicaciones y colaboración
 
-No publicar registros, conversaciones, credenciales ni pesos privados. Conservar resultados negativos y evaluar regresiones.
-**Origen:** El Loko Akrata · Psycho-Dot / EsquizoAI. Humanos, agentes y herramientas pueden contribuir. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
+No publicar corpus, registros, secretos ni pesos privados. Conservar fallos y medir regresiones.
+**Origen:** El Loko Akrata · Psycho-Dot / EsquizoAI. Aportes verificables bienvenidos. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
 
 Código y docs: [GPL-3.0](LICENSE). Dependencias y modelos externos conservan sus licencias.
-**Antecedente relacionado:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/). Desarrollo independiente, no reproducción ni afiliación.
+**Antecedente:** [EIM-1, OpenAI](https://openai.com/index/surprising-agent-behavior-in-eim1/). Desarrollo independiente, no reproducción ni afiliación.
 
 `δ → Ψ → Δ → Δ′ → ⟲` // el proyecto permanece inacabado.

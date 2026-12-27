@@ -3,4 +3,6 @@ E01–E07 ejecutadas como experimentos; M1 abierto. Código GPL-3.0, CI comprueb
 
 E11-A: candidato público de exploración de relaciones con 12 fragmentos sintéticos, ocho controles de contrato y voz apagada. E08–E10 investigaciones privadas; E10 pausado tras 46/48 independiente con dos fallos. Revisión privada y prueba de Lenovo del port público pendientes; M1 abierto. Ver docs/E11.md.
 
-E12–E13: diagnóstico de verificación semántica. LFM 6/20 tras reparar formato; MiniLM FP32 5/10 en lectura humana, regla 3/10, dos falsos respaldos. No promover. Guía y demo NLI sintética opcional; métricas privadas no reproducibles con la demo. E14 propuesta: abstención y ruteo selectivo; M1 abierto. Ver docs/E12-E13.md.
+E12–E13: diagnóstico de verificación semántica. LFM 6/20 tras reparar formato; MiniLM FP32 5/10 en lectura humana, regla 3/10, dos falsos respaldos. No promover. Guía y demo NLI sintética opcional; métricas privadas no reproducibles con la demo. M1 abierto. Ver docs/E12-E13.md.
+
+E014-A/B: LFM2.5-350M + LoRA (~3 millones de parámetros entrenables). B mejora PPL conversacional frente a A (13,30→9,20) y regresa parcialmente en retención (21,63→23,29). GGUF ~219 MiB; Lenovo 33–38 tok/s con system prompt; identidad/creatividad aún frágiles. No integrar por esta sola evidencia. Colab didáctico sintético, sin corpus ni pesos privados. Siguiente: evaluar recuperación con voz B controlada y abstención. Ver docs/E014.md. M1 abierto.

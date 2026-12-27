@@ -21,3 +21,5 @@ Revisión E05 en Linux (NumPy 2.3.5, SQLite 3.55.0): 180 filas demo y checkpoint
 E06–E07: python -B experimentos/e06-e07/reproducir.py --smoke y ejecución completa sin APIs ni voz. Ver docs/E06-E07.md. Control de regresiones, resultados sintéticos y diferencias de hardware. El replay no reemite la consulta externa.
 
 E12–E13: agregados exploratorios con datos y evaluación privada. Interfaz pública E13 probada con cuatro casos sintéticos, FP32 e INT8 CPU Linux, hashes verificados; CI no descarga modelos. Ver docs/E12-E13.md. No equivale a validar el runtime ni reproducir el banco privado.
+
+E014-A/B: entrenamiento privado en Colab T4, adaptadores seleccionados y exportación GGUF Q4_K_M exitosa. Inferencia CPU observada en Colab y Lenovo; B con system prompt generó 37,6 y 33,8 tokens/s en dos turnos de demostración, no benchmark emparejado. La salida de escritura creativa fue repetitiva. El laboratorio público usa datos sintéticos distintos y no reproduce las cifras privadas; las pruebas estáticas no equivalen a una ejecución completa GPU. Ver docs/E014.md.

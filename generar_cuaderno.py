@@ -9,7 +9,13 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak
 P=Path(__file__).resolve().parent
 fonts=Path(os.environ.get('HIJA_FONT_DIR',str(Path(os.environ.get('WINDIR',r'C:\Windows'))/'Fonts')))
-for name,file in [('Body','arial.ttf'),('Bold','arialbd.ttf'),('Italic','ariali.ttf')]:
+font_files=[('Body','arial.ttf'),('Bold','arialbd.ttf'),('Italic','ariali.ttf')]
+if 'HIJA_FONT_DIR' not in os.environ and not all((fonts/file).is_file() for _,file in font_files):
+    # Sustituto de métricas similares en Linux; no descargar fuentes ni incluirlas en el repo.
+    fallback=[Path('/usr/share/fonts/truetype/liberation'),Path('/usr/share/fonts/truetype/liberation2')]
+    font_files=[('Body','LiberationSans-Regular.ttf'),('Bold','LiberationSans-Bold.ttf'),('Italic','LiberationSans-Italic.ttf')]
+    fonts=next((p for p in fallback if all((p/f).is_file() for _,f in font_files)),fonts)
+for name,file in font_files:
     pdfmetrics.registerFont(TTFont(name,str(fonts/file)))
 pdfmetrics.registerFontFamily('Body',normal='Body',bold='Bold',italic='Italic',boldItalic='Bold')
 ink=colors.HexColor('#040008');muted=colors.HexColor('#455860');green=colors.HexColor('#234F36');acid=colors.HexColor('#AAFF00');light=colors.HexColor('#EDF3EE');border=colors.HexColor('#BECBC5')
@@ -64,7 +70,7 @@ def build():
         w,h=A4;c.setFillColor(ink);c.rect(0,h-10*mm,w,10*mm,fill=1,stroke=0)
         c.setFont('Bold',8.5);c.setFillColor(acid);c.drawString(18*mm,h-6.4*mm,'ESQUIZOAI / SUB VELUM / CUADERNO DE LABORATORIO')
         c.setStrokeColor(border);c.line(18*mm,14*mm,w-18*mm,14*mm)
-        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.10')
+        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.11')
         c.drawRightString(w-18*mm,9*mm,f'{d.page:02d}')
     doc.build(story,onFirstPage=decorate,onLaterPages=decorate)
     from comprobar_documentacion import stamp_pdf

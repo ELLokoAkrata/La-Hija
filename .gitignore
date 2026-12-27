@@ -32,3 +32,7 @@ data-private/
 models/
 *.onnx
 resultado-demo.json
+
+# E014: plantillas generadas, cuadernos ejecutados y resultados privados
+ejemplo-e014.jsonl
+.ipynb_checkpoints/
