@@ -1,12 +1,12 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.10
+## Cuaderno público de investigación · v0.11
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
 > La inteligencia artificial no se reduce a un chatbot, un LLM ni una AGI.
 
 ### ¿Estamos construyendo una IA?
-Sí: un sistema experimental de inteligencia artificial especializado. El primer componente es una red neuronal asociativa entrenada con ejemplos. Otro aprende acciones mediante recompensas. Hay un prototipo de chat con un modelo de lenguaje pequeño congelado; aún no es un agente autónomo.
+Sí: un sistema experimental de inteligencia artificial especializado. El primer componente es una red neuronal asociativa entrenada con ejemplos. Otro aprende acciones mediante recompensas. Hay prototipos aislados de voz con SLM congelado y adaptado con LoRA. No hay un agente autónomo integrado.
 La cuestión que nos interesa es cuánto podemos construir y verificar en una máquina modesta, sin una GPU dedicada y sin que cada experimento dependa de una API de pago. No pretendemos competir con un modelo de frontera. Queremos estudiar cómo se construye un comportamiento a partir de datos, memoria, decisiones y consecuencias.
 ### ¿Para quién?
 Estudiantes, personas autodidactas, creadores e investigadores con recursos computacionales limitados. Quienes quieran ver los cálculos, modificar las condiciones y repetir el resultado. El proyecto nace de El Loko Akrata y Psycho-Dot; otras personas, agentes y herramientas pueden participar mediante aportes verificables.
@@ -21,7 +21,7 @@ Una simulación puede medir una hipótesis, pero no es una demostración de comp
 | Asociación: conceptos | Implementado y entrenado. |
 | Memoria: contexto anterior | Contrastado con ablación. |
 | Decisión: confianza y coste | Entrenada en entorno simulado. |
-| Lenguaje: modelo congelado | Etapa IV: prototipo local ejecutado. |
+| Lenguaje: voz SLM | E04 congelado; E014 LoRA, pilotos aislados. |
 | Acción: herramientas acotadas | Horizonte de largo plazo. |
 La red asociativa tiene 49 entradas (24 conceptos presentes, 24 de historial y un indicador de linaje), 16 neuronas ocultas con tanh y 24 salidas sigmoid. Cuenta con 1.208 parámetros: 49 × 16 + 16 + 16 × 24 + 24.
 Cada salida estima la presencia de un concepto. Un valor alto no significa que el concepto sea verdadero, ni que la máquina comprenda su significado. La red aprende asociaciones estadísticas y no genera texto.
@@ -107,7 +107,7 @@ Reproducir implica especificar corpus, código, versiones, semillas, comandos, c
 | M3 · Voz especializada | Adaptación ligera o SLM diminuto frente a modelo congelado; prueba reservada y coste medido. |
 | M4 · Entregable | Runtime y Lab: importar datos propios, entrenar, conversar y recuperar versiones localmente. |
 | M5 · Escala | Crecimiento de datos y capacidad sin abandonar perfil modesto. |
-E01–E05 ejecutadas; M1 abierto, E06 propuesta. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
+E01–E07, E11-A y E12–E014 ensayadas; M1 abierto. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
 ## Cuándo modificar el sistema
 | Hallazgo | Actuación preferente |
 |---|---|
@@ -222,4 +222,49 @@ Un falso respaldo tuvo puntuación 87,4 %. El banco pequeño, de selección deli
 MiniLM FP32: 408 MiB de pesos, RSS aproximado 767 MiB y 5,78 ms mediana por tarjeta E13-V nube. INT8: 102 MiB de pesos, RSS 459 MiB en E13-III con pérdida de precisión observada. Guardia inicial 2 GiB libres en interfaz pública y 0,75 durante inferencia. Sin Ollama, GPU ni API. Descarga explícita con hash; luego offline. Ver docs/E12-E13.md y experimentos/e13/minilm.py. Cuatro casos sintéticos; no reproducen cifras privadas.
 ## Diccionario adicional
 **NLI:** inferencia de lenguaje natural, relación entre premisa e hipótesis. **ONNX:** formato portable de modelos. **INT8 / FP32:** representación de 8 / 32 bits. **Argmax:** clase de mayor puntuación. **Umbral:** mínimo para aceptar una propuesta, no certeza calibrada. **RSS:** memoria residente del proceso. **TTFT:** tiempo hasta primer delta visible. **E2E:** latencia extremo a extremo.
-Decisión: no integrar MiniLM como autoridad. E14 explora abstención y activación selectiva. M1 abierto.
+Decisión: no integrar MiniLM como autoridad. Sigue pendiente estudiar abstención y activación selectiva. M1 abierto.
+
+
+---PAGE---
+# 13 · E014-A/B: adaptar una voz
+**¿Puede una voz diminuta aprender nuestro estilo e identidad, sin exigir una GPU potente al conversar?**
+Se adaptó LFM2.5-350M de LiquidAI (354.483.968 parámetros preentrenados), no se construyó desde cero. LoRA modifica 2.998.272 parámetros (0,846 % del tamaño de la base), rango 8, alpha 16, dropout 0,05, float32, AdamW, semilla 42. Ajuste en Colab gratuito T4; CPU local para inferencia.
+| Variable | A | B |
+|---|---:|---:|
+| Ejemplos train/val/test | 152/34/38 | 110/15/17 |
+| Épocas | 2 | 4 |
+| LR | 0,0001 | 0,00005 |
+| Tiempo de entrenamiento | 41,3 s | 78,9 s |
+| Pico GPU asignado | 4,514 GiB | 4,494 GiB |
+A aprende a predecir párrafos consecutivos de 23 documentos; B continúa A con instrucciones, identidad, evidencia, historial y replay. Ejemplos redactados y pares de textos se mantienen separados de la prueba reservada. No se distribuyen los datos originales ni los pesos privados.
+## Dos tipos de intervención
+El system prompt configura la entrada durante inferencia. LoRA modifica pesos de adaptación. B se compara con la base y A usando y omitiendo el mismo system prompt. No confundir una identidad escrita en contexto con una que el modelo conserva al retirar esa instrucción.
+## Selección y retención
+Se eligió la época 4 de B: pérdida conversacional de validación 1,8608 frente a 2,1752 de A; retención 3,4660 frente a 3,3476 (aumento 0,1184, inferior al límite experimental 0,15 nats). No certifica ausencia de olvido.
+
+---PAGE---
+# 14 · E014: qué medimos realmente
+| Variante | PPL conv. test | PPL retención |
+|---|---:|---:|
+| Base | 23,52 | 46,25 |
+| A | 13,30 | 21,63 |
+| B | 9,20 | 23,29 |
+17 ejemplos conversacionales, 503 tokens objetivo; retención, 38 pares y 2.402 tokens objetivo. B mejora predicción conversacional y pierde parte de la mejora anterior de A. Se generaron 111 respuestas comparativas; falta revisión humana ciega. B distinguió mejor su origen en algunos ejemplos con system prompt, pero también falló sin él y al escribir. Reducción de pérdida no implica identidad robusta ni mayor veracidad.
+## Exportación e inferencia
+Adaptador + base → fusión F16 → GGUF Q4_K_M. A y B ocupan ~219 MiB cada uno. CPU Colab, RSS aproximado 413 MiB. En Lenovo, A produjo 45–48 tok/s; B 37,6 y 33,8 tok/s con system prompt. Prompts distintos: no comparación de velocidad controlada. B repitió frases en un turno creativo. El SLM aún no está integrado con la memoria, recuperación, asociaciones y evidencia de La Hija.
+## Diccionario de entrenamiento
+**LoRA:** adapta matrices pequeñas en lugar de modificar toda la base. **Replay:** reintroduce ejemplos antiguos durante un ajuste para limitar olvido. **PPL:** perplejidad, exp(pérdida); menor es mejor al comparar la misma prueba. **Validación:** orienta decisiones de entrenamiento. **Prueba:** evalúa después de esas decisiones. **GGUF:** formato de pesos para inferencia. **Q4_K_M:** representación cuantizada de aproximadamente cuatro bits. **VRAM:** memoria de GPU; **RAM:** memoria del sistema.
+
+---PAGE---
+# 15 · E014: experimentar con tus datos
+## Laboratorio Colab público
+El cuaderno ejecutable está en experimentos/e014/La_Hija_E014_Colab.ipynb; documentación y enlace de apertura en docs/E014.md y README. Se distribuye un ejemplo sintético, no el corpus original.
+1. Selecciona una GPU en Colab si está disponible; no está garantizada en la modalidad gratuita.
+2. Lee las celdas y ejecuta primero el ejemplo. Después prepara tus propios ejemplos con una separación por fuente; comprueba longitud y duplicados. No subas textos sensibles o sin autorización.
+3. Entrena A, continúa B con replay, selecciona usando validación; mide prueba reservada y compara respuestas con/sin system prompt.
+4. Exporta GGUF opcionalmente. Descarga tu modelo para CPU y conserva adaptadores/checkpoints para poder reanudar. Los pesos en disco no equivalen a RAM disponible.
+5. Abre el modelo con llama.cpp, contexto 1024, dos hilos inicialmente; comprueba memoria antes y durante inferencia. Aumenta el contexto solo si hay recursos.
+## Frontera y licencia
+La distribución aporta código (GPL-3.0), documentación y un laboratorio sintético. La licencia LFM 1.0 de los pesos externos sigue siendo distinta: revisa los términos antes de publicar derivados.
+## Siguiente pregunta
+¿En qué consultas debe intervenir una voz pequeña? Probar el aporte marginal con recuperación y evidencias reales, comparación con controles sin voz, con voz congelada y con voz adaptada; medir utilidad, fidelidad, abstención, falsos respaldos, RAM y latencia. No activar B automáticamente ni cambiar un milestone por reducir la pérdida. M1 abierto.

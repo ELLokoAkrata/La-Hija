@@ -41,3 +41,4 @@ jobs:
           python -B experimentos/e11/demo.py --semillas memoria,lenguaje --metodos bm25,cooc,frecuencia,red,azar,forma --checkpoint "$pilot/con_memoria-s21.npz"
 
       - run: python -B experimentos/e13/test_minilm.py
+      - run: python -B experimentos/e014/test_notebook.py

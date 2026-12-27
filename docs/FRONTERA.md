@@ -22,3 +22,5 @@ La distribución es un checkout independiente, no una sincronización del labora
 Resultados experimentales pueden publicarse solo como agregados examinados y claramente identificados como no reproducibles con la demo sintética original; el público puede reproducir los procedimientos con sus propios datos.
 
 E06–E07 incorporan un único checkpoint **sintético** de E06-III para reproducir la transferencia, con SHA256 exacto exigido en auditoría. Los pesos privados siguen excluidos. Las respuestas de la visita son sintéticas y registradas, no conversaciones personales.
+
+E014-A/B: el Colab público contiene procedimiento, explicaciones y ejemplos sintéticos independientes. No utiliza ni distribuye corpus original, identificadores sensibles, prompts de sesión, notebooks ejecutados privados, logs, pesos base ni adaptadores privados. La licencia de código GPL-3.0 no se extiende a los pesos de LiquidAI; el usuario debe comprobar la licencia LFM 1.0 antes de redistribuir derivados. Si utiliza Colab con datos propios, el envío a ese servicio es una decisión informada del usuario.
