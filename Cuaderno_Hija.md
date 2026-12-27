@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.8
+## Cuaderno público de investigación · v0.9
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -180,3 +180,19 @@ Retención 12/12; reuso 2/12 → 11/12; variantes y paráfrasis nuevas 0/12. El 
 | Solo nuevo + memoria | 47 | 1 |
 | Replay + memoria | 49 | 1 |
 Replay+memoria: 18/18 retención, 9/9 variantes, 2/6 paráfrasis nuevas, 3 semillas. Regresión histórica: 45/63 y tres errores vs congelada+memoria 42/63 y 0. No promover automáticamente. Nube .645 s, RSS 38.66 MiB. **Replay:** reutilizar ejemplos anteriores. **Fine-tuning:** ajustar pesos. M1 abierto. Ver docs/E06-E07.md.
+
+---PAGE---
+# 10 · E11-A: Volver a la evidencia
+M1 continúa abierto. E08 estudió nodos locales simulados, E09 procedimientos de agentes y E10 operaciones deterministas con recibos. E10 se pausó tras 46/48 decisiones correctas en un banco sintético independiente, con una aceptación crítica y una aclaración omitida. Correcciones no revalidadas independientemente; estas etapas permanecen privadas.
+## Del dato a la relación
+La Hija ensaya vínculos entre conceptos, recupera citas y distingue qué queda sin respaldo. No se exige que la red asociativa supere BM25. En una sesión privada, ritual → virtual obtuvo 0,7692 de semejanza gráfica, con 8 y 6 fragmentos respectivos y 0 comunes. La ruta volvió a ritual; una hipótesis formal, no una prueba semántica. Sin SLM. No publicamos fuentes ni pesos privados.
+## Demo distribuible
+12 fragmentos inventados, dos corpus ficticios. Ocho controles sintéticos de funcionamiento y prueba opcional con checkpoint E01 sintético. Ritual → virtual: 0,7692 y cero citas conjuntas, seguida de reentrada; fuego → incienso tiene cita sintética. Se suministran candidatos explícitos. No es una prueba de descubrimiento espontáneo.
+| Concepto | Definición |
+|---|---|
+| Coocurrencia | Coincidencia en fragmentos; no causalidad. |
+| Umbral | Puntuación mínima para expandir una ruta. |
+| Ramificación | Número máximo de propuestas por término. |
+| Residuo | Ruta pendiente o cortada con motivo. |
+| Reentrada | Vuelta a un concepto anterior; se corta el ciclo. |
+Ejecutar python -B experimentos/e11/demo.py. Ver docs/E11.md. No se distribuye la Gramática original de SUB VELUM ni el piloto privado completo. No se entrenan pesos por defecto. Pendiente réplica Lenovo del port exacto y evaluación humana.

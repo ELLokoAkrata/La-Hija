@@ -1,0 +1,917 @@
+{
+  "schema": "e11-public-demo-v1",
+  "kind": "synthetic",
+  "corpus_sha256": "4895f91eeb15a08d408b391c5655bbb22d2d9fe46cc79a3208f512bdcdf214d9",
+  "checkpoint_sha256": null,
+  "count": 12,
+  "settings": {
+    "seeds": [
+      "ritual",
+      "fuego"
+    ],
+    "extra": [
+      "virtual",
+      "incienso"
+    ],
+    "sources": [
+      "a",
+      "b"
+    ],
+    "linaje": "a",
+    "profundidad": 2,
+    "ramas": 2,
+    "presupuesto": 16,
+    "citas": 2,
+    "azar": 21,
+    "umbrales": {
+      "bm25": 0.0,
+      "cooc": 0.08,
+      "frecuencia": 0.01,
+      "red": 0.5,
+      "azar": 0.5,
+      "forma": 0.6
+    }
+  },
+  "sources": [
+    {
+      "id": "a01",
+      "source": "a",
+      "text": "El fuego encendió el incienso de la mesa."
+    },
+    {
+      "id": "a02",
+      "source": "a",
+      "text": "El incienso acompañó el ritual del taller."
+    },
+    {
+      "id": "a03",
+      "source": "a",
+      "text": "El ritual se repite al cerrar el archivo."
+    },
+    {
+      "id": "a04",
+      "source": "a",
+      "text": "La memoria conserva el código de un taller imaginario."
+    },
+    {
+      "id": "a05",
+      "source": "a",
+      "text": "El código cambia la estructura; la libertad requiere límites."
+    },
+    {
+      "id": "a06",
+      "source": "a",
+      "text": "El fuego cambió la materia que estaba en el recipiente."
+    },
+    {
+      "id": "b01",
+      "source": "b",
+      "text": "El entorno virtual presenta una imagen de una plaza."
+    },
+    {
+      "id": "b02",
+      "source": "b",
+      "text": "El recorrido virtual guarda una huella en la memoria."
+    },
+    {
+      "id": "b03",
+      "source": "b",
+      "text": "El ritual ocurre en un cuarto sin ventanas."
+    },
+    {
+      "id": "b04",
+      "source": "b",
+      "text": "La libertad se discute mediante lenguaje y código."
+    },
+    {
+      "id": "b05",
+      "source": "b",
+      "text": "La transformación del lenguaje exige evidencia y cuidado."
+    },
+    {
+      "id": "b06",
+      "source": "b",
+      "text": "El incienso desapareció; la materia dejó una huella."
+    }
+  ],
+  "methods": [
+    {
+      "method": "bm25",
+      "edges": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -1.0723688,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            },
+            {
+              "id": "a03",
+              "source": "a",
+              "text": "El ritual se repite al cerrar el archivo.",
+              "bm25_cost": -1.0191691,
+              "sha256": "c490a0c3580023887a21b75681a54ea6b4d2dfd601d8a70d557f6c9169852fba"
+            }
+          ],
+          "reentry": false,
+          "key": "BM25-1"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -1.4647487,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            },
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -1.3325357,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "key": "BM25-2"
+        }
+      ],
+      "residues": [],
+      "queries": 2,
+      "steps": 2,
+      "elapsed_ms": 0.627
+    },
+    {
+      "method": "cooc",
+      "edges": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -1.0723688,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            },
+            {
+              "id": "a03",
+              "source": "a",
+              "text": "El ritual se repite al cerrar el archivo.",
+              "bm25_cost": -1.0191691,
+              "sha256": "c490a0c3580023887a21b75681a54ea6b4d2dfd601d8a70d557f6c9169852fba"
+            }
+          ],
+          "reentry": false,
+          "key": "COOC-1"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso"
+          ],
+          "score": 0.3333333,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -2.1447376,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 2
+          },
+          "key": "COOC-2"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -1.4647487,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            },
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -1.3325357,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "key": "COOC-3"
+        },
+        {
+          "path": [
+            "fuego",
+            "materia"
+          ],
+          "score": 0.5,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -2.6650713,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 2,
+            "despues": 2,
+            "compartidos": 1,
+            "nuevos": 1,
+            "perdidos": 1
+          },
+          "key": "COOC-4"
+        },
+        {
+          "path": [
+            "fuego",
+            "incienso"
+          ],
+          "score": 0.4082483,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -2.4839177,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 2,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 1
+          },
+          "key": "COOC-5"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "fuego"
+          ],
+          "score": 0.4082483,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -2.4839177,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 2,
+            "compartidos": 1,
+            "nuevos": 1,
+            "perdidos": 2
+          },
+          "key": "COOC-6"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "materia"
+          ],
+          "score": 0.4082483,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "b06",
+              "source": "b",
+              "text": "El incienso desapareció; la materia dejó una huella.",
+              "bm25_cost": -2.4839177,
+              "sha256": "c77eab2882dadd0ba3f4d8330e76cad2cd29b4e25e89eea719882138677874d1"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 2,
+            "compartidos": 1,
+            "nuevos": 1,
+            "perdidos": 2
+          },
+          "key": "COOC-7"
+        },
+        {
+          "path": [
+            "fuego",
+            "materia",
+            "fuego"
+          ],
+          "score": 0.5,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -2.6650713,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": true,
+          "psi": {
+            "antes": 2,
+            "despues": 2,
+            "compartidos": 1,
+            "nuevos": 1,
+            "perdidos": 1
+          },
+          "key": "COOC-8"
+        },
+        {
+          "path": [
+            "fuego",
+            "materia",
+            "incienso"
+          ],
+          "score": 0.4082483,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "b06",
+              "source": "b",
+              "text": "El incienso desapareció; la materia dejó una huella.",
+              "bm25_cost": -2.4839177,
+              "sha256": "c77eab2882dadd0ba3f4d8330e76cad2cd29b4e25e89eea719882138677874d1"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 2,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 1
+          },
+          "key": "COOC-9"
+        }
+      ],
+      "residues": [
+        {
+          "path": [
+            "ritual",
+            "incienso"
+          ],
+          "reason": "corte por ramificación",
+          "omitted": 1
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "fuego"
+          ],
+          "reason": "tope de profundidad"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "materia"
+          ],
+          "reason": "tope de profundidad"
+        },
+        {
+          "path": [
+            "fuego",
+            "materia",
+            "fuego"
+          ],
+          "reason": "reentrada al camino, detener ciclo"
+        },
+        {
+          "path": [
+            "fuego",
+            "materia",
+            "incienso"
+          ],
+          "reason": "tope de profundidad"
+        },
+        {
+          "path": [
+            "fuego",
+            "incienso"
+          ],
+          "reason": "repetición, no expandida"
+        }
+      ],
+      "queries": 9,
+      "steps": 11,
+      "elapsed_ms": 0.545
+    },
+    {
+      "method": "frecuencia",
+      "edges": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -1.0723688,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            },
+            {
+              "id": "a03",
+              "source": "a",
+              "text": "El ritual se repite al cerrar el archivo.",
+              "bm25_cost": -1.0191691,
+              "sha256": "c490a0c3580023887a21b75681a54ea6b4d2dfd601d8a70d557f6c9169852fba"
+            }
+          ],
+          "reentry": false,
+          "key": "FRECUENCIA-1"
+        },
+        {
+          "path": [
+            "ritual",
+            "codigo"
+          ],
+          "score": 0.25,
+          "status": "insuficiente",
+          "evidence": [],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 3,
+            "compartidos": 0,
+            "nuevos": 3,
+            "perdidos": 3
+          },
+          "key": "FRECUENCIA-2"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso"
+          ],
+          "score": 0.25,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -2.1447376,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 2
+          },
+          "key": "FRECUENCIA-3"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -1.4647487,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            },
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -1.3325357,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "key": "FRECUENCIA-4"
+        },
+        {
+          "path": [
+            "fuego",
+            "codigo"
+          ],
+          "score": 0.25,
+          "status": "insuficiente",
+          "evidence": [],
+          "reentry": false,
+          "psi": {
+            "antes": 2,
+            "despues": 3,
+            "compartidos": 0,
+            "nuevos": 3,
+            "perdidos": 2
+          },
+          "key": "FRECUENCIA-5"
+        },
+        {
+          "path": [
+            "fuego",
+            "incienso"
+          ],
+          "score": 0.25,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -2.4839177,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            }
+          ],
+          "reentry": false,
+          "psi": {
+            "antes": 2,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 1
+          },
+          "key": "FRECUENCIA-6"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "codigo"
+          ],
+          "score": 0.25,
+          "status": "insuficiente",
+          "evidence": [],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 3,
+            "compartidos": 0,
+            "nuevos": 3,
+            "perdidos": 3
+          },
+          "key": "FRECUENCIA-7"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "ritual"
+          ],
+          "score": 0.25,
+          "status": "coaparición sin evaluar",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -2.1447376,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            }
+          ],
+          "reentry": true,
+          "psi": {
+            "antes": 3,
+            "despues": 3,
+            "compartidos": 1,
+            "nuevos": 2,
+            "perdidos": 2
+          },
+          "key": "FRECUENCIA-8"
+        }
+      ],
+      "residues": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "reason": "corte por ramificación",
+          "omitted": 11
+        },
+        {
+          "path": [
+            "ritual",
+            "codigo"
+          ],
+          "reason": "sin fragmento conjunto"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "reason": "corte por ramificación",
+          "omitted": 11
+        },
+        {
+          "path": [
+            "fuego",
+            "codigo"
+          ],
+          "reason": "sin fragmento conjunto"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso"
+          ],
+          "reason": "corte por ramificación",
+          "omitted": 11
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "codigo"
+          ],
+          "reason": "sin fragmento conjunto"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "codigo"
+          ],
+          "reason": "tope de profundidad"
+        },
+        {
+          "path": [
+            "ritual",
+            "incienso",
+            "ritual"
+          ],
+          "reason": "reentrada al camino, detener ciclo"
+        },
+        {
+          "path": [
+            "fuego",
+            "incienso"
+          ],
+          "reason": "repetición, no expandida"
+        }
+      ],
+      "queries": 8,
+      "steps": 9,
+      "elapsed_ms": 0.412
+    },
+    {
+      "method": "azar",
+      "edges": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -1.0723688,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            },
+            {
+              "id": "a03",
+              "source": "a",
+              "text": "El ritual se repite al cerrar el archivo.",
+              "bm25_cost": -1.0191691,
+              "sha256": "c490a0c3580023887a21b75681a54ea6b4d2dfd601d8a70d557f6c9169852fba"
+            }
+          ],
+          "reentry": false,
+          "key": "AZAR-1"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -1.4647487,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            },
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -1.3325357,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "key": "AZAR-2"
+        }
+      ],
+      "residues": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "reason": "fuera de las 24 entradas E01"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "reason": "fuera de las 24 entradas E01"
+        }
+      ],
+      "queries": 2,
+      "steps": 2,
+      "elapsed_ms": 0.359
+    },
+    {
+      "method": "forma",
+      "edges": [
+        {
+          "path": [
+            "ritual"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a02",
+              "source": "a",
+              "text": "El incienso acompañó el ritual del taller.",
+              "bm25_cost": -1.0723688,
+              "sha256": "981b90759cbbd94d4c4aabea3e266131978a8d49f6f499001afdc65a60fe6d53"
+            },
+            {
+              "id": "a03",
+              "source": "a",
+              "text": "El ritual se repite al cerrar el archivo.",
+              "bm25_cost": -1.0191691,
+              "sha256": "c490a0c3580023887a21b75681a54ea6b4d2dfd601d8a70d557f6c9169852fba"
+            }
+          ],
+          "reentry": false,
+          "key": "FORMA-1"
+        },
+        {
+          "path": [
+            "ritual",
+            "virtual"
+          ],
+          "score": 0.7692308,
+          "status": "insuficiente",
+          "evidence": [],
+          "reentry": false,
+          "psi": {
+            "antes": 3,
+            "despues": 2,
+            "compartidos": 0,
+            "nuevos": 2,
+            "perdidos": 3
+          },
+          "key": "FORMA-2"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "score": null,
+          "status": "coincidencia",
+          "evidence": [
+            {
+              "id": "a01",
+              "source": "a",
+              "text": "El fuego encendió el incienso de la mesa.",
+              "bm25_cost": -1.4647487,
+              "sha256": "a1008db95c36f2b5d0bc2f6d7bdc934a60e8204370e34aa2dd891056ca375a3b"
+            },
+            {
+              "id": "a06",
+              "source": "a",
+              "text": "El fuego cambió la materia que estaba en el recipiente.",
+              "bm25_cost": -1.3325357,
+              "sha256": "d4aa60043768f62aff9ed48ba8a5c056d07179269f3cbe7560f8d2755ef9036a"
+            }
+          ],
+          "reentry": false,
+          "key": "FORMA-3"
+        },
+        {
+          "path": [
+            "ritual",
+            "virtual",
+            "ritual"
+          ],
+          "score": 0.7692308,
+          "status": "insuficiente",
+          "evidence": [],
+          "reentry": true,
+          "psi": {
+            "antes": 2,
+            "despues": 3,
+            "compartidos": 0,
+            "nuevos": 3,
+            "perdidos": 2
+          },
+          "key": "FORMA-4"
+        }
+      ],
+      "residues": [
+        {
+          "path": [
+            "ritual",
+            "virtual"
+          ],
+          "reason": "sin fragmento conjunto"
+        },
+        {
+          "path": [
+            "fuego"
+          ],
+          "reason": "sin propuestas sobre el umbral"
+        },
+        {
+          "path": [
+            "ritual",
+            "virtual",
+            "ritual"
+          ],
+          "reason": "sin fragmento conjunto"
+        },
+        {
+          "path": [
+            "ritual",
+            "virtual",
+            "ritual"
+          ],
+          "reason": "reentrada al camino, detener ciclo"
+        }
+      ],
+      "queries": 4,
+      "steps": 5,
+      "elapsed_ms": 1.059
+    }
+  ],
+  "resources": {
+    "elapsed_ms": 4.959,
+    "min_available_bytes": 9830735872,
+    "peak_rss_bytes": 17707008,
+    "slm_calls": 0,
+    "slm_tokens": 0
+  }
+}

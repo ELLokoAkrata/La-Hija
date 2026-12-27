@@ -1,0 +1,14 @@
+[
+  {"id":"a01","source":"a","text":"El fuego encendió el incienso de la mesa."},
+  {"id":"a02","source":"a","text":"El incienso acompañó el ritual del taller."},
+  {"id":"a03","source":"a","text":"El ritual se repite al cerrar el archivo."},
+  {"id":"a04","source":"a","text":"La memoria conserva el código de un taller imaginario."},
+  {"id":"a05","source":"a","text":"El código cambia la estructura; la libertad requiere límites."},
+  {"id":"a06","source":"a","text":"El fuego cambió la materia que estaba en el recipiente."},
+  {"id":"b01","source":"b","text":"El entorno virtual presenta una imagen de una plaza."},
+  {"id":"b02","source":"b","text":"El recorrido virtual guarda una huella en la memoria."},
+  {"id":"b03","source":"b","text":"El ritual ocurre en un cuarto sin ventanas."},
+  {"id":"b04","source":"b","text":"La libertad se discute mediante lenguaje y código."},
+  {"id":"b05","source":"b","text":"La transformación del lenguaje exige evidencia y cuidado."},
+  {"id":"b06","source":"b","text":"El incienso desapareció; la materia dejó una huella."}
+]

@@ -9,11 +9,11 @@
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
-La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. Convertimos la limitación material en ingeniería: qué aprende un sistema pequeño, qué recuerda, qué decide y cuánto le cuesta hacerlo. Si el código quiere más manos, que vengan.
+La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. ¿Qué aprende, recuerda y decide una máquina pobre? Si el código quiere más manos, que vengan.
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
-**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Hoy se pueden ejecutar E01–E07 como experimentos separados con datos sintéticos y un prototipo de chat E04 con SLM opcional. No hay chat integrado con E06–E07, importador ni herramientas autónomas.
+**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Hoy se pueden ejecutar E01–E07 y una demo sintética de E11-A como experimentos separados, más un prototipo de chat E04 con SLM opcional. E08–E10 se mantienen como investigación privada, E10 pausado. No hay chat integrado con E06–E07, importador ni herramientas autónomas.
 
 Estamos construyendo un sistema experimental de IA híbrida. La IA no se limita a un chatbot, un LLM o una AGI. Primera MLP asociativa: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
 
@@ -33,7 +33,7 @@ Estudiantes, autodidactas, investigadores y creadores con recursos modestos que 
                   ↓
     SLM local (prototipo E04)
 
-La integración mostrada es el próximo trabajo, no una funcionalidad disponible.
+Arquitectura objetivo; aún no integrada.
 
 | Etapa | Componente |
 |---|---|
@@ -44,6 +44,7 @@ La integración mostrada es el próximo trabajo, no una funcionalidad disponible
 | E05 | Recuperación frente a asociaciones |
 | E06 | Clasificar ruta y campo de consulta |
 | E07 | Memoria incremental y ajuste con replay |
+| E11-A | Explorador de relaciones; demo sintética, no runtime integrado |
 
 **M1 abierto:** validar utilidad/latencia/RAM. E = etapa experimental; M = milestone con criterio de aceptación. M2 activación selectiva, M3 voz especializada, M4 entregable y herramientas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
 
@@ -65,11 +66,19 @@ E05 BM25+etiquetas .96 recall@2 vs MLP .92; recibos 4/6 vs MLP 3/6. [E05](docs/E
 E06-I/II reglas y redes empatan; III la MLP mejora variantes morfológicas, no paráfrasis semánticas nuevas. E07 memoria guardada 34/60 vs 24/60 base; E07-II replay+memoria 49/54 vs 38/54 memoria, pero tres errores en regresión histórica que impiden promover el nuevo modelo. [E06–E07: resultados, límites y comandos](docs/E06-E07.md).
 
 [Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md).
-E01 demo de 180 filas verifica funcionamiento, no reproduce métricas privadas. E06–E07 incluyen bancos y checkpoint sintéticos.
+E01–E07 incluyen controles sintéticos, no reproducen métricas privadas.
+
+## E11-A // La máquina vuelve a sus datos
+
+E10 (recibos) queda pausado; exploramos rutas entre conceptos y corpus. [Motivo del giro, límites y demo](docs/E11.md) · [HTML sintético](examples/e11-demo.html).
+
+```bash
+python -B experimentos/e11/demo.py
+```
 
 ## 06 // Requisitos y ejecución
 
-**Necesario:** Python 3.11+ (probado 3.11 y 3.12), pip, CPU, SQLite con FTS5, NumPy y psutil según requirements.txt. Windows o Linux; macOS no verificado. 0.75 GiB de RAM disponible para los experimentos ligeros, no RAM total; el guardián puede interrumpirlos. GPU, API de pago y Ollama no son necesarios para el laboratorio.
+**Necesario:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy y psutil. Windows/Linux; macOS no verificado. RAM disponible mínima 0.75 GiB (no RAM total). Sin GPU, API de pago ni Ollama para el laboratorio.
 
 ```bash
 git clone https://github.com/ELLokoAkrata/La-Hija.git
@@ -99,7 +108,7 @@ python -B experimentos/e06-e07/reproducir.py --smoke
 python -B experimentos/e06-e07/reproducir.py
 ```
 
-Smoke comprueba funcionamiento; ejecución completa repite el banco. Registros JSONL, CSV, Markdown y checkpoints en runs/. [Comandos individuales, datos propios y replay](docs/E06-E07.md). E07 reproduce la respuesta registrada del visitante sin API; no hace una consulta nueva.
+Smoke comprueba funcionamiento; la ejecución completa repite el banco. Resultados en runs/. [Comandos y replay](docs/E06-E07.md). E07 reproduce la respuesta registrada, sin API.
 
 **Opcional, solo para voz E04:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
 

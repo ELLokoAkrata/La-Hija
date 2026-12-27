@@ -32,3 +32,10 @@ jobs:
           python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz" --selftest
           python -B etapa5.py --checkpoint "$pilot/con_memoria-s21.npz"
       - run: python -B experimentos/e06-e07/reproducir.py --smoke
+      - run: python -B experimentos/e11/test_demo.py
+      - name: E11 demo con checkpoint sintético
+        shell: bash
+        run: |
+          set -eu
+          pilot=$(find runs -maxdepth 1 -type d -name 'piloto-*' | head -n 1)
+          python -B experimentos/e11/demo.py --semillas memoria,lenguaje --metodos bm25,cooc,frecuencia,red,azar,forma --checkpoint "$pilot/con_memoria-s21.npz"

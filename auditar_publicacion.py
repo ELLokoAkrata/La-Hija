@@ -59,6 +59,12 @@ experimentos/e06-e07/validacion_propuestas.json
 experimentos/e06-e07/reproducir.py
 experimentos/e06-e07/REPRODUCIR.bat
 docs/E06-E07.md
+docs/E11.md
+experimentos/e11/demo.py
+experimentos/e11/corpus.json
+experimentos/e11/test_demo.py
+examples/e11-demo.html
+examples/e11-demo.json
 """.split())
 BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
 PATTERNS = {

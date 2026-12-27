@@ -12,3 +12,6 @@ Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y sel
 26/12/2026: E05-R/A reales, 30 consultas y 24 llamadas. Banco sintético, resultados agregados y procedimiento portable; pesos y etiquetas privados excluidos. BM25+etiquetas iguala recuperación anterior; MLP no mejora. E06 propuesta; M1 abierto. Cuaderno público v0.7 y docs/E05.md.
 
 26 dic. 2026: E06–E07 publicables como laboratorios sintéticos. E06-I/II no mejora clasificador; E06-III utilidad morfológica parcial. E07 visita registrada y memoria, E07-II ajuste con replay mejora nueva prueba, pero aumenta errores históricos: mantener sombra. Código y datos reproducibles, checkpoint sintético con hash y lista positiva. No integrar ni publicar datos privados. M1 abierto.
+
+## E11-A · candidato público
+No mezclar con el laboratorio privado ni promover E10. Demo en experimentos/e11; resultados sintéticos en examples/e11-demo.*; límites y giro en docs/E11.md. Se probaron 8 controles y el uso opcional de checkpoint sintético en nube. Verificar en Lenovo antes de proclamar rendimiento local. Publicación requiere auditoría y revisión explícita.
