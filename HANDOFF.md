@@ -15,3 +15,5 @@ Etapa IV: primeras nueve respuestas reales con SLM congelado, asociaciones y sel
 
 ## E11-A · candidato público
 No mezclar con el laboratorio privado ni promover E10. Demo en experimentos/e11; resultados sintéticos en examples/e11-demo.*; límites y giro en docs/E11.md. Se probaron 8 controles y el uso opcional de checkpoint sintético en nube. Verificar en Lenovo antes de proclamar rendimiento local. Publicación requiere auditoría y revisión explícita.
+
+27/12/2026 · E12–E13: publicación autorizada de agregados y herramienta NLI opcional con cuatro casos sintéticos nuevos. Inferencia FP32 e INT8 en CPU nube comprobada; no se incluyen bancos privados, pesos, ni scripts completos de experimentos anteriores. E13-V: 10 tarjetas evaluadas; MiniLM 5/10, regla 3/10; dos falsos respaldos, uno con puntuación 87,4 %. No integrar. E14 propuesta; M1 abierto.

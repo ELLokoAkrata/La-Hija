@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.9
+## Cuaderno público de investigación · v0.10
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -196,3 +196,30 @@ La Hija ensaya vínculos entre conceptos, recupera citas y distingue qué queda 
 | Residuo | Ruta pendiente o cortada con motivo. |
 | Reentrada | Vuelta a un concepto anterior; se corta el ciclo. |
 Ejecutar python -B experimentos/e11/demo.py. Ver docs/E11.md. No se distribuye la Gramática original de SUB VELUM ni el piloto privado completo. No se entrenan pesos por defecto. Pendiente réplica Lenovo del port exacto y evaluación humana.
+
+---PAGE---
+# 11 · E12–E13: Interpretar no es certificar
+Un recuperador local encuentra fragmentos; no garantiza que su contenido sustente una afirmación. Probamos LFM2.5 1.2B Q4_0 como verificador. En 24 casos sintéticos de prueba la voz base acertó 0, con 24 salidas inválidas; la regla literal acertó 10. Un segundo banco de 20 casos evaluó un contrato de letras: 20 salidas válidas, seis correctas y ocho falsos respaldos. Aprender a producir una etiqueta no equivale a mejorar su interpretación.
+## Un especialista en relaciones textuales
+MiniLMv2 multilingüe L6, ajustado para inferencia textual, no genera lenguaje. Recibe premisa e hipótesis y devuelve respaldo, neutralidad o contradicción. Una regla externa puede detectar conflicto entre fuentes.
+| Método | Aciertos / 44 | Falsos respaldos |
+|---|---:|---:|
+| Regla literal | 18 | 0 |
+| MiniLM INT8 | 14 | 9 |
+| MiniLM FP32 | 26 | 11 |
+| FP32 umbral 0,8 | 23 | 9 |
+En 100 casos XNLI español, ajenos al corpus propio, FP32 obtuvo 76/100, siete falsos respaldos. Con umbral 0,8, 75/100 y uno falso. El banco propio reutiliza casos; generalización no demostrada.
+---PAGE---
+# 12 · E13-V: La lectura humana
+Diez tarjetas del corpus autorizado, 13 fragmentos y revisión ciega de un lector. No se publican textos, notas ni etiquetas completas: solo agregados.
+| Método | Acuerdo / 10 | Falsos respaldos |
+|---|---:|---:|
+| Regla literal | 3 | 0 |
+| MiniLM FP32 | 5 | 2 |
+| FP32 umbral 0,8 | 4 | 1 |
+Un falso respaldo tuvo puntuación 87,4 %. El banco pequeño, de selección deliberada y un único lector, aporta diagnóstico, no una tasa de producción.
+## Probar en CPU
+MiniLM FP32: 408 MiB de pesos, RSS aproximado 767 MiB y 5,78 ms mediana por tarjeta E13-V nube. INT8: 102 MiB de pesos, RSS 459 MiB en E13-III con pérdida de precisión observada. Guardia inicial 2 GiB libres en interfaz pública y 0,75 durante inferencia. Sin Ollama, GPU ni API. Descarga explícita con hash; luego offline. Ver docs/E12-E13.md y experimentos/e13/minilm.py. Cuatro casos sintéticos; no reproducen cifras privadas.
+## Diccionario adicional
+**NLI:** inferencia de lenguaje natural, relación entre premisa e hipótesis. **ONNX:** formato portable de modelos. **INT8 / FP32:** representación de 8 / 32 bits. **Argmax:** clase de mayor puntuación. **Umbral:** mínimo para aceptar una propuesta, no certeza calibrada. **RSS:** memoria residente del proceso. **TTFT:** tiempo hasta primer delta visible. **E2E:** latencia extremo a extremo.
+Decisión: no integrar MiniLM como autoridad. E14 explora abstención y activación selectiva. M1 abierto.

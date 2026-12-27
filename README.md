@@ -13,11 +13,11 @@ La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
-**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Hoy se pueden ejecutar E01–E07 y una demo sintética de E11-A como experimentos separados, más un prototipo de chat E04 con SLM opcional. E08–E10 se mantienen como investigación privada, E10 pausado. No hay chat integrado con E06–E07, importador ni herramientas autónomas.
+**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** Experimentos ejecutables E01–E07, demo E11-A y prueba opcional E13. E04 es chat SLM aislado. E08–E10 privados; E10 pausado.
 
 Estamos construyendo un sistema experimental de IA híbrida. La IA no se limita a un chatbot, un LLM o una AGI. Primera MLP asociativa: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
 
-¿Por qué movilizar un modelo generalista enorme para resolver un problema delimitado? ¿Qué podemos aprender de otro modelo sin depender de él cada vez? **Objetivo Edge AI local-first:** núcleo sin Internet; nube opcional. Cooperación LAN/Wi-Fi (mesh) aún futura. Activar solo componentes que aporten valor.
+¿Por qué movilizar un modelo enorme para un problema delimitado? **Edge AI local-first:** núcleo sin Internet; nube opcional. Cooperación LAN/Wi-Fi futura. Activar solo componentes útiles.
 
 ## 02 // ¿Para quién?
 
@@ -33,8 +33,6 @@ Estudiantes, autodidactas, investigadores y creadores con recursos modestos que 
                   ↓
     SLM local (prototipo E04)
 
-Arquitectura objetivo; aún no integrada.
-
 | Etapa | Componente |
 |---|---|
 | E01 | MLP asociativa |
@@ -44,9 +42,10 @@ Arquitectura objetivo; aún no integrada.
 | E05 | Recuperación frente a asociaciones |
 | E06 | Clasificar ruta y campo de consulta |
 | E07 | Memoria incremental y ajuste con replay |
-| E11-A | Explorador de relaciones; demo sintética, no runtime integrado |
+| E11-A | Explorador de relaciones; demo sintética |
+| E12–E13 | Diagnóstico semántico; MiniLM opcional aislado |
 
-**M1 abierto:** validar utilidad/latencia/RAM. E = etapa experimental; M = milestone con criterio de aceptación. M2 activación selectiva, M3 voz especializada, M4 entregable y herramientas, M5 escala. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
+**M1 abierto:** utilidad/latencia/RAM. E = experimento; M = milestone con criterio de aceptación. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
 
 ## 04 // ¿Qué queremos medir?
 
@@ -60,10 +59,9 @@ Simulación no prueba comprensión ni conciencia.
 
 ## 05 // Evidencia hasta ahora
 
-E01 F1 .437 frecuencia, .474 sin memoria, .485 con memoria (datos privados). E02 mundo simulado 81.1% con recibo vs 50.1% sin él. E03 recompensa .628 → .376 → .609. E04 9 respuestas reales LFM, sin superioridad sobre recuperación.
-E05 BM25+etiquetas .96 recall@2 vs MLP .92; recibos 4/6 vs MLP 3/6. [E05](docs/E05.md).
+E01 F1 .437 frecuencia vs .485 con memoria (privado). E04 LFM: no superior a recuperación. E05 BM25+etiquetas .96 recall@2 vs MLP .92. [E05](docs/E05.md).
 
-E06-I/II reglas y redes empatan; III la MLP mejora variantes morfológicas, no paráfrasis semánticas nuevas. E07 memoria guardada 34/60 vs 24/60 base; E07-II replay+memoria 49/54 vs 38/54 memoria, pero tres errores en regresión histórica que impiden promover el nuevo modelo. [E06–E07: resultados, límites y comandos](docs/E06-E07.md).
+E06 reglas y redes empatan salvo mejora morfológica parcial. E07 memoria ayuda; replay presenta regresiones, no se promueve. [E06–E07](docs/E06-E07.md).
 
 [Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md).
 E01–E07 incluyen controles sintéticos, no reproducen métricas privadas.
@@ -75,6 +73,17 @@ E10 (recibos) queda pausado; exploramos rutas entre conceptos y corpus. [Motivo 
 ```bash
 python -B experimentos/e11/demo.py
 ```
+
+## E12–E13 // Interpretar no es certificar
+LFM: 6/20 aciertos, ocho falsos respaldos tras reparar formato. MiniLM NLI: 5/10 frente a 3/10 de regla literal en lectura humana; dos falsos respaldos. No se integra al runtime. [Resultados y guía](docs/E12-E13.md).
+
+Prueba opcional para personas o agentes (CPU, 2 GiB libres, sin Ollama):
+```bash
+python -m pip install -r experimentos/e13/requirements.txt
+python -B experimentos/e13/minilm.py --download
+python -B experimentos/e13/minilm.py --input experimentos/e13/demo.json
+```
+Descarga verificada; luego offline. Admite INT8, pares de textos y JSON.
 
 ## 06 // Requisitos y ejecución
 
@@ -108,7 +117,7 @@ python -B experimentos/e06-e07/reproducir.py --smoke
 python -B experimentos/e06-e07/reproducir.py
 ```
 
-Smoke comprueba funcionamiento; la ejecución completa repite el banco. Resultados en runs/. [Comandos y replay](docs/E06-E07.md). E07 reproduce la respuesta registrada, sin API.
+[Comandos y replay sin API](docs/E06-E07.md).
 
 **Opcional, solo para voz E04:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
 
@@ -118,7 +127,7 @@ ollama pull LiquidAI/lfm2.5-1.2b-instruct:q4_0
 python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --demo --retrieval
 ```
 
-Quita `--demo --retrieval` para chat E04 interactivo. `--port 11437` si 11436 está ocupado. Umbral inicial 1.85 GiB libre, guardia 0.60 GiB. Peso en disco ≠ RAM operativa. Sin descarga o API remota automática.
+Quita `--demo --retrieval` para chat; puerto alternativo `--port 11437`. Guardia E04: 1.85 GiB inicial, 0.60 durante. Peso en disco ≠ RAM.
 
 ## 07 // Implicaciones y colaboración
 

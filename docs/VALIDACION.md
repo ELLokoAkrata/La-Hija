@@ -19,3 +19,5 @@ E05-R/A: resultados y límites en [E05.md](E05.md), fixture sintético y código
 Revisión E05 en Linux (NumPy 2.3.5, SQLite 3.55.0): 180 filas demo y checkpoint aleatorio de autoprueba, no entrenado; selftest y 30×7 recuperaciones completadas, hashes intactos. Mock del servidor para 24 invocaciones y paridad de contexto B/C/D verificado; no inferencia LFM ni nueva medición de calidad.
 
 E06–E07: python -B experimentos/e06-e07/reproducir.py --smoke y ejecución completa sin APIs ni voz. Ver docs/E06-E07.md. Control de regresiones, resultados sintéticos y diferencias de hardware. El replay no reemite la consulta externa.
+
+E12–E13: agregados exploratorios con datos y evaluación privada. Interfaz pública E13 probada con cuatro casos sintéticos, FP32 e INT8 CPU Linux, hashes verificados; CI no descarga modelos. Ver docs/E12-E13.md. No equivale a validar el runtime ni reproducir el banco privado.
