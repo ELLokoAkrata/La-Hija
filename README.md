@@ -6,6 +6,8 @@
 
 `EDGE AI / LOCAL-FIRST` · `LAB REPRODUCIBLE` · `M1 ABIERTO`
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb)
+
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
@@ -21,7 +23,7 @@ IA híbrida experimental, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 
 
 ## 02 // ¿Para quién?
 
-Para estudiantes, autodidactas, investigadores y creadores con máquinas modestas y **sus propios datos**.
+Estudiantes, autodidactas, investigadores y creadores con máquinas modestas y **sus propios datos**.
 
 ## 03 // Arquitectura objetivo (aún no integrada)
 
@@ -90,9 +92,9 @@ Descarga verificada; luego offline. Admite INT8 y pares JSON.
 
 A/B: LFM2.5-350M preentrenado + LoRA; B PPL test 9,20 vs A 13,30, con regresión parcial de retención (21,63 → 23,29). B GGUF Q4_K_M ~219 MiB, 33–38 tok/s observados en Lenovo, identidad dependiente del prompt y escritura repetitiva. No integrar aún.
 
-[Entrena en Colab con tus datos](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) · [Resultados y guía](docs/E014.md). GPU para entrenar; voz CPU; sin pesos privados.
+[Resultados y guía](docs/E014.md). GPU al entrenar; CPU al ejecutar.
 
-**Windows x64:** exporta GGUF, activa CREAR_KIT_WINDOWS (08.1), descarga y extrae el ZIP. Abre INICIAR-LA-HIJA.bat con Python 3.11+. [Kit y requisitos](experimentos/e014/kit_windows/LEEME.md). Chat offline sin Ollama; kit probado en Lenovo.
+**Windows x64:** exporta GGUF, activa CREAR_KIT_WINDOWS (08.1), descarga y extrae el ZIP. Abre INICIAR-LA-HIJA.bat con Python 3.11+. [Kit y requisitos](experimentos/e014/kit_windows/LEEME.md). Chat offline; kit probado en Lenovo.
 
 ## 06 // Requisitos y ejecución
 
