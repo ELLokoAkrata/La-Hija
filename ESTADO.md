@@ -6,3 +6,5 @@ E11-A: candidato público de exploración de relaciones con 12 fragmentos sinté
 E12–E13: diagnóstico de verificación semántica. LFM 6/20 tras reparar formato; MiniLM FP32 5/10 en lectura humana, regla 3/10, dos falsos respaldos. No promover. Guía y demo NLI sintética opcional; métricas privadas no reproducibles con la demo. M1 abierto. Ver docs/E12-E13.md.
 
 E014-A/B: LFM2.5-350M + LoRA (~3 millones de parámetros entrenables). B mejora PPL conversacional frente a A (13,30→9,20) y regresa parcialmente en retención (21,63→23,29). GGUF ~219 MiB; Lenovo 33–38 tok/s con system prompt; identidad/creatividad aún frágiles. No integrar por esta sola evidencia. Colab didáctico sintético, sin corpus ni pesos privados. Siguiente: evaluar recuperación con voz B controlada y abstención. Ver docs/E014.md. M1 abierto.
+
+Kit E014 Windows x64: Colab empaqueta un GGUF y scripts CPU offline con llama.cpp oficial verificado; Python 3.11+, guardia RAM 1,85/0,60 GiB. Siete controles de fixtures en Linux y empaquetado con GGUF simulado. Lenovo: B real 44,2 tok/s, tres BAT completan. No se repitió el notebook íntegro en GPU. Ver docs/E014.md.

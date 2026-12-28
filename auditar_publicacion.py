@@ -69,6 +69,13 @@ docs/E12-E13.md
 docs/E014.md
 experimentos/e014/La_Hija_E014_Colab.ipynb
 experimentos/e014/test_notebook.py
+experimentos/e014/test_kit_windows.py
+experimentos/e014/kit_windows/INICIAR-LA-HIJA.bat
+experimentos/e014/kit_windows/LEEME.md
+experimentos/e014/kit_windows/LICENSE-LLAMA-CPP.txt
+experimentos/e014/kit_windows/PREPARAR-RUNTIME.bat
+experimentos/e014/kit_windows/PROBAR-SIN-IDENTIDAD.bat
+experimentos/e014/kit_windows/hija_local.py
 experimentos/e13/minilm.py
 experimentos/e13/requirements.txt
 experimentos/e13/demo.json

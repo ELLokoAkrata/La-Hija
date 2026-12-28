@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.11
+## Cuaderno público de investigación · v0.12
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -263,7 +263,10 @@ El cuaderno ejecutable está en experimentos/e014/La_Hija_E014_Colab.ipynb; docu
 2. Lee las celdas y ejecuta primero el ejemplo. Después prepara tus propios ejemplos con una separación por fuente; comprueba longitud y duplicados. No subas textos sensibles o sin autorización.
 3. Entrena A, continúa B con replay, selecciona usando validación; mide prueba reservada y compara respuestas con/sin system prompt.
 4. Exporta GGUF opcionalmente. Descarga tu modelo para CPU y conserva adaptadores/checkpoints para poder reanudar. Los pesos en disco no equivalen a RAM disponible.
-5. Abre el modelo con llama.cpp, contexto 1024, dos hilos inicialmente; comprueba memoria antes y durante inferencia. Aumenta el contexto solo si hay recursos.
+5. Windows x64: activa CREAR_KIT_WINDOWS en 08.1 tras exportar GGUF. Descarga el ZIP de Colab, descomprímelo en una carpeta privada y abre INICIAR-LA-HIJA.bat. Python 3.11+ requerido; chat offline, sin Ollama.
+## El kit local
+Paquete de un GGUF, system, licencias, scripts y runtime llama.cpp oficial con hash. Conserva checkpoints por separado. PROBAR-SIN-IDENTIDAD.bat carga los mismos pesos sin system. Contexto 1024, dos hilos; guardia RAM 1,85 GiB al inicio, 0,60 durante. Si falta memoria, detiene solo su modelo. PREPARAR-RUNTIME.bat permite descargar y verificar el runtime por separado.
+Seis controles del notebook, siete del kit; ZIP oficial verificado, empaquetado Linux con GGUF ficticio. Lenovo: B real 44,2 tok/s y salida 0 con 2,05 GiB libres. Tres BAT completados; los dos de chat cargaron y salieron sin generar. No se repitió todo el cuaderno en GPU.
 ## Frontera y licencia
 La distribución aporta código (GPL-3.0), documentación y un laboratorio sintético. La licencia LFM 1.0 de los pesos externos sigue siendo distinta: revisa los términos antes de publicar derivados.
 ## Siguiente pregunta

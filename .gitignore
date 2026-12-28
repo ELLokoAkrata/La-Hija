@@ -36,3 +36,10 @@ resultado-demo.json
 # E014: plantillas generadas, cuadernos ejecutados y resultados privados
 ejemplo-e014.jsonl
 .ipynb_checkpoints/
+
+# Runtime/kit local de E014 (nunca subir binarios ni identidad derivada)
+experimentos/e014/kit_windows/runtime/
+experimentos/e014/kit_windows/llama-*.zip
+experimentos/e014/kit_windows/HIJA-SYSTEM.txt
+experimentos/e014/kit_windows/SHA256-modelo.json
+*-kit-Windows-x64.zip
