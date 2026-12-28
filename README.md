@@ -13,15 +13,15 @@ La Hija nace de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
-**La Hija todavía no es un Runtime integrado ni un agente autónomo. M1 sigue abierto.** E01–E07, demo E11-A, prueba NLI E13 y laboratorio LoRA E014. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
+**M1 abierto: sin Runtime integrado ni agente autónomo.** E01–E07, demo E11-A, NLI E13 y LoRA E014. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
 
-Sistema experimental de IA híbrida, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); predice asociaciones, no texto.
+IA híbrida experimental, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); asociaciones, no texto.
 
-**Edge AI local-first:** sin Internet en el núcleo, nube opcional y futura cooperación LAN/Wi-Fi. Activar solo componentes útiles.
+**Edge AI local-first:** núcleo offline, nube opcional y futura cooperación LAN/Wi-Fi. Activación selectiva.
 
 ## 02 // ¿Para quién?
 
-Estudiantes, autodidactas, investigadores y creadores con máquinas modestas y **sus propios datos**.
+Para estudiantes, autodidactas, investigadores y creadores con máquinas modestas y **sus propios datos**.
 
 ## 03 // Arquitectura objetivo (aún no integrada)
 
@@ -69,14 +69,14 @@ E01–E07: controles sintéticos, no métricas privadas.
 
 ## E11-A // La máquina vuelve a sus datos
 
-E10 (recibos) queda pausado; exploramos rutas entre conceptos y corpus. [Motivo del giro, límites y demo](docs/E11.md) · [HTML sintético](examples/e11-demo.html).
+E10 (recibos) pausado; exploración de conceptos y corpus. [Motivo del giro, límites y demo](docs/E11.md) · [HTML sintético](examples/e11-demo.html).
 
 ```bash
 python -B experimentos/e11/demo.py
 ```
 
 ## E12–E13 // Interpretar no es certificar
-LFM: 6/20 aciertos, ocho falsos respaldos tras reparar formato. MiniLM NLI: 5/10 frente a 3/10 de regla literal en lectura humana; dos falsos respaldos. No se integra al runtime. [Resultados y guía](docs/E12-E13.md).
+LFM: 6/20 aciertos, 8 falsos respaldos tras reparar formato. MiniLM: 5/10 vs 3/10 regla literal en lectura humana; 2 falsos respaldos. No integrar. [Resultados y guía](docs/E12-E13.md).
 
 Prueba opcional (CPU, 2 GiB libres, sin Ollama):
 ```bash
@@ -90,11 +90,13 @@ Descarga verificada; luego offline. Admite INT8 y pares JSON.
 
 A/B: LFM2.5-350M preentrenado + LoRA; B PPL test 9,20 vs A 13,30, con regresión parcial de retención (21,63 → 23,29). B GGUF Q4_K_M ~219 MiB, 33–38 tok/s observados en Lenovo, identidad dependiente del prompt y escritura repetitiva. No integrar aún.
 
-[Colab didáctico: entrena con tus datos](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) · [Resultados, exportación y límites](docs/E014.md). Corpus sintético público; sin pesos privados. GPU para este entrenamiento opcional; CPU para ejecutar.
+[Entrena en Colab con tus datos](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) · [Resultados y guía](docs/E014.md). GPU para entrenar; voz CPU; sin pesos privados.
+
+**Windows x64:** exporta GGUF, activa CREAR_KIT_WINDOWS (08.1), descarga y extrae el ZIP. Abre INICIAR-LA-HIJA.bat con Python 3.11+. [Kit y requisitos](experimentos/e014/kit_windows/LEEME.md). Chat offline sin Ollama; kit probado en Lenovo.
 
 ## 06 // Requisitos y ejecución
 
-**Núcleo:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy, psutil. Windows/Linux; macOS no verificado. 0.75 GiB RAM disponible (no total). Sin API de pago, GPU u Ollama.
+**Núcleo:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy, psutil. Windows/Linux; macOS no probado. 0.75 GiB RAM disponible. Sin API de pago, GPU u Ollama.
 
 ```bash
 git clone https://github.com/ELLokoAkrata/La-Hija.git
@@ -138,7 +140,7 @@ Quita `--demo --retrieval` para chat; puerto alternativo `--port 11437`. Guardia
 
 ## 07 // Implicaciones y colaboración
 
-No publicar corpus, registros, secretos ni pesos privados. Conservar fallos y medir regresiones.
+No publicar corpus, secretos ni pesos privados. Conservar fallos y medir regresiones.
 **Origen:** El Loko Akrata · Psycho-Dot / EsquizoAI. Aportes verificables bienvenidos. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
 
 Código y docs: [GPL-3.0](LICENSE). Dependencias y modelos externos conservan sus licencias.
