@@ -6,7 +6,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
-from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak
+from reportlab.platypus import SimpleDocTemplate,Paragraph,Spacer,Table,TableStyle,PageBreak,Flowable
 P=Path(__file__).resolve().parent
 fonts=Path(os.environ.get('HIJA_FONT_DIR',str(Path(os.environ.get('WINDIR',r'C:\Windows'))/'Fonts')))
 font_files=[('Body','arial.ttf'),('Bold','arialbd.ttf'),('Italic','ariali.ttf')]
@@ -28,6 +28,7 @@ st('h3','Bold',12.3,17,spaceBefore=8,spaceAfter=4,keepWithNext=True)
 st('p','Body',11.4,16.2,spaceAfter=8)
 st('bullet','Body',11.1,15.2,spaceAfter=6,leftIndent=12,firstLineIndent=-9)
 st('quote','Italic',11,16,spaceBefore=5,spaceAfter=9,leftIndent=10,borderWidth=0.5,borderColor=green,borderPadding=8,backColor=light)
+st('gloss','Body',10.6,14.4,spaceAfter=6)
 st('cell','Body',10.2,14.3)
 st('thead','Bold',10,14,textColor=colors.white)
 def esc(s):
@@ -43,6 +44,24 @@ def table(rows):
     t=Table(data,colWidths=widths,repeatRows=1,hAlign='LEFT')
     t.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,0),green),('ROWBACKGROUNDS',(0,1),(-1,-1),[colors.white,light]),('VALIGN',(0,0),(-1,-1),'TOP'),('LINEBELOW',(0,0),(-1,0),.8,green),('LINEBELOW',(0,-1),(-1,-1),.5,border),('LEFTPADDING',(0,0),(-1,-1),7),('RIGHTPADDING',(0,0),(-1,-1),7),('TOPPADDING',(0,0),(-1,-1),5),('BOTTOMPADDING',(0,0),(-1,-1),5)]))
     return t
+class FlowDiagram(Flowable):
+    def __init__(self, labels):
+        super().__init__()
+        self.labels=labels
+        self.width=A4[0]-36*mm-12
+        self.height=51
+    def draw(self):
+        c=self.canv; n=len(self.labels); gap=12; bw=(self.width-(n-1)*gap)/n
+        for i,label in enumerate(self.labels):
+            x=i*(bw+gap)
+            c.setFillColor(light);c.setStrokeColor(green);c.rect(x,5,bw,42,stroke=1,fill=1)
+            p=Paragraph(esc(label),ParagraphStyle('flow',fontName='Bold',fontSize=9.3,leading=11.2,alignment=1,textColor=green))
+            _,h=p.wrap(bw-10,40)
+            p.drawOn(c,x+5,26-h/2)
+            if i<n-1:
+                c.setStrokeColor(green);c.setLineWidth(1);a=x+bw+2;b=x+bw+gap-2
+                c.line(a,26,b,26);c.line(b-3,29,b,26);c.line(b-3,23,b,26)
+
 def build():
     lines=(P/'Cuaderno_Hija.md').read_text(encoding='utf-8-sig').splitlines()
     story=[];i=0
@@ -50,6 +69,8 @@ def build():
         s=lines[i].strip();i+=1
         if not s:continue
         if s=='---PAGE---':story.append(PageBreak());continue
+        if s.startswith(':::G '):story.append(para(s[5:],'gloss'));continue
+        if s.startswith(':::FLOW '):story.append(FlowDiagram([x.strip() for x in s[8:].split('|')]));story.append(Spacer(1,7));continue
         if s.startswith('|'):
             rows=[[x.strip() for x in s.strip('|').split('|')]]
             while i<len(lines) and lines[i].strip().startswith('|'):
@@ -70,7 +91,7 @@ def build():
         w,h=A4;c.setFillColor(ink);c.rect(0,h-10*mm,w,10*mm,fill=1,stroke=0)
         c.setFont('Bold',8.5);c.setFillColor(acid);c.drawString(18*mm,h-6.4*mm,'ESQUIZOAI / SUB VELUM / CUADERNO DE LABORATORIO')
         c.setStrokeColor(border);c.line(18*mm,14*mm,w-18*mm,14*mm)
-        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.13')
+        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.14.1')
         c.drawRightString(w-18*mm,9*mm,f'{d.page:02d}')
     doc.build(story,onFirstPage=decorate,onLaterPages=decorate)
     from comprobar_documentacion import stamp_pdf

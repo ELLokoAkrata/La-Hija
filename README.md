@@ -61,7 +61,7 @@ BCE, F1, recall/MRR; falsas aceptaciones, abstención, retención, identidad, co
 
 E01–E05: sin ventaja demostrada de la MLP sobre BM25 ([E05](docs/E05.md)). E06–E07: regresiones en replay ([resultados](docs/E06-E07.md)).
 
-[Cuaderno público](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md). Controles sintéticos.
+[Cuaderno v0.14.1 (38 páginas, 100 términos)](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md). Controles sintéticos.
 
 ## E11-A // La máquina vuelve a sus datos
 
