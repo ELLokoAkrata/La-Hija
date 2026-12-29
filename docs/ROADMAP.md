@@ -1,36 +1,43 @@
-# LA HIJA // Roadmap M1–M5
-Objetivo: IA local y especializada en datos propios, rápida, económica, reproducible y ampliable. Empezamos bajo restricciones de hardware y un corpus pequeño; no imponemos un límite artificial al crecimiento. No buscamos una IA universal ni medimos solo estilo de respuesta.
+# LA HIJA // Roadmap M1–M5 · revisión 2 (28/12/2026)
 
-## M1 · Validación híbrida (EN CURSO)
-Etapas I–V iniciales ejecutadas: MLP, experimentos de memoria/decisión y primera voz congelada. La demo de tres casos mostró que la recuperación y La Hija resolvieron el recuerdo y preservaron la ambigüedad; aún no hay superioridad demostrada sobre recuperación simple.
-- Contrato de prueba a fijar antes de evaluar: consultas nuevas sobre datos propios autorizados, con respuestas esperadas o rúbricas; partición sin fuga por grupo/entidad/trayectoria. Casos de dato exacto, ausencia, conflicto, asociación y lenguaje. Piloto mínimo propuesto de 30 casos variados; después ampliar y replicar con semillas y corpus distintos.
-- Controles: respuesta directa si corresponde; SLM solo; SLM + recuperación; SLM + misma recuperación/selector + MLP. Mismo modelo, condiciones de inferencia, recibos y criterios. Alternar orden y distinguir carga fría/caliente.
-- Métricas: exactitud factual, abstención apropiada, atribución, asociaciones pertinentes y falsas, utilidad rubrica ciega, p50/p95 latencia, tokens y pico/ mínimo RAM. Repetir y conservar resultados negativos.
-- Criterio de cierre a concretar tras la línea base (sin mirar el test): una mejora repetida de utilidad o coste sin degradar exactitud y seguridad por encima de tolerancias acordadas; si no, documentar y rediseñar. No forzar una victoria de MLP.
+**La meta inmediata: si internet se corta, la conversación continúa.** Una IA personal para máquinas modestas: conversar con continuidad, conocer su contexto autorizado, consultar conocimiento local y aprender a lo largo de sus encuentros. Internet, nube y GPU son recursos opcionales, no condiciones permanentes de funcionamiento. CPU-first, no CPU-only.
 
-## M2 · Activación selectiva (PENDIENTE)
-Elegir entre consulta directa sin modelo lingüístico, inferencia de la red propia, recuperación y generación SLM. Comparar contra invocar el SLM siempre. Cierre: medir proporción de consultas satisfechas sin SLM, precisión no inferior a tolerancia acordada, ahorro latencia/RAM/energía aproximada; errores llevan a escalación/abstención. Mantener recursos acotados y guardián verificable; perfiles configurables de RAM/CPU/contexto.
+Esta revisión cambia el orden de prioridades, no la historia experimental. E01–E014 conservan sus identificadores, resultados y condiciones originales. Los M son hitos de experiencia y capacidades, no nombres de modelos ni pruebas que se declaran aprobadas por una mejora aislada. Ninguno queda cerrado por esta revisión.
 
-## M3 · Voz especializada (PILOTOS E014; NO CERRADO)
-SLM intercambiable, congelado por defecto. Probar alternativas pequeñas y adaptación ligera (p. ej. LoRA) si los errores son repetitivos y los datos suficientes; desde cero solo con presupuesto y controles comparativos. Cierre: beneficio reproducible sobre modelo congelado, con prueba reservada, regresiones, tiempo de entrenamiento, huella y licencias. No presupone que activar arbitrariamente capas de un modelo denso sea eficiente.
+## M1 · Conversación local con continuidad (EN CURSO)
+Una voz pequeña, coherente, personalizable e informada por una memoria propia y autorizada.
+- M1.1 — Voz: comparar modelos congelados y candidatos entrenados (identidad, diálogo, creatividad, coherencia de varios turnos); conservar modelos previos, no adoptar un modelo solo por pérdida baja.
+- M1.2 — Memoria: SQLite para datos personales consentidos y procedencia; recuperación textual con FTS5/BM25; contexto de sesión resumido/seleccionado. Permitir revisar, corregir y retirar recuerdos. No confundir una asociación con una memoria factual.
+- M1.3 — Integración: runtime coordina memoria, voz y abstención, sin herramientas de acción aún. Ejecutar sin conexión exterior después de instalar los componentes.
+- Aceptación propuesta: 20 turnos encadenados, reiniciar y recuperar recuerdos autorizados; banco nuevo de al menos 30 casos (datos exactos, correcciones, ausencias, conversación, creatividad). Comparar voz base, adaptada y con memoria; medir utilidad humana, identidades confundidas, recuerdos inventados, exactitud, RAM libre/pico RSS, latencia fría/caliente y tokens/s. Cero accesos exteriores durante prueba offline; cero recuerdos inventados aceptados por el runtime en casos factuales de control. Registrar línea base y fijar tolerancias de calidad/latencia antes de abrir el test. No declarar M1 hasta probar el conjunto en hardware modesto real y revisar la conversación con una persona.
 
-## M4 · Sistema entregable (PENDIENTE)
-Runtime: chat, memoria, red, selección de voz y herramientas acotadas con permisos; Lab: preparación autorizada de datos, entrenamiento, evaluación, registro y rollback; documentación y comandos de instalación/ejecución sin depender de datos privados ni servicios pagados. Cierre: otra persona puede instalar, importar datos propios, entrenar, evaluar, conversar y recuperar una versión anterior siguiendo una guía reproducible.
+## M2 · Biblioteca local consultable (PENDIENTE)
+No meter todo el conocimiento en pesos. Separar memoria personal de referencias generales. El runtime recupera fragmentos y los entrega a la voz bajo demanda con procedencia, fecha/edición y alcance.
+- Primer candidato: [Kiwix y formato ZIM](https://get.kiwix.org/en/faq-items/how-does-kiwix-work/), archivos ya comprimidos e indexados. Comenzar por [Wikipedia española top mini](https://lb.download.kiwix.org/zim/wikipedia/), octubre 2026, ~207 MiB según índice, y [Wikcionario español sin imágenes](https://lb.download.kiwix.org/zim/wiktionary/), septiembre 2026, ~625 MiB. Una biblioteca inicial opcional de ~832 MiB en disco, no en RAM; mini solo contiene introducción/ficha de los artículos seleccionados. Wikipedia es ampliable (all-mini ~3,8 GiB, all-nopic ~12 GiB). Tamaños de catálogo, no mediciones del sistema.
+- Probar primero búsqueda local de Kiwix (o lectura directa con libzim) y BM25 de notas personales; limitar número y tamaño de pasajes traídos a contexto. No descomprimir toda Wikipedia ni calcular todos sus embeddings. Si el literal falla en sinónimos/intención, experimentar con expansión de consulta, coocurrencia y embeddings pequeños cuantizados sobre una selección o caché local. Comparar aporte marginal: recall/MRR, tamaño de índice, RAM, latencia, precisión y coste de actualización. No imponer una base vectorial como dependencia mínima.
+- La conexión a internet puede ampliar/actualizar fuentes con autorización, comprobar hashes/versiones y conservar capacidad offline si falla. No hacer scraping masivo de fuentes con licencias o accesos no comprobados (incluida RAE); respetar atribución y licencias independientes del código.
+- Aceptación: al menos 30 consultas de definición/conocimiento, incluidas fuentes insuficientes y contradicciones; recuperar referencias comprobables offline con el recurso instalado, abstenerse si falta la fuente y medir recursos. Distinguir la respuesta estrictamente local de una consulta online. Probar modo local sin biblioteca instalada, que debe seguir conversando.
 
-## M5 · Escalabilidad (PENDIENTE)
-Ampliar tamaños de corpus, modelos y recursos; mantener configuración mínima. Cierre: curva reproducible de tamaño/calidad/coste/latencia; no imponer un techo al corpus ni deteriorar inadvertidamente perfiles de hardware modestos.
+## M3 · Laboratorio evolutivo (INVESTIGACIÓN PARALELA; NO CERRADO)
+Explorar en vez de forzar una victoria de una técnica. Redes asociativas, memoria, búsquedas, reglas, voces entrenadas, variantes y perturbaciones pueden colaborar o cambiar de rol.
+- Entrenamiento como investigación, incluso sin un defecto previo, además de corrección de fallos. Crear ramas y checkpoints aislados, simular encuentros de patrones y rutas con presupuestos y ascendencia registrables; mantener parámetros, contexto y memoria diferenciados. Nunca ejecutar instrucciones procedentes del corpus.
+- Aceptación: al menos una mejora repetida y reproducible en utilidad, novedad evaluada o coste, sin regresiones de referencia fuera del límite acordado. Conservar hipótesis rechazadas. Comparar con BM25, reglas, azar y modelos congelados bajo recursos equivalentes; validación para selección, test reservado para conclusión. Las exploraciones sin mejora siguen siendo etapas valiosas, no cierre de hito.
 
-## Dos niveles de progreso
-| Nivel | Identificador | Función | Cierre |
-|---|---|---|---|
-| Etapa experimental | E01, E02, E03, E04… (I, II, III, IV en registros previos) | Construir o contrastar un mecanismo | Ejecución y evidencia registradas, aun si la hipótesis falla |
-| Milestone | M1, M2, M3, M4, M5 | Alcanzar un objetivo del sistema | Criterios de aceptación satisfechos y revisión explícita |
-E01–E05 ejecutadas; M1 abierto. [E05](E05.md) no demuestra ventaja de MLP sobre búsqueda simple; E06 propone verificación y activación selectiva con casos nuevos. No renombrar registros históricos.
+## M4 · Agente local entregable (PENDIENTE)
+Runtime que selecciona cuándo recuperar, razonar o activar voz; herramientas pequeñas acotadas (archivos y comandos permitidos), autorización explícita externa al modelo y registro de operaciones. Lab reproducible para importar datos, entrenar, evaluar y revertir versiones; documentación de instalación y permisos.
+- Aceptación: otra persona instala e importa sus datos, conversa, recupera conocimiento y usa al menos una herramienta de alcance limitado; pruebas de permisos, abstención, inyección, recuperación tras fallo y rollback. Comparar con invocar siempre la voz; ahorrar sin perder calidad relevante.
 
-E06–E07 completadas como investigación del M1: clasificación, transferencia y replay. M1 requiere todavía consultas humanas e integración/medición en destino; no cambiar milestone por un resultado sintético.
+## M5 · Cooperación y crecimiento (PENDIENTE)
+Nodos independientes pueden ofrecer modelos, biblioteca, experimentos o resultados por LAN/Wi-Fi; nube y GPU opcionales cuando convenga. El dispositivo básico no debe depender de ellos para M1 ni perder sus datos/identidad. Sin autodespliegue de máquinas ni permisos expansivos.
+- Aceptación: demostrar dos hosts distintos y relevo verificable con origen, ID, hash, padres, límites e idempotencia; medir curva de tamaño/calidad/coste/latencia y volver a modo local ante una caída. Sin exponer datos privados por defecto.
 
-E08–E10 permanecen privados; E10 investigación de recibos pausada. E11-A estudia relaciones y reentrada; el port público solo demuestra el procedimiento con un corpus sintético. No cierra M1 ni acredita superioridad de la red. [E11](E11.md).
+## Continuidad de hitos
+| Roadmap anterior | Revisión 2 |
+|---|---|
+| M1 validación híbrida | M1 experiencia offline con validación híbrida y memoria |
+| M2 activación selectiva | M2 recuperación y biblioteca; selector atraviesa M1/M2/M4 |
+| M3 voz especializada | M1 voz como objetivo inmediato; M3 entrenamiento y exploración permanente |
+| M4 sistema entregable | M4 herramientas autorizadas, runtime y lab |
+| M5 escalabilidad | M5 crecimiento y cooperación real, opcional |
 
-E12–E13: formato válido no garantiza acierto. MiniLM solo candidato de triage. Sigue pendiente combinar reglas, recuperación y segunda opinión con abstención; medir calidad, falsas aceptaciones, coste, consultas resueltas sin modelo y regresiones. [E12–E13](E12-E13.md).
-
-E014-A/B: primeros pilotos de voz especializada mediante LoRA sobre LFM2.5-350M preentrenado, exportación Q4_K_M e inferencia en Lenovo. Pérdida conversacional menor con B, regresión parcial de retención, errores de identidad y creación. M1 sigue abierto; E014 no satisface M3 aún. El siguiente ensayo propone medir aporte de la voz junto a recuperación/evidencia y control sin voz. [E014](E014.md).
+La revisión no cambia ni reinterpreta los resultados históricos y no implica ninguna implementación nueva. [Estatus](../ESTADO.md), [evolución](EVOLUCION.md), [validación](VALIDACION.md).

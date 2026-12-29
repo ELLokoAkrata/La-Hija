@@ -1,5 +1,5 @@
 # LA HIJA
-## Cuaderno público de investigación · v0.12
+## Cuaderno público de investigación · v0.13
 **EsquizoAI / El Loko Akrata × Psycho-Dot**
 IA local para máquinas pobres
 
@@ -102,11 +102,11 @@ Reproducir implica especificar corpus, código, versiones, semillas, comandos, c
 ## Milestones
 | Hito | Condición de avance |
 |---|---|
-| M1 · Validación híbrida (abierto) | Comparación controlada de consultas nuevas; utilidad, exactitud, abstención, RAM y latencia. |
-| M2 · Activación selectiva | Consultas directas sin SLM cuando proceda; ahorro sin degradación inaceptable. |
-| M3 · Voz especializada | Adaptación ligera o SLM diminuto frente a modelo congelado; prueba reservada y coste medido. |
-| M4 · Entregable | Runtime y Lab: importar datos propios, entrenar, conversar y recuperar versiones localmente. |
-| M5 · Escala | Crecimiento de datos y capacidad sin abandonar perfil modesto. |
+| M1 · Conversación offline (abierto) | Voz, memoria personal y continuidad; 20 turnos offline y reinicio, banco reservado, utilidad y recursos. |
+| M2 · Biblioteca consultable | ZIM comprimido, recuperación local y citas; embeddings opcionales si mejoran calidad/coste. |
+| M3 · Laboratorio evolutivo | Entrenamiento y encuentros de rutas en candidatos aislados; novedad, utilidad, retención. |
+| M4 · Agente entregable | Herramientas con autorización externa al SLM; Runtime y Lab reproducibles. |
+| M5 · Cooperación y escala | Nodos independientes, LAN y nube opcional; modo local ante fallos. |
 E01–E07, E11-A y E12–E014 ensayadas; M1 abierto. Los milestones requieren criterios de aceptación. Las metas concretas se fijan antes de evaluar sobre test. Si no mejora, rediseñar: no forzar una ventaja.
 ## Cuándo modificar el sistema
 | Hallazgo | Actuación preferente |
@@ -145,7 +145,7 @@ Código y banco sintético distribuibles. Datos y pesos originales excluidos; co
 | D: coocurrencia | 3 | 11.084 | 1162 / 129 |
 Evaluación descriptiva no ciega; dos preguntas sin documento pertinente. RAM disponible mínima .876 GiB, 228 s total. Pesos intactos. No se reentrenó. En un caso sintético con dos tamaños contradictorios, A inventó «1,000 neuronas», B conservó ambos valores, C/D solo uno. Las asociaciones modificaron la respuesta pero no demostraron mejora; preservar las anomalías no equivale a validarlas.
 ## E06 (punto de partida)
-Referencia candidata SQLite/BM25 + etiquetas; ruta exacta para datos estructurados; verificación de respaldo, conflicto, abstención y activación selectiva. Probar selectores simples y aprendidos con casos independientes, medir porcentaje resuelto sin voz. M2 perfiles de recursos. M3 conserva la hipótesis de un SLM propio o adaptación ligera. Antecedentes System One para evaluar, no componentes incorporados. M1 abierto. Ver docs/E05.md.
+Referencia candidata SQLite/BM25 + etiquetas; ruta exacta para datos estructurados; verificación de respaldo, conflicto, abstención y activación selectiva. Probar selectores simples y aprendidos con casos independientes, medir porcentaje resuelto sin voz. La activación selectiva atraviesa M1/M2/M4. Voz especializada en M1 y entrenamiento experimental en M3. Antecedentes System One para evaluar, no componentes incorporados. M1 abierto. Ver docs/E05.md.
 
 ---PAGE---
 # 08 · E06: Saber cuándo callar
@@ -271,3 +271,13 @@ Seis controles del notebook, siete del kit; ZIP oficial verificado, empaquetado 
 La distribución aporta código (GPL-3.0), documentación y un laboratorio sintético. La licencia LFM 1.0 de los pesos externos sigue siendo distinta: revisa los términos antes de publicar derivados.
 ## Siguiente pregunta
 ¿En qué consultas debe intervenir una voz pequeña? Probar el aporte marginal con recuperación y evidencias reales, comparación con controles sin voz, con voz congelada y con voz adaptada; medir utilidad, fidelidad, abstención, falsos respaldos, RAM y latencia. No activar B automáticamente ni cambiar un milestone por reducir la pérdida. M1 abierto.
+
+---PAGE---
+# 16 · Si internet se corta
+## Prioridad del sistema
+Primero conversación local coherente con memoria de datos propios autorizados. Después conocimiento externo consultable. Se conservan el núcleo asociativo y los otros módulos como rutas, no como obligaciones para cada consulta. La investigación y el entrenamiento pueden transcurrir en paralelo, con versiones congeladas y candidaturas aisladas.
+## Biblioteca y almacenamiento
+Kiwix usa archivos ZIM comprimidos, accesibles offline. Candidatos de catálogo: Wikipedia española top-mini ~207 MiB (introducciones seleccionadas), Wikcionario español sin imágenes ~625 MiB. Estos tamaños corresponden a almacenamiento, no RAM ni rendimiento probado. Consultar solo pasajes pertinentes. No calcular embeddings de toda la biblioteca como requisito. Las búsquedas semánticas pequeñas se compararán con BM25 y recuperación del archivo.
+**Embedding o incrustación:** representación vectorial de un texto, que puede facilitar recuperar expresiones relacionadas, pero no acredita su veracidad. **ZIM:** formato comprimido para consultar archivos sin conexión. **RAG:** recuperar información y proporcionarla como contexto a una voz.
+## Revisión 2 del roadmap
+En los registros anteriores, M1 significaba validación híbrida, M2 activación selectiva y M3 voz especializada. Ahora M1 mide experiencia de conversación offline y voz; M2 biblioteca local; M3 investigación evolutiva. M4 y M5 conservan sus objetivos de entrega y expansión. No se renumeran etapas ni se altera evidencia histórica. El cambio es de prioridad; todavía no se ha integrado ni probado la biblioteca. Los criterios prospectivos completos están en docs/ROADMAP.md.

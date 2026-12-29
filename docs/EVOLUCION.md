@@ -1,5 +1,5 @@
 # Decidir cuándo aprender // protocolo de evolución
-No reentrenar por costumbre ni aprender automáticamente de cualquier conversación. Trabajar como un equipo de ingeniería con datos y componentes versionados.
+No reentrenar automáticamente de cualquier conversación. Entrenar también puede ser una investigación exploratoria, no solo una corrección: crear una candidatura aislada y preservar los modelos anteriores. Trabajar como un equipo de ingeniería con datos y componentes versionados.
 
 ## Diagnóstico antes de actuar
 | Observación | Respuesta preferente | Control |
@@ -31,3 +31,5 @@ E07 aporta memoria incremental con asociaciones aprobadas; E07-II contrasta fine
 E13: cambiar el formato mejoró la validez de la salida, no su calidad. Una puntuación NLI alta no autoriza certificar. Contrastar fuentes, límites del modelo y revisión humana; no reentrenar automáticamente por una discrepancia.
 
 E014-A/B: el adaptador A se conserva; B usa replay y un límite previo de regresión de pérdida de validación (+0,15 nats) con objetivo conversacional. En prueba, la retención todavía empeora parcialmente. Mantener candidatos separados; comparar system prompt con/sin LoRA y con/sin evidencia recuperada, revisar salidas y efectos de cuantización antes de promover. Un objetivo predictivo no reemplaza la revisión de utilidad. [E014](E014.md).
+
+Roadmap revisión 2: priorizar la conversación y memoria personal (M1). Las ramas de entrenamiento y perturbación de M3 pueden explorar estructuras nuevas con recursos acotados y evaluación separada. Una actualización de información no requiere cambiar pesos: consultar y versionar fuentes locales (M2), sin cargar ni vectorizar integralmente la biblioteca de entrada. La actualización de voz, memoria personal, referencias y políticas son cambios distintos.
