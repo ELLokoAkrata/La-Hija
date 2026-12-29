@@ -26,3 +26,5 @@ No mezclar con el laboratorio privado ni promover E10. Demo en experimentos/e11;
 Prioridad experiencia cotidiana sin internet; M1 conversación+memoria, M2 biblioteca local, M3 evolución/entrenamiento, M4 agente, M5 cooperación. Mismas etapas y resultados históricos. Cambio documental solo; no incorpora capacidades, datos, seguridad ni resultados privados nuevos. Ver docs/ROADMAP.md.
 
 29/12/2026 · E014-C1: nuevo cuaderno didáctico separado de A/B, tres perfiles de inferencia, modelo público o adaptador del lector. Smoke CPU en Colab real (3 salidas, ZIP comprobado); CI sin descarga de modelos. Historial A/B intacto. No se distribuyen pesos ni datos de candidatos privados. M1 abierto.
+
+29/12/2026 · Cuaderno v0.14.1: conserva historial v0.13, añade anatomía de red/selector/política, recuperación y MiniLM, LFM/LoRA, cuantización y C1, ejemplos didácticos y diccionario de 100 entradas. 38 páginas revisadas, comprobación documental y sello actualizados. No incorpora datos, pesos ni resultados de candidatos privados C2/C3; no cambia M1 ni ejecuta inferencia.
