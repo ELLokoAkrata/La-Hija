@@ -70,7 +70,7 @@ def build():
         w,h=A4;c.setFillColor(ink);c.rect(0,h-10*mm,w,10*mm,fill=1,stroke=0)
         c.setFont('Bold',8.5);c.setFillColor(acid);c.drawString(18*mm,h-6.4*mm,'ESQUIZOAI / SUB VELUM / CUADERNO DE LABORATORIO')
         c.setStrokeColor(border);c.line(18*mm,14*mm,w-18*mm,14*mm)
-        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.12')
+        c.setFont('Body',8);c.setFillColor(muted);c.drawString(18*mm,9*mm,'LA HIJA / CUADERNO PÚBLICO / v0.13')
         c.drawRightString(w-18*mm,9*mm,f'{d.page:02d}')
     doc.build(story,onFirstPage=decorate,onLaterPages=decorate)
     from comprobar_documentacion import stamp_pdf

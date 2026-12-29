@@ -24,3 +24,6 @@ Resultados experimentales pueden publicarse solo como agregados examinados y cla
 E06–E07 incorporan un único checkpoint **sintético** de E06-III para reproducir la transferencia, con SHA256 exacto exigido en auditoría. Los pesos privados siguen excluidos. Las respuestas de la visita son sintéticas y registradas, no conversaciones personales.
 
 E014-A/B: el Colab público contiene procedimiento, explicaciones y ejemplos sintéticos independientes. No utiliza ni distribuye corpus original, identificadores sensibles, prompts de sesión, notebooks ejecutados privados, logs, pesos base ni adaptadores privados. La licencia de código GPL-3.0 no se extiende a los pesos de LiquidAI; el usuario debe comprobar la licencia LFM 1.0 antes de redistribuir derivados. Si utiliza Colab con datos propios, el envío a ese servicio es una decisión informada del usuario.
+
+## Biblioteca general (propuesta M2)
+Los archivos ZIM de fuentes externas son recursos opcionales descargados por el usuario con sus propias licencias y atribuciones; no se distribuyen dentro del repo y no se mezclan con el corpus personal. Un índice o una caché de pasajes no cambia los derechos de los textos. No enviar memorias personales a búsquedas externas sin autorización. Las fuentes se versionan; el modo offline debe seguir funcionando con la última copia disponible.
