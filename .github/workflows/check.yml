@@ -43,3 +43,5 @@ jobs:
       - run: python -B experimentos/e13/test_minilm.py
       - run: python -B experimentos/e014/test_notebook.py
       - run: python -B experimentos/e014/test_kit_windows.py
+
+      - run: python -B experimentos/e014/test_c1_notebook.py
