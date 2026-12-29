@@ -69,6 +69,8 @@ docs/E12-E13.md
 docs/E014.md
 experimentos/e014/La_Hija_E014_Colab.ipynb
 experimentos/e014/test_notebook.py
+experimentos/e014/La_Hija_E014_C1_Inferencia.ipynb
+experimentos/e014/test_c1_notebook.py
 experimentos/e014/test_kit_windows.py
 experimentos/e014/kit_windows/INICIAR-LA-HIJA.bat
 experimentos/e014/kit_windows/LEEME.md
