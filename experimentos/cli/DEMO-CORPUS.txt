@@ -1,0 +1,7 @@
+DEMO sintética: no son conversaciones reales de EsquizoAI.
+
+Taller Bruma: Iria entrega una llave a Teo y conserva el mapa. Teo guarda la llave en un cajón azul.
+El recibo R1 de la banda ficticia Vértice indica 35 euros; R2 indica 48 euros. Ninguno anula al otro.
+La memoria local utiliza JSON y SQLite. El archivo conserva el nombre original de los objetos.
+
+La taza, la antena y el incienso están sobre una mesa; el papel contiene la palabra SAL. El reloj quedó detenido a las seis.

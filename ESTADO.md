@@ -9,6 +9,9 @@ E014-A/B: LFM2.5-350M + LoRA (~3 millones de parámetros entrenables). B mejora 
 
 Kit E014 Windows x64: Colab empaqueta un GGUF y scripts CPU offline con llama.cpp oficial verificado; Python 3.11+, guardia RAM 1,85/0,60 GiB. Siete controles de fixtures en Linux y empaquetado con GGUF simulado. Lenovo: B real 44,2 tok/s, tres BAT completan. No se repitió el notebook íntegro en GPU. Ver docs/E014.md.
 
-28/12/2026: revisión 2 del roadmap. M1 prioriza conversación offline y memoria personal; M2 biblioteca local consultable (Kiwix/ZIM candidato, no implementado); M3 exploración y entrenamiento paralelo, M4 herramientas autorizadas, M5 cooperación opcional. Ningún hito cerrado ni nueva capacidad integrada. Resultados E históricos intactos. Ver docs/ROADMAP.md.
+28/12: roadmap v2: M1 conversación offline/memoria; M2 biblioteca (Kiwix/ZIM candidato); M3 evolución; M4 herramientas; M5 cooperación. Ningún hito cerrado. Ver docs/ROADMAP.md.
 
 29/12: E014-C1 smoke CPU Colab 3/3 EOS, ZIP verificado; sin entrenar. Cuaderno v0.14.1: 38 páginas, glosario 100.
+
+
+01/01/2027 CLI v0.1 RC: slash, modos, RAM y métricas. 39 pruebas Linux + smoke CPU; Windows RC pendiente. Sin pesos. Contexto frágil. Ver experimentos/cli/README.md.

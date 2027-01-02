@@ -45,3 +45,9 @@ jobs:
       - run: python -B experimentos/e014/test_kit_windows.py
 
       - run: python -B experimentos/e014/test_c1_notebook.py
+
+      - name: CLI pública (sin descargar modelos)
+        run: |
+          python -m pip install -r experimentos/cli/requirements.txt
+          cd experimentos/cli
+          python -B -m unittest discover -v
