@@ -10,12 +10,12 @@
 
 [Todos los cuadernos Colab ↓](#laboratorio-colab)
 
-**CLI local v0.1 RC · [Guía e instalación](experimentos/cli/README.md)** · Windows/Linux CPU con llama.cpp, sin Ollama; puedes elegir tus propios GGUF.
+**[CLI local v0.1 RC](experimentos/cli/README.md)** · GGUF sin Ollama.
 
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 
-Nacida de **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot** en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. Si el código quiere más manos, que vengan.
+Por **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/): Psycho-bot y SUB VELUM.
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
