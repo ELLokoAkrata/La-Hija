@@ -10,7 +10,7 @@
 
 [Todos los cuadernos Colab ↓](#laboratorio-colab)
 
-**[CLI local v0.1 RC](experimentos/cli/README.md)** · GGUF sin Ollama.
+**[CLI local v0.1 RC](experimentos/cli/README.md)** · [Modelo C2a en Hugging Face](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF)
 
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
@@ -19,7 +19,7 @@ Por **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot*
 
 ## 01 // Estado actual: laboratorio, no producto terminado
 
-**M1 abierto: conversar sin internet con una voz especializada y memoria propia.** Sin Runtime integrado ni agente autónomo. E01–E07, E11-A, E13, E014-A/B y C1. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
+**M1 abierto: conversación offline y memoria propia.** Sin agente autónomo. E01–E07, E11-A, E13, E014-A/B y C1. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
 
 IA híbrida experimental, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); asociaciones, no texto.
 
@@ -27,7 +27,7 @@ IA híbrida experimental, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 
 
 ## 02 // ¿Para quién?
 
-Estudiantes, autodidactas y creadores con máquinas modestas y **datos propios**.
+Estudiantes y creadores con máquinas modestas y **datos propios**.
 
 ## 03 // Arquitectura objetivo (aún no integrada)
 

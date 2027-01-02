@@ -2,6 +2,9 @@
 
 **IA local para máquinas pobres.** Laboratorio de EsquizoAI. Candidato para revisión, no un sistema terminado. La Hija es la arquitectura que articula los componentes, no un único modelo.
 
+## Modelo público de EsquizoAI
+**[La Hija C2a 350M · GGUF Q4_K_M](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF)** (229.317.312 bytes). Descarga únicamente `La-Hija-E014-C2-Q4_K_M.gguf` o elige otro GGUF compatible. SHA-256: `447dfb3b527243f50fcff259e05f7a5fe64b82ca49160a33c53719c170645fe7`. Licencia LFM Open License v1.0; consulta el archivo LICENSE del modelo. Perfil `/perfil hija` opcional; contiene identidad experimental, pero puede inventar datos o perder continuidad. No se carga ni descarga automáticamente.
+
 ## Instalación y primera prueba
 - Python 3.11+, Windows x64 o Linux x64, SQLite FTS5 y psutil. El selector visual usa prompt_toolkit; si no lo tienes, se mantiene el menú básico.
 - Para instalar dependencias una vez con Internet: `python -m pip install -r requirements.txt`. No se instala nada automáticamente. Para usar desconectado, prepara previamente dependencias, runtime y GGUF.
