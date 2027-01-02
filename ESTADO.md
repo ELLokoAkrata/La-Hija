@@ -12,3 +12,6 @@ Kit E014 Windows x64: Colab empaqueta un GGUF y scripts CPU offline con llama.cp
 28/12/2026: revisión 2 del roadmap. M1 prioriza conversación offline y memoria personal; M2 biblioteca local consultable (Kiwix/ZIM candidato, no implementado); M3 exploración y entrenamiento paralelo, M4 herramientas autorizadas, M5 cooperación opcional. Ningún hito cerrado ni nueva capacidad integrada. Resultados E históricos intactos. Ver docs/ROADMAP.md.
 
 29/12: E014-C1 smoke CPU Colab 3/3 EOS, ZIP verificado; sin entrenar. Cuaderno v0.14.1: 38 páginas, glosario 100.
+
+
+01/01/2027 CLI v0.1 RC: interfaz slash, modos, guardia de RAM y métricas. 39 controles Linux y smoke CPU real; edición pública Windows pendiente. Sin pesos incluidos. Contexto conversacional aún frágil. Ver experimentos/cli/README.md.

@@ -1,0 +1,7 @@
+# CLI pública · v0.1 RC — pruebas
+1 de enero de 2027 Lima. Deriva de M1-LAB01.3 validada en Lenovo. A diferencia de la versión privada, no incorpora huellas de modelos entrenados del proyecto, rutas personales, textos privados ni pesos. La asignación de modelos se hace mediante catálogo explícito local y la exploración de archivos queda acotada a la carpeta de la propia consola y las rutas que el usuario añade.
+
+- 39/39 pruebas unitarias en Linux: 35 regresiones de guardián, herramientas, corpus, terminal y selección de submenús; cuatro pruebas de catálogo (vacío, identificación por SHA, formatos/roles inválidos, sin selección automática sin catálogo).
+- Smoke CPU Linux real: modelo externo LFM2.5-350M GGUF Q4_K_M (219 MiB), asignado mediante catálogo propio; b13735 comprobado con el lock. Cálculo sin modelo `19+58` → 77. Charla: 0,109 s, TTFT 0,06 s, RSS 408,6 MiB. Poesía: 0,553 s, TTFT 0,16 s, RSS 413,8 MiB. Se descargó el servidor al terminar. Las cifras son de la nube, no de Lenovo; no certifican calidad.
+- Ventanas/WM_CLOSE y BAT de la versión privada: se probaron unitariamente Windows y Ricardo usó la consola física. Esta edición pública requiere una prueba de instalación limpia en Windows antes de anunciarla como estable.
+- El entrenamiento y la liberación de modelos son tareas separadas. No se publica ningún GGUF ni muestra de conversaciones del laboratorio en este paquete.

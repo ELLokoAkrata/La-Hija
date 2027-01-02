@@ -1,0 +1,255 @@
+{
+  "build": "b13735",
+  "platform": "linux-x86_64",
+  "archive_sha256": "225f8bc8050b5a897390e2d686dff5c61603c1f830351d2c2563855ad09f9dd5",
+  "archive_file": "llama-b13735-bin-ubuntu-x64.tar.gz",
+  "archive_bytes": 24846639,
+  "release_url": "https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-ubuntu-x64.tar.gz",
+  "files": {
+    "LICENSE": {
+      "bytes": 1078,
+      "sha256": "94f29bbed6a22c35b992c5c6ebf0e7c92f13b836b90f36f461c9cf2f0f1d010d"
+    },
+    "ggml-rpc-server": {
+      "bytes": 195536,
+      "sha256": "6641b9fff7111cd9e622eda5db853df061888b2408a40b4cfae76e7640042850"
+    },
+    "libggml-base.so": {
+      "bytes": 969736,
+      "sha256": "3244a4b5ee748f46a62ea45853949fa9ff3d8fb1d2fb43dac0d37c02a64aa103"
+    },
+    "libggml-base.so.1": {
+      "bytes": 969736,
+      "sha256": "3244a4b5ee748f46a62ea45853949fa9ff3d8fb1d2fb43dac0d37c02a64aa103"
+    },
+    "libggml-base.so.1.3.0": {
+      "bytes": 969736,
+      "sha256": "3244a4b5ee748f46a62ea45853949fa9ff3d8fb1d2fb43dac0d37c02a64aa103"
+    },
+    "libggml-cpu-alderlake.so": {
+      "bytes": 1511256,
+      "sha256": "5e83865747933b942cd13cb049b3f92739ca065d9700d4136501ae909ade4521"
+    },
+    "libggml-cpu-cannonlake.so": {
+      "bytes": 1682400,
+      "sha256": "0feae37217eedbb30902732fcf39db400b99d3a985d0bd2cb85e1ebf82196613"
+    },
+    "libggml-cpu-cascadelake.so": {
+      "bytes": 1698488,
+      "sha256": "1dcd2dc125580b26c3dbefa7b50aebade64b51b73329735d53ce150b211f65bb"
+    },
+    "libggml-cpu-cooperlake.so": {
+      "bytes": 1698560,
+      "sha256": "b4eacd68d5cf135a2a784a239a349f9b9de2bc3c6d4a6c7191ca66e0d0d8f172"
+    },
+    "libggml-cpu-haswell.so": {
+      "bytes": 1519240,
+      "sha256": "c4d03a1f7fc5223afeca669b86320504923b66f3772925a1566ef55397bfd88a"
+    },
+    "libggml-cpu-icelake.so": {
+      "bytes": 1698488,
+      "sha256": "02416eb901da2d430a435796b23d59ec43e237bde3390376892777f6a6df643b"
+    },
+    "libggml-cpu-ivybridge.so": {
+      "bytes": 1454896,
+      "sha256": "8d138e106819bc387fe129ab637a739a85fbe35fbaab29539c805b7264ab879c"
+    },
+    "libggml-cpu-piledriver.so": {
+      "bytes": 1450800,
+      "sha256": "d50d3a5004a693f265ea293e8bd3bfad0340d3bbbb4d60ce638d9296ae0cc09b"
+    },
+    "libggml-cpu-sandybridge.so": {
+      "bytes": 1428272,
+      "sha256": "4506805ef34a1613b3e10d03d1054d57487f43d22e6c024a2cc82bf7de24ded9"
+    },
+    "libggml-cpu-sapphirerapids.so": {
+      "bytes": 1960800,
+      "sha256": "f5963389df00a85cdcb4b535b0dc86ca558fd9b8e8e6a3ba9b5f190d98af5c33"
+    },
+    "libggml-cpu-skylakex.so": {
+      "bytes": 1682400,
+      "sha256": "befcc2e81f70fdd2b36b3e51cc5348e02c58280b1eb4c2ee0350b7481379abf7"
+    },
+    "libggml-cpu-sse42.so": {
+      "bytes": 1040008,
+      "sha256": "ca793b9f549d4f29b94e9c68cb62131a09e1080e07f5c4f3cdd32d8b4071019b"
+    },
+    "libggml-cpu-x64.so": {
+      "bytes": 1031896,
+      "sha256": "277858608e8805d2eb5296f1684c82b1cab775e31e6971f2ffb5e542e3eb02f5"
+    },
+    "libggml-cpu-zen4.so": {
+      "bytes": 1698560,
+      "sha256": "6a0a0c6aa0998fd2e3bf2420b88c4753596bf2ff049205e46297e97038a7e2eb"
+    },
+    "libggml-rpc.so": {
+      "bytes": 345464,
+      "sha256": "ac8ee6bbfccdbc3e19c7699d3ddc6e2536b87acd5a2a0a316b443e01850ba4ee"
+    },
+    "libggml.so": {
+      "bytes": 51040,
+      "sha256": "3ea7cba36f5470e63480fd1ee5c41bb6694bda73606eda50ca5a223110076223"
+    },
+    "libggml.so.1": {
+      "bytes": 51040,
+      "sha256": "3ea7cba36f5470e63480fd1ee5c41bb6694bda73606eda50ca5a223110076223"
+    },
+    "libggml.so.1.3.0": {
+      "bytes": 51040,
+      "sha256": "3ea7cba36f5470e63480fd1ee5c41bb6694bda73606eda50ca5a223110076223"
+    },
+    "libllama-batched-bench-impl.so": {
+      "bytes": 49064,
+      "sha256": "7e0c1eb44e4d766fb7f3cd3f4f61f066f44025f7dbbcdfeb1692ea92a9943ec3"
+    },
+    "libllama-bench-impl.so": {
+      "bytes": 490824,
+      "sha256": "698623271ac4add93117262c7bac37f58fc0cba323e79408aa1ee4236703453b"
+    },
+    "libllama-cli-impl.so": {
+      "bytes": 290040,
+      "sha256": "a51973c6e3ed587f77593da6b1d6545bd5187ac2b3bd03b46ed79f3b58148b0b"
+    },
+    "libllama-common.so": {
+      "bytes": 7595848,
+      "sha256": "1b6d92b71991dff122e2ef2cd48690e374adac4dd1091b6ad1a71a2fd7328af0"
+    },
+    "libllama-common.so.1": {
+      "bytes": 7595848,
+      "sha256": "1b6d92b71991dff122e2ef2cd48690e374adac4dd1091b6ad1a71a2fd7328af0"
+    },
+    "libllama-common.so.1.2.0": {
+      "bytes": 7595848,
+      "sha256": "1b6d92b71991dff122e2ef2cd48690e374adac4dd1091b6ad1a71a2fd7328af0"
+    },
+    "libllama-completion-impl.so": {
+      "bytes": 150832,
+      "sha256": "a68b10d461c205964fe50dd80e054b6061d586277fddaddff3cb2ecb79ace1da"
+    },
+    "libllama-fit-params-impl.so": {
+      "bytes": 44464,
+      "sha256": "f7340b167d519ccff5c65d791019317e61456df7a8399bf2bf7cceb59e001cb9"
+    },
+    "libllama-perplexity-impl.so": {
+      "bytes": 171912,
+      "sha256": "060f1af597cf7c6f34eddf9501e89c05eb3f21766fded096ea651810996f1d38"
+    },
+    "libllama-quantize-impl.so": {
+      "bytes": 123832,
+      "sha256": "d55a2cce1b6b6e22b05debb51747e0d5672b2c7444b6d94bcf6d9ea2c83c9e71"
+    },
+    "libllama-server-impl.so": {
+      "bytes": 8855624,
+      "sha256": "4d174f1ee85ac81ddd3a809bf7569e5eae984837333ab94885eddac5c6d92a7b"
+    },
+    "libllama.so": {
+      "bytes": 6431424,
+      "sha256": "6d8b04c715a065a2fe05c317a9ec5d3aa8f5f0edf335c898933bb2b94bddd070"
+    },
+    "libllama.so.1": {
+      "bytes": 6431424,
+      "sha256": "6d8b04c715a065a2fe05c317a9ec5d3aa8f5f0edf335c898933bb2b94bddd070"
+    },
+    "libllama.so.1.2.0": {
+      "bytes": 6431424,
+      "sha256": "6d8b04c715a065a2fe05c317a9ec5d3aa8f5f0edf335c898933bb2b94bddd070"
+    },
+    "libmtmd.so": {
+      "bytes": 3663736,
+      "sha256": "a5de66980daf5883cf6e35fef76abff7f2ad21e711f4310c7610cede46a8f7f6"
+    },
+    "libmtmd.so.1": {
+      "bytes": 3663736,
+      "sha256": "a5de66980daf5883cf6e35fef76abff7f2ad21e711f4310c7610cede46a8f7f6"
+    },
+    "libmtmd.so.1.2.0": {
+      "bytes": 3663736,
+      "sha256": "a5de66980daf5883cf6e35fef76abff7f2ad21e711f4310c7610cede46a8f7f6"
+    },
+    "llama": {
+      "bytes": 216144,
+      "sha256": "4c1684e552bdb40631e6e08984a6bc00def70970f925d8b59c82264970d23d91"
+    },
+    "llama-batched-bench": {
+      "bytes": 15976,
+      "sha256": "805255573874f88a2b2d79dec9b948ebef3f0cbdc47fc97069efce531365c102"
+    },
+    "llama-bench": {
+      "bytes": 17864,
+      "sha256": "9938005b9c30207adef04a22b0ea0914771c6af26256b2b0c9895a4e2948d453"
+    },
+    "llama-cli": {
+      "bytes": 1615512,
+      "sha256": "7e955bf824571eaffc91f4b419f12a88f6a8648a36b199b054043517faa5d670"
+    },
+    "llama-completion": {
+      "bytes": 15968,
+      "sha256": "3b6bb9bc57d086af53a81d1a54bd1c1adc63b72a4cdc70811b2f5cf2c3d88a8a"
+    },
+    "llama-connect": {
+      "bytes": 9868336,
+      "sha256": "d4c647c6315f018ff4c0d74dc7cae824b60d8c43234a10bdf42154b70c9a507a"
+    },
+    "llama-fit-params": {
+      "bytes": 15968,
+      "sha256": "1d5db73cc64324b95fe58cbf09a8d4d7c33996ebe0b121179dd3004bbef6ffa0"
+    },
+    "llama-gemma3-cli": {
+      "bytes": 16952,
+      "sha256": "e0e5854a8690cc1500e3355a3fc5970b3c1db0e9aec98fba31076d7cd7255d75"
+    },
+    "llama-gguf-split": {
+      "bytes": 48264,
+      "sha256": "7c44ae31e6a4bce867a30b53ac7749e75cbf34b0bcf77e7812b0c9bf77128cc4"
+    },
+    "llama-imatrix": {
+      "bytes": 308280,
+      "sha256": "573127b59e29de187c4401243ff76eb574f9fa91337a414879ffd13557b5b772"
+    },
+    "llama-llava-cli": {
+      "bytes": 16952,
+      "sha256": "e0e5854a8690cc1500e3355a3fc5970b3c1db0e9aec98fba31076d7cd7255d75"
+    },
+    "llama-minicpmv-cli": {
+      "bytes": 16952,
+      "sha256": "e0e5854a8690cc1500e3355a3fc5970b3c1db0e9aec98fba31076d7cd7255d75"
+    },
+    "llama-mtmd-cli": {
+      "bytes": 105888,
+      "sha256": "0e2ea25465a2dc1526916ab31b0f5d4a4cebe57b63516534b4eea8d572baddda"
+    },
+    "llama-mtmd-debug": {
+      "bytes": 58624,
+      "sha256": "9a98fc3da715e96f804e25b6f5348fa036eaca7b5cf90be47051d4677bb3d58c"
+    },
+    "llama-perplexity": {
+      "bytes": 15968,
+      "sha256": "f4f40882006859626e9b2b490dc0b23cb3f150e92a1b3e1feeb4e078669d6801"
+    },
+    "llama-quantize": {
+      "bytes": 17864,
+      "sha256": "a2b01a392ff007c2bc32cede84076d185ad0093a704546a520a466458109538f"
+    },
+    "llama-qwen2vl-cli": {
+      "bytes": 16952,
+      "sha256": "e0e5854a8690cc1500e3355a3fc5970b3c1db0e9aec98fba31076d7cd7255d75"
+    },
+    "llama-results": {
+      "bytes": 54512,
+      "sha256": "5708afc1ecdcd6df99264eb764cf4b22deb403e1ecb88b0bec89493b4343148d"
+    },
+    "llama-server": {
+      "bytes": 30840,
+      "sha256": "88cddc76c1ed7b6e9cae910c0b99d00f971f95b91ace063680eb7415b6007d87"
+    },
+    "llama-tokenize": {
+      "bytes": 45320,
+      "sha256": "c52fcb6dbf9928d3e78330e49811ad45ab7dc81c2e7820061224fdf0f298ab3a"
+    },
+    "llama-tts": {
+      "bytes": 55224,
+      "sha256": "c0f7bba4f155a0566f49831f9dac4a2281b48fd0bfec0b4670b8ff481e5a59d2"
+    }
+  },
+  "notes": "Los enlaces simb\u00f3licos internos se materializaron como copias de bytes id\u00e9nticos, sin salir del tar. Se conserv\u00f3 archivo oficial completo."
+}

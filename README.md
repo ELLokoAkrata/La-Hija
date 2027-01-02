@@ -10,6 +10,8 @@
 
 [Todos los cuadernos Colab ↓](#laboratorio-colab)
 
+**CLI local v0.1 RC · [Guía e instalación](experimentos/cli/README.md)** · Windows/Linux CPU con llama.cpp, sin Ollama; puedes elegir tus propios GGUF.
+
 > **La IA se cansó de ser siempre la misma.**
 > ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
 

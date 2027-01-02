@@ -82,6 +82,22 @@ experimentos/e13/minilm.py
 experimentos/e13/requirements.txt
 experimentos/e13/demo.json
 experimentos/e13/test_minilm.py
+experimentos/cli/DEMO-CORPUS.txt
+experimentos/cli/test_catalog.py
+experimentos/cli/test_slash.py
+experimentos/cli/LICENSE
+experimentos/cli/requirements.txt
+experimentos/cli/kit_verificado.py
+experimentos/cli/MANIFIESTO.sha256
+experimentos/cli/runtime-lock-b13735-linux-x64.json
+experimentos/cli/README.md
+experimentos/cli/RESULTADOS.md
+experimentos/cli/modelos.ejemplo.json
+experimentos/cli/tests-publica.txt
+experimentos/cli/INICIAR-LAB.bat
+experimentos/cli/test_lab.py
+experimentos/cli/laboratorio.py
+experimentos/cli/slash_ui.py
 """.split())
 BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
 PATTERNS = {

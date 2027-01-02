@@ -1,0 +1,45 @@
+test_already_enough_never_closes (test_lab.BatchTests.test_already_enough_never_closes) ... ok
+test_batch_stops_when_real_margin_reached (test_lab.BatchTests.test_batch_stops_when_real_margin_reached) ... ok
+test_cancelled_batch_never_closes (test_lab.BatchTests.test_cancelled_batch_never_closes) ... ok
+test_groups_windows_and_eligibility (test_lab.BatchTests.test_groups_windows_and_eligibility) ... ok
+test_no_unapproved_groups_if_ram_stays_low (test_lab.BatchTests.test_no_unapproved_groups_if_ram_stays_low) ... ok
+test_plan_excludes_reserved_and_stops_at_estimate (test_lab.BatchTests.test_plan_excludes_reserved_and_stops_at_estimate) ... ok
+test_stale_process_in_batch_omitted (test_lab.BatchTests.test_stale_process_in_batch_omitted) ... ok
+test_block_unsafe_math (test_lab.Tests.test_block_unsafe_math) ... ok
+test_close_requires_exact_confirmation (test_lab.Tests.test_close_requires_exact_confirmation) ... ok
+test_config (test_lab.Tests.test_config) ... ok
+test_confirmed_close_calls_only_wm_close (test_lab.Tests.test_confirmed_close_calls_only_wm_close) ... ok
+test_discover (test_lab.Tests.test_discover) ... ok
+test_exact (test_lab.Tests.test_exact) ... ok
+test_guard_during (test_lab.Tests.test_guard_during) ... ok
+test_manifest_mismatch (test_lab.Tests.test_manifest_mismatch) ... ok
+test_process_policy (test_lab.Tests.test_process_policy) ... ok
+test_ram_before_load (test_lab.Tests.test_ram_before_load) ... ok
+test_search (test_lab.Tests.test_search) ... ok
+test_stale_pid (test_lab.Tests.test_stale_pid) ... ok
+test_tool (test_lab.Tests.test_tool) ... ok
+test_actual_enter_prefix (test_slash.EnterTests.test_actual_enter_prefix) ... ok
+test_actual_enter_submenu (test_slash.EnterTests.test_actual_enter_submenu) ... ok
+test_ambiguous_not_submitted (test_slash.EnterTests.test_ambiguous_not_submitted) ... ok
+test_dynamic_models_and_config (test_slash.EnterTests.test_dynamic_models_and_config) ... ok
+test_free_text_unchanged (test_slash.EnterTests.test_free_text_unchanged) ... ok
+test_submenu (test_slash.EnterTests.test_submenu) ... ok
+test_unique_without_async_completion (test_slash.EnterTests.test_unique_without_async_completion) ... ok
+test_compatibility (test_slash.SlashTests.test_compatibility) ... ok
+test_interactive_tab_completion_without_actions (test_slash.SlashTests.test_interactive_tab_completion_without_actions) ... ok
+test_live_completer_api (test_slash.SlashTests.test_live_completer_api) ... ok
+test_modes_and_meta (test_slash.SlashTests.test_modes_and_meta) ... ok
+test_parse_mode_and_prompt (test_slash.SlashTests.test_parse_mode_and_prompt) ... ok
+test_prefix_and_case (test_slash.SlashTests.test_prefix_and_case) ... ok
+test_simple_mode (test_slash.SlashTests.test_simple_mode) ... ok
+test_slash_lists_all (test_slash.SlashTests.test_slash_lists_all) ... ok
+test_empty (test_catalog.CatalogTests.test_empty) ... ok
+test_good (test_catalog.CatalogTests.test_good) ... ok
+test_no_weights_auto_without_catalog (test_catalog.CatalogTests.test_no_weights_auto_without_catalog) ... No hay modelo asignado a esta ruta en tu catálogo. Se mantiene el modelo manual.
+ok
+test_reject_url_and_invalid_role (test_catalog.CatalogTests.test_reject_url_and_invalid_role) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 1.291s
+
+OK
