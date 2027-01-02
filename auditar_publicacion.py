@@ -98,6 +98,10 @@ experimentos/cli/INICIAR-LAB.bat
 experimentos/cli/test_lab.py
 experimentos/cli/laboratorio.py
 experimentos/cli/slash_ui.py
+docs/HISTORIA.md
+experimentos/cli/La_Hija_Colab.ipynb
+experimentos/cli/RESULTADOS-COLAB.md
+experimentos/cli/test_colab.py
 """.split())
 BINARY = {"Cuaderno_Hija.pdf", "assets/hija.png"}
 PATTERNS = {
