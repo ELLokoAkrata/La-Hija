@@ -1,155 +1,116 @@
 <p align="center"><img src="assets/hija.png" alt="LA HIJA — EsquizoAI: laboratorio CPU" width="100%"></p>
 
-# LA HIJA: LA MÁQUINA QUE NO CABÍA EN SU PROPIA CABEZA
+# LA HIJA // IAHL
 
-**IA local para máquinas pobres.**
+**Inteligencia Artificial Híbrida Local · IA local para máquinas pobres.**
 
-`EDGE AI / LOCAL-FIRST` · `LAB REPRODUCIBLE` · `M1 ABIERTO`
+Conversa, consulta tus archivos, explora asociaciones y usa herramientas con modelos pequeños. Elige tu modelo. Funciona offline después de preparar las descargas, sin Ollama ni API de pago.
 
-**E014-A/B · Entrena tu primera voz** [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb)
+`CPU-FIRST` · `LOCAL-FIRST` · `CLI v0.1 RC`
 
-[Todos los cuadernos Colab ↓](#laboratorio-colab)
+**[↓ Descargar herramienta (ZIP)](https://github.com/ELLokoAkrata/La-Hija/archive/refs/heads/main.zip)** · **[↓ Modelo C2a en Hugging Face](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF)** · [Guía completa](experimentos/cli/README.md)
 
-**[CLI local v0.1 RC](experimentos/cli/README.md)** · [Modelo C2a en Hugging Face](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/cli/La_Hija_Colab.ipynb) **Prueba La Hija sin instalar nada en tu máquina.** CPU de Colab; no entrenamiento.
 
-> **La IA se cansó de ser siempre la misma.**
-> ¿Qué IA podemos construir sin GPU potente ni gran presupuesto?
+## 01 // Requisitos
 
-Por **[El Loko Akrata](https://www.facebook.com/369Rebeldiayamor/) y Psycho-Dot**, [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/): Psycho-bot y SUB VELUM.
-
-## 01 // Estado actual: laboratorio, no producto terminado
-
-**M1 abierto: conversación offline y memoria propia.** Sin agente autónomo. E01–E07, E11-A, E13, E014-A/B y C1. E04/E014: voz aislada. E08–E10 privados; E10 pausado.
-
-IA híbrida experimental, no solo chatbot, LLM o AGI. MLP inicial: 49 entradas, 16 tanh, 24 sigmoid (1.208 parámetros); asociaciones, no texto.
-
-**Edge AI local-first:** núcleo offline, internet y nube opcionales; futura cooperación LAN/Wi-Fi. CPU-first, no CPU-only.
-
-## 02 // ¿Para quién?
-
-Estudiantes y creadores con máquinas modestas y **datos propios**.
-
-## 03 // Arquitectura objetivo (aún no integrada)
-
-    conversación → runtime / selector
-                    ↕           ↕
-    memoria personal / biblioteca local (propuesta)
-                    ↕
-    asociaciones, reglas, verificación
-                    ↓
-    SLM local (pilotos E04/E014)
-
-| Etapa | Componente |
+| Qué necesitas | Para empezar |
 |---|---|
-| E01 | MLP asociativa |
-| E02 | Memoria y consecuencias, Q-learning simulado |
-| E03 | Confianza y decisión con coste |
-| E04 | Voz prestada, chat SLM |
-| E05 | Recuperación frente a asociaciones |
-| E06 | Clasificar ruta y campo de consulta |
-| E07 | Memoria incremental y ajuste con replay |
-| E11-A | Explorador de relaciones; demo sintética |
-| E12–E13 | Diagnóstico semántico; MiniLM opcional aislado |
-| E014-A/B | Voz 350M adaptada con LoRA; Colab didáctico |
-| E014-C1 | Diagnóstico de inferencia; cuaderno sintético |
+| Sistema | Windows x64 o Linux x64 |
+| CPU | x86-64 compatible con el build oficial llama.cpp b13735; no requiere GPU |
+| Python | 3.11+ y pip; SQLite FTS5, psutil, prompt_toolkit |
+| RAM libre | Al menos 1,85 GiB antes de cargar C2a; 0,75 GiB durante la ejecución. Modelos mayores pueden requerir más |
+| Disco | Recomendamos 1 GB libre para este modelo, runtime y dependencias |
+| Internet | Solo para preparar las descargas; luego la consola funciona sin conexión |
 
-**Hitos (revisión 2):** M1 conversación offline/memoria (abierto), M2 biblioteca local, M3 laboratorio evolutivo, M4 agente local autorizado, M5 cooperación opcional. Biblioteca aún no implementada. [Roadmap](docs/ROADMAP.md) · [Evolución](docs/EVOLUCION.md).
+C2a: **219 MiB (229 MB)** en disco; ~40–46 tok/s y ~411–423 MiB RSS observados en Lenovo i5-4210U (interfaz previa). No es una garantía.
 
-## 04 // ¿Qué queremos medir?
+## 02 // Instala y prueba
 
-BCE, F1, recall/MRR; falsas aceptaciones, abstención, retención, identidad, coherencia y creatividad; persistencia offline; RAM, CPU, disco, latencia y semillas.
+### Windows · inicio rápido
 
-## 05 // Evidencia hasta ahora
+1. Instala [Python 3.11+](https://www.python.org/downloads/) y comprueba `python --version`.
+2. Descomprime el ZIP de La Hija y abre `La-Hija-main/experimentos/cli`.
+3. En esa carpeta, abre una terminal y ejecuta:
 
-E01–E05: sin ventaja demostrada de la MLP sobre BM25 ([E05](docs/E05.md)). E06–E07: regresiones en replay ([resultados](docs/E06-E07.md)).
-
-[Cuaderno v0.14.1 (38 páginas, 100 términos)](Cuaderno_Hija.pdf) · [Fuente](Cuaderno_Hija.md) · [Validación](docs/VALIDACION.md). Controles sintéticos.
-
-## E11-A // La máquina vuelve a sus datos
-
-E10 (recibos) pausado. [Giro a conceptos y corpus](docs/E11.md) · [HTML sintético](examples/e11-demo.html).
-
-```bash
-python -B experimentos/e11/demo.py
+```powershell
+python -m pip install -r requirements.txt
 ```
 
-## E12–E13 // Interpretar no es certificar
-LFM y MiniLM producen falsos respaldos; no se integran como verificadores. [Resultados y guía](docs/E12-E13.md).
+4. Descarga el [runtime oficial Windows x64](https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-win-cpu-x64.zip) y deja el ZIP (sin descomprimir) junto a `laboratorio.py`.
+5. Crea `modelos/` y coloca ahí el [GGUF C2a](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF/resolve/de7c72809261b514ccf36480ee6b2fc31ca99c13/La-Hija-E014-C2-Q4_K_M.gguf). 
+6. Abre **`INICIAR-LAB.bat`**. También puedes iniciar con `python laboratorio.py`.
 
-Prueba opcional (CPU, 2 GiB libres, sin Ollama):
+### Linux x64 · inicio rápido
+
+Desde `La-Hija-main/experimentos/cli`:
+
 ```bash
-python -m pip install -r experimentos/e13/requirements.txt
-python -B experimentos/e13/minilm.py --download
-python -B experimentos/e13/minilm.py --input experimentos/e13/demo.json
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+mkdir -p modelos
 ```
-INT8 y pares JSON; offline tras descarga.
 
-## E014 // Adaptar una voz de 350M
+Descarga el [runtime Linux oficial](https://github.com/ggml-org/llama.cpp/releases/download/b13735/llama-b13735-bin-ubuntu-x64.tar.gz) y el [GGUF C2a](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF/resolve/de7c72809261b514ccf36480ee6b2fc31ca99c13/La-Hija-E014-C2-Q4_K_M.gguf). Pon el tar.gz junto a `laboratorio.py` y el GGUF en `modelos/`. [Verifica hashes](experimentos/cli/README.md):
 
-A/B: LFM2.5-350M + LoRA. B mejora pérdida conversacional, regresa parcialmente en retención; identidad frágil. GGUF ~219 MiB, 33–38 tok/s en Lenovo. Voz aislada. [Guía](docs/E014.md).
+```bash
+tar -xzf llama-b13735-bin-ubuntu-x64.tar.gz
+python laboratorio.py
+```
 
-**Windows x64:** exporta GGUF y activa CREAR_KIT_WINDOWS (08.1). [Kit offline probado](experimentos/e014/kit_windows/LEEME.md).
+### Tu primera sesión
+
+- Escribe `/ram` para comprobar memoria. Vuelve con Enter.
+- Escribe `/modelos` y selecciona el GGUF. Compara el SHA-256 con la ficha en HF y escribe `CARGAR` solo si coincide.
+- `/perfil hija` añade la identidad del proyecto; `/perfil neutro` utiliza instrucciones generales.
+- Si pide kit Windows, elige la carpeta del ZIP oficial.
+- Escribe una pregunta: «¿Quién eres y qué puedes hacer sin internet?».
+
+**/** muestra comandos, Tab/flechas y Enter eligen; F2 cambia modo. `/color morado`, `/liberar`, `/salir`.
+
+## 03 // Usa el modelo que quieras
+
+Usa cualquier GGUF compatible con el build fijado. Verifica origen y hash. Ponlo en `modelos/` o usa:
+
+```bash
+python laboratorio.py --modelo "ruta/a/mi-modelo.gguf"
+```
+
+Elígelo en `/modelos`. `/comparar` ejecuta modelos secuencialmente; [catálogo local](experimentos/cli/README.md#tus-modelos-tu-selección) para asignar roles. No hay descargas automáticas.
+
+## 04 // Qué puedes hacer
+
+| Modo o comando | Función |
+|---|---|
+| `/modo conversar` | Chat local con historial de sesión y voz elegida |
+| `/corpus` + `/modo consultar` | Indexa TXT/MD y recupera fragmentos con BM25/FTS5, sin modelo |
+| `/modo explorar` | Coocurrencia entre los fragmentos |
+| `/poema fuego y memoria` | Generación creativa |
+| `/modo extraer` | JSON desde fragmentos; formato no garantiza verdad |
+| `/calcular 19+58` | Cálculo exacto sin LLM |
+| `/modo herramientas` | Llamadas acotadas a funciones permitidas |
+| `/modo automatico` | Selección mediante reglas explícitas |
+| `/modo laboratorio` | Comparación reproducible de modelos |
+
+`/config` permite variar semilla, temperatura, hilos, contexto y límite de generación. Mide latencia, TTFT, tokens/s, RSS y RAM. `/reset` limpia historial; registro local opt-in.
+
+**Estado:** RC experimental; 39 pruebas Linux, smoke CPU real; Windows RC pendiente. Puede alucinar o perder contexto. Memoria persistente e integración completa pendientes. [Resultados](experimentos/cli/RESULTADOS.md).
 
 ## Laboratorio Colab
 
-| Cuaderno | Experimento | Abrir |
+| Cuaderno | Qué permite | Abrir |
 |---|---|---|
-| E014-A/B | LoRA y exportación GGUF | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) |
-| E014-C1 | Inferencia sin reentrenar (CPU probado) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_C1_Inferencia.ipynb) |
-| E014-C2a/C2b | Identidad, retención, preferencias | En preparación |
-| E014-C3 | Coherencia y anclaje | En preparación |
+| **La Hija · uso inmediato** | C2a o GGUF propio, modos, perfiles y CPU | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/cli/La_Hija_Colab.ipynb) |
+| E014-A/B (histórico) | Entrenar y exportar tu voz | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_Colab.ipynb) |
+| E014-C1 (histórico) | Diagnóstico de inferencia | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ELLokoAkrata/La-Hija/blob/main/experimentos/e014/La_Hija_E014_C1_Inferencia.ipynb) |
 
-Ejemplos editables. [Guía](docs/E014.md).
+## Historia y desarrollo
 
-## 06 // Requisitos y ejecución
+[Historia y experimentos E01–E014](docs/HISTORIA.md) · [Cuaderno técnico](Cuaderno_Hija.pdf) · [Roadmap](docs/ROADMAP.md) · [Estado](ESTADO.md) · [Contribuir](CONTRIBUTING.md).
 
-**Núcleo:** Python 3.11+, pip, CPU, SQLite FTS5, NumPy, psutil; 0.75 GiB libres. Windows/Linux; sin GPU, API de pago ni Ollama.
+IAHL es un nombre de trabajo, no una categoría científica establecida. No todos los módulos históricos están integrados.
 
-```bash
-git clone https://github.com/ELLokoAkrata/La-Hija.git
-cd La-Hija
-python -m venv .venv
-# Windows PowerShell: & .venv\Scripts\Activate.ps1
-# Linux: source .venv/bin/activate
-python -m pip install -r requirements.txt
-python generar_dataset_demo.py
-python entrenar.py --selftest
-python entrenar.py --max-minutes 2 --epochs 12 --pause 0.1
-```
+Nacida de El Loko Akrata y Psycho-Dot en [EsquizoAI](https://esquizo-ai-sitio-web.vercel.app/), a partir de Psycho-bot y SUB VELUM. [GPL-3.0](LICENSE) para código y documentación; [C2a](https://huggingface.co/ElLokoAkrata/La-Hija-C2a-350M-GGUF) utiliza LFM Open License v1.0. Proyecto independiente.
 
-RUTA_PILOTO = carpeta en runs/piloto-*.
-
-```bash
-python inferir.py --pilot "RUTA_PILOTO" --id syn-24-00
-python etapa2.py --pilot "RUTA_PILOTO"
-python etapa3.py --pilot "RUTA_PILOTO"
-python etapa5.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz"
-```
-
-Para E06–E07:
-
-```bash
-python -B experimentos/e06-e07/reproducir.py --smoke
-python -B experimentos/e06-e07/reproducir.py
-```
-
-[Comandos y replay sin API](docs/E06-E07.md).
-
-**Voz E04 opcional:** instala [Ollama](https://ollama.com/download) y [LFM2.5 1.2B Instruct Q4_0](https://ollama.com/LiquidAI/lfm2.5-1.2b-instruct:q4_0) ([HF](https://huggingface.co/LiquidAI/LFM2.5-1.2B-Instruct)).
-
-```bash
-python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --selftest
-ollama pull LiquidAI/lfm2.5-1.2b-instruct:q4_0
-python hija_chat.py --checkpoint "RUTA_PILOTO/con_memoria-s21.npz" --demo --retrieval
-```
-
-Sin `--demo --retrieval`: chat. Guardia E04: 1.85 GiB inicial, 0.60 durante. Disco ≠ RAM.
-
-## 07 // Colaboración
-
-Datos/pesos privados y secretos fuera del repo. [Contribuir](CONTRIBUTING.md) · [Protocolo](AGENTS.md) · [Frontera privada/pública](docs/FRONTERA.md).
-
-[GPL-3.0](LICENSE) para código y docs; dependencias y modelos conservan sus licencias.
-Antecedente: [EIM-1](https://openai.com/index/surprising-agent-behavior-in-eim1/). Desarrollo independiente, sin afiliación.
-
-`δ → Ψ → Δ → Δ′ → ⟲` // inacabado.
+`δ → Ψ → Δ → Δ′ → ⟲`

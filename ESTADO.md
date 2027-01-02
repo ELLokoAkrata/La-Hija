@@ -14,4 +14,4 @@ Kit E014 Windows x64: Colab empaqueta un GGUF y scripts CPU offline con llama.cp
 29/12: E014-C1 smoke CPU Colab 3/3 EOS, ZIP verificado; sin entrenar. Cuaderno v0.14.1: 38 páginas, glosario 100.
 
 
-02/01: CLI v0.1 RC pública; 39 pruebas Linux + smoke CPU; Windows RC pendiente. C2a en HF, hash verificado; contexto frágil. Ver experimentos/cli/README.md.
+02/01: CLI RC y C2a públicos; Colab de uso inmediato con smoke CPU nube y GGUF propio. Contexto frágil; Windows RC pendiente. Ver experimentos/cli/README.md.
